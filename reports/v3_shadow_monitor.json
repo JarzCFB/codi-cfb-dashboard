@@ -4,33 +4,33 @@
   "edge_thresholds": {
     "3": {
       "selections": 332,
-      "settled": 295,
-      "pending": 37,
-      "wins": 139,
-      "losses": 151,
+      "settled": 309,
+      "pending": 23,
+      "wins": 147,
+      "losses": 157,
       "pushes": 5,
-      "net_units": -24.72137,
-      "roi_per_settled_selection": -0.083801
+      "net_units": -23.456485,
+      "roi_per_settled_selection": -0.075911
     },
     "5": {
       "selections": 105,
-      "settled": 100,
-      "pending": 5,
-      "wins": 52,
+      "settled": 102,
+      "pending": 3,
+      "wins": 54,
       "losses": 47,
       "pushes": 1,
-      "net_units": 0.268279,
-      "roi_per_settled_selection": 0.002683
+      "net_units": 2.17737,
+      "roi_per_settled_selection": 0.021347
     },
     "7": {
       "selections": 34,
-      "settled": 31,
-      "pending": 3,
-      "wins": 18,
+      "settled": 33,
+      "pending": 1,
+      "wins": 20,
       "losses": 13,
       "pushes": 0,
-      "net_units": 3.436346,
-      "roi_per_settled_selection": 0.11085
+      "net_units": 5.345437,
+      "roi_per_settled_selection": 0.161983
     },
     "10": {
       "selections": 9,
@@ -46,33 +46,33 @@
   "frozen_cohorts": {
     "CAUTION": {
       "selections": 25,
-      "settled": 24,
-      "pending": 1,
+      "settled": 25,
+      "pending": 0,
       "wins": 17,
-      "losses": 7,
+      "losses": 8,
       "pushes": 0,
-      "net_units": 8.383951,
-      "roi_per_settled_selection": 0.349331
+      "net_units": 7.383951,
+      "roi_per_settled_selection": 0.295358
     },
     "PASS": {
       "selections": 160,
-      "settled": 142,
-      "pending": 18,
-      "wins": 64,
-      "losses": 76,
+      "settled": 149,
+      "pending": 11,
+      "wins": 69,
+      "losses": 78,
       "pushes": 2,
-      "net_units": -17.987758,
-      "roi_per_settled_selection": -0.126674
+      "net_units": -15.422818,
+      "roi_per_settled_selection": -0.103509
     },
     "UNCLASSIFIED": {
       "selections": 115,
-      "settled": 98,
-      "pending": 17,
-      "wins": 41,
-      "losses": 54,
+      "settled": 104,
+      "pending": 11,
+      "wins": 44,
+      "losses": 57,
       "pushes": 3,
-      "net_units": -16.656826,
-      "roi_per_settled_selection": -0.169968
+      "net_units": -16.956881,
+      "roi_per_settled_selection": -0.163047
     },
     "UNSTABLE": {
       "selections": 32,
@@ -87,37 +87,37 @@
   },
   "recent_settled_window": {
     "window_days": 14,
-    "through_kickoff_utc": "2026-11-27T17:00:00Z",
+    "through_kickoff_utc": "2026-11-28T18:00:00Z",
     "edge_thresholds": {
       "3": {
-        "selections": 78,
-        "settled": 78,
+        "selections": 83,
+        "settled": 83,
         "pending": 0,
-        "wins": 30,
-        "losses": 46,
+        "wins": 36,
+        "losses": 45,
         "pushes": 2,
-        "net_units": -18.557213,
-        "roi_per_settled_selection": -0.237913
+        "net_units": -12.087819,
+        "roi_per_settled_selection": -0.145636
       },
       "5": {
         "selections": 15,
         "settled": 15,
         "pending": 0,
-        "wins": 4,
-        "losses": 11,
+        "wins": 6,
+        "losses": 9,
         "pushes": 0,
-        "net_units": -7.47892,
-        "roi_per_settled_selection": -0.498595
+        "net_units": -3.569829,
+        "roi_per_settled_selection": -0.237989
       },
       "7": {
-        "selections": 1,
-        "settled": 1,
+        "selections": 3,
+        "settled": 3,
         "pending": 0,
-        "wins": 1,
+        "wins": 3,
         "losses": 0,
         "pushes": 0,
-        "net_units": 0.909091,
-        "roi_per_settled_selection": 0.909091
+        "net_units": 2.818182,
+        "roi_per_settled_selection": 0.939394
       },
       "10": {
         "selections": 0,
@@ -138,33 +138,33 @@
     "thresholds": {
       "3": {
         "selections": 211,
-        "settled": 174,
-        "pending": 37,
-        "wins": 72,
-        "losses": 99,
+        "settled": 188,
+        "pending": 23,
+        "wins": 80,
+        "losses": 105,
         "pushes": 3,
-        "net_units": -33.710134,
-        "roi_per_settled_selection": -0.193736
+        "net_units": -32.445249,
+        "roi_per_settled_selection": -0.172581
       },
       "5": {
         "selections": 47,
-        "settled": 42,
-        "pending": 5,
-        "wins": 15,
+        "settled": 44,
+        "pending": 3,
+        "wins": 17,
         "losses": 27,
         "pushes": 0,
-        "net_units": -13.470879,
-        "roi_per_settled_selection": -0.320735
+        "net_units": -11.561788,
+        "roi_per_settled_selection": -0.262768
       },
       "7": {
         "selections": 12,
-        "settled": 9,
-        "pending": 3,
-        "wins": 5,
+        "settled": 11,
+        "pending": 1,
+        "wins": 7,
         "losses": 4,
         "pushes": 0,
-        "net_units": 0.647756,
-        "roi_per_settled_selection": 0.071973
+        "net_units": 2.556847,
+        "roi_per_settled_selection": 0.232441
       },
       "10": {
         "selections": 0,
@@ -3530,24 +3530,6 @@
   ],
   "future_pending_v3": [
     {
-      "kickoff_utc": "2026-11-28T17:00:00Z",
-      "selection": "Ohio State Buckeyes",
-      "spread": "-10.5",
-      "american_odds": "100.0",
-      "edge_points": "8.27999",
-      "sportsbook": "FanDuel",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-11-28T17:00:00Z",
-      "selection": "Louisville Cardinals",
-      "spread": "1.5",
-      "american_odds": "-110.0",
-      "edge_points": "3.32084",
-      "sportsbook": "DraftKings",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
       "kickoff_utc": "2026-11-28T20:30:00Z",
       "selection": "UCLA Bruins",
       "spread": "-2.5",
@@ -3566,24 +3548,6 @@
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     },
     {
-      "kickoff_utc": "2026-11-28T17:30:00Z",
-      "selection": "Northwestern Wildcats",
-      "spread": "-3.5",
-      "american_odds": "-114.0",
-      "edge_points": "4.9387",
-      "sportsbook": "FanDuel",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-11-27T20:30:00Z",
-      "selection": "Florida State Seminoles",
-      "spread": "6.5",
-      "american_odds": "-110.0",
-      "edge_points": "4.88931",
-      "sportsbook": "FanDuel",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
       "kickoff_utc": "2026-11-28T16:00:00Z",
       "selection": "Clemson Tigers",
       "spread": "5.5",
@@ -3598,24 +3562,6 @@
       "spread": "-7.5",
       "american_odds": "-105.0",
       "edge_points": "4.50709",
-      "sportsbook": "FanDuel",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-11-28T00:30:00Z",
-      "selection": "Wisconsin Badgers",
-      "spread": "-5.5",
-      "american_odds": "-110.0",
-      "edge_points": "7.89572",
-      "sportsbook": "FanDuel",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-11-28T17:00:00Z",
-      "selection": "Miami Hurricanes",
-      "spread": "-24.5",
-      "american_odds": "-110.0",
-      "edge_points": "4.40526",
       "sportsbook": "FanDuel",
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     },
@@ -3683,33 +3629,6 @@
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     },
     {
-      "kickoff_utc": "2026-11-28T17:00:00Z",
-      "selection": "North Carolina Tar Heels",
-      "spread": "-5.5",
-      "american_odds": "-106.0",
-      "edge_points": "3.78154",
-      "sportsbook": "LowVig.ag",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-11-27T20:00:00Z",
-      "selection": "South Alabama Jaguars",
-      "spread": "-1.5",
-      "american_odds": "-118.0",
-      "edge_points": "3.95919",
-      "sportsbook": "BetRivers",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-11-27T17:00:00Z",
-      "selection": "Memphis Tigers",
-      "spread": "-16.5",
-      "american_odds": "-110.0",
-      "edge_points": "3.57046",
-      "sportsbook": "FanDuel",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
       "kickoff_utc": "2026-11-28T19:00:00Z",
       "selection": "Georgia State Panthers",
       "spread": "6.5",
@@ -3764,33 +3683,6 @@
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     },
     {
-      "kickoff_utc": "2026-11-28T17:00:00Z",
-      "selection": "Charlotte 49ers",
-      "spread": "17.0",
-      "american_odds": "-110.0",
-      "edge_points": "3.5426",
-      "sportsbook": "MyBookie.ag",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-11-28T17:00:00Z",
-      "selection": "Syracuse Orange",
-      "spread": "26.5",
-      "american_odds": "-110.0",
-      "edge_points": "3.97293",
-      "sportsbook": "MyBookie.ag",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-11-28T17:00:00Z",
-      "selection": "Wyoming Cowboys",
-      "spread": "4.0",
-      "american_odds": "-110.0",
-      "edge_points": "3.36882",
-      "sportsbook": "MyBookie.ag",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
       "kickoff_utc": "2026-11-28T19:00:00Z",
       "selection": "Iowa State Cyclones",
       "spread": "-3.5",
@@ -3818,15 +3710,6 @@
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     },
     {
-      "kickoff_utc": "2026-11-28T02:00:00Z",
-      "selection": "West Virginia Mountaineers",
-      "spread": "25.5",
-      "american_odds": "-115.0",
-      "edge_points": "3.55301",
-      "sportsbook": "DraftKings",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
       "kickoff_utc": "2026-11-28T19:00:00Z",
       "selection": "Army Black Knights",
       "spread": "-5.5",
@@ -3850,15 +3733,6 @@
       "spread": "6.0",
       "american_odds": "-110.0",
       "edge_points": "3.34237",
-      "sportsbook": "DraftKings",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-11-28T18:00:00Z",
-      "selection": "UL Monroe Warhawks",
-      "spread": "6.5",
-      "american_odds": "-108.0",
-      "edge_points": "3.1796",
       "sportsbook": "DraftKings",
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     }
