@@ -55,9 +55,9 @@
       "roi_per_settled_selection": 0.295358
     },
     "PASS": {
-      "selections": 160,
+      "selections": 161,
       "settled": 149,
-      "pending": 11,
+      "pending": 12,
       "wins": 69,
       "losses": 78,
       "pushes": 2,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.103509
     },
     "UNCLASSIFIED": {
-      "selections": 115,
+      "selections": 114,
       "settled": 104,
-      "pending": 11,
+      "pending": 10,
       "wins": 44,
       "losses": 57,
       "pushes": 3,
@@ -179,11 +179,10 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 115,
+  "unclassified_v3_count": 114,
   "classification_coverage": {
     "counts": {
-      "CLASSIFIED": 217,
-      "COHORT_NOT_GENERATED": 1,
+      "CLASSIFIED": 218,
       "MISSING_V1": 49,
       "MISSING_V1_AND_V2": 24,
       "MISSING_V2": 41
@@ -1091,14 +1090,6 @@
         "kickoff_utc": "2026-12-05T01:00:00Z",
         "matchup": "Texas Tech Red Raiders at Utah Utes",
         "reason": "MISSING_V2",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "b068208fbe9e48086225135cd7490938",
-        "kickoff_utc": "2026-12-05T17:00:00Z",
-        "matchup": "Toledo Rockets at Buffalo Bulls",
-        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
@@ -3514,12 +3505,6 @@
       "game_id": "f88bd531ffad85e814601239984360c9",
       "kickoff_utc": "2026-12-05T01:00:00Z",
       "matchup": "Texas Tech Red Raiders at Utah Utes"
-    },
-    {
-      "season": "2026",
-      "game_id": "b068208fbe9e48086225135cd7490938",
-      "kickoff_utc": "2026-12-05T17:00:00Z",
-      "matchup": "Toledo Rockets at Buffalo Bulls"
     },
     {
       "season": "2026",
