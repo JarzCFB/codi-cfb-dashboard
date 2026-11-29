@@ -1,6 +1,1 @@
 kickoff_utc,away_team,home_team,sportsbook,sportsbook_key,first_home_spread,latest_home_spread,movement_points,severity,crossed_key_numbers,locked_decision,locked_selection,locked_spread,locked_edge,current_edge_at_same_book,edge_change,lock_status,latest_seen_utc
-2026-11-29T02:30:00Z,Baylor Bears,Houston Cougars,BetMGM,betmgm,-6.5,-3.5,3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-11-29T02:08:16Z
-2026-11-29T02:30:00Z,Baylor Bears,Houston Cougars,BetUS,betus,-6.5,-3.5,3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-11-29T02:08:16Z
-2026-11-29T02:30:00Z,Baylor Bears,Houston Cougars,MyBookie.ag,mybookieag,-6.5,-3.5,3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-11-29T02:08:16Z
-2026-11-29T03:00:00Z,Oregon State Beavers,Fresno State Bulldogs,BetOnline.ag,betonlineag,-3.0,0.0,3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-11-29T02:08:16Z
-2026-11-29T03:00:00Z,Oregon State Beavers,Fresno State Bulldogs,LowVig.ag,lowvig,-3.0,0.0,3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-11-29T02:08:16Z

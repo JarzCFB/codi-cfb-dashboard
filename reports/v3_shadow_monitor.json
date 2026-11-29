@@ -1105,7 +1105,7 @@
   },
   "pregame_agreement": {
     "method": "independent pregame same-capture V1/V2 margins for newly frozen V3 picks",
-    "covered_v3": 190,
+    "covered_v3": 191,
     "uncovered_v3": 145,
     "rejected_evidence": 0,
     "status_performance": {
@@ -1120,7 +1120,7 @@
         "roi_per_settled_selection": null
       },
       "PASS": {
-        "selections": 161,
+        "selections": 162,
         "settled": 0,
         "pending": 0,
         "wins": 0,
@@ -2831,6 +2831,15 @@
         "matchup": "Toledo Rockets at Buffalo Bulls",
         "status": "PASS",
         "disagreement_points": "0.31389",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
+        "game_id": "10779f897a0eba5e7c3d5805ba179cdf",
+        "kickoff_utc": "2026-12-05T21:00:00Z",
+        "matchup": "Texas Longhorns at Georgia Bulldogs",
+        "status": "PASS",
+        "disagreement_points": "0.87787",
         "source": "same_capture_v3_frozen_quote"
       },
       {
