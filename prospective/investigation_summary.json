@@ -7,13 +7,13 @@
   },
   "groups": {
     "PASS": {
-      "classified_games": 185,
-      "settled_games": 141,
-      "winner_correct": 93,
-      "within_7": 51,
-      "winner_accuracy": 0.659574,
-      "margin_mae": 12.677,
-      "within_7_rate": 0.361702
+      "classified_games": 188,
+      "settled_games": 150,
+      "winner_correct": 99,
+      "within_7": 55,
+      "winner_accuracy": 0.66,
+      "margin_mae": 12.839,
+      "within_7_rate": 0.366667
     },
     "CAUTION": {
       "classified_games": 30,
@@ -26,12 +26,12 @@
     },
     "UNSTABLE": {
       "classified_games": 36,
-      "settled_games": 29,
+      "settled_games": 30,
       "winner_correct": 19,
-      "within_7": 16,
-      "winner_accuracy": 0.655172,
-      "margin_mae": 15.063,
-      "within_7_rate": 0.551724
+      "within_7": 17,
+      "winner_accuracy": 0.633333,
+      "margin_mae": 14.727,
+      "within_7_rate": 0.566667
     }
   }
 }

@@ -55,9 +55,9 @@
       "roi_per_settled_selection": 0.295358
     },
     "PASS": {
-      "selections": 161,
+      "selections": 164,
       "settled": 160,
-      "pending": 1,
+      "pending": 4,
       "wins": 76,
       "losses": 82,
       "pushes": 2,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.082426
     },
     "UNCLASSIFIED": {
-      "selections": 119,
+      "selections": 116,
       "settled": 113,
-      "pending": 6,
+      "pending": 3,
       "wins": 52,
       "losses": 58,
       "pushes": 3,
@@ -179,11 +179,10 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 119,
+  "unclassified_v3_count": 116,
   "classification_coverage": {
     "counts": {
-      "CLASSIFIED": 218,
-      "COHORT_NOT_GENERATED": 3,
+      "CLASSIFIED": 221,
       "MISSING_V1": 49,
       "MISSING_V1_AND_V2": 26,
       "MISSING_V2": 41
@@ -1103,14 +1102,6 @@
       },
       {
         "season": "2026",
-        "game_id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
-        "kickoff_utc": "2026-12-06T01:00:00Z",
-        "matchup": "North Texas Mean Green at UTSA Roadrunners",
-        "reason": "COHORT_NOT_GENERATED",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
         "game_id": "a91ec7ebf1a48ebc073c185bcc4feff5",
         "kickoff_utc": "2026-12-05T01:00:00Z",
         "matchup": "San Diego State Aztecs at Boise State Broncos",
@@ -1119,26 +1110,10 @@
       },
       {
         "season": "2026",
-        "game_id": "ea19c798fc1f9c5f8c38a3a60be9448f",
-        "kickoff_utc": "2026-12-12T20:00:00Z",
-        "matchup": "Navy Midshipmen at Army Black Knights",
-        "reason": "COHORT_NOT_GENERATED",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
         "game_id": "10779f897a0eba5e7c3d5805ba179cdf",
         "kickoff_utc": "2026-12-05T21:00:00Z",
         "matchup": "Texas Longhorns at Georgia Bulldogs",
         "reason": "MISSING_V1_AND_V2",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "95fd102b4a525d900e4ef4991a705bba",
-        "kickoff_utc": "2026-12-06T01:00:00Z",
-        "matchup": "UCLA Bruins at Indiana Hoosiers",
-        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       }
     ],
@@ -3600,33 +3575,15 @@
     },
     {
       "season": "2026",
-      "game_id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
-      "kickoff_utc": "2026-12-06T01:00:00Z",
-      "matchup": "North Texas Mean Green at UTSA Roadrunners"
-    },
-    {
-      "season": "2026",
       "game_id": "a91ec7ebf1a48ebc073c185bcc4feff5",
       "kickoff_utc": "2026-12-05T01:00:00Z",
       "matchup": "San Diego State Aztecs at Boise State Broncos"
     },
     {
       "season": "2026",
-      "game_id": "ea19c798fc1f9c5f8c38a3a60be9448f",
-      "kickoff_utc": "2026-12-12T20:00:00Z",
-      "matchup": "Navy Midshipmen at Army Black Knights"
-    },
-    {
-      "season": "2026",
       "game_id": "10779f897a0eba5e7c3d5805ba179cdf",
       "kickoff_utc": "2026-12-05T21:00:00Z",
       "matchup": "Texas Longhorns at Georgia Bulldogs"
-    },
-    {
-      "season": "2026",
-      "game_id": "95fd102b4a525d900e4ef4991a705bba",
-      "kickoff_utc": "2026-12-06T01:00:00Z",
-      "matchup": "UCLA Bruins at Indiana Hoosiers"
     }
   ],
   "future_pending_v3": [
