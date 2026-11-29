@@ -2,63 +2,63 @@
   "method": "frozen first qualifying prospective selection per game and model; hypothetical one-unit flat stake",
   "models": {
     "v1": {
-      "selections": 355,
-      "settled": 328,
-      "wins": 148,
-      "losses": 179,
-      "pushes": 1,
-      "net_units": -44.445634,
-      "roi_per_settled_selection": -0.135505,
-      "pending": 27,
+      "selections": 359,
+      "settled": 353,
+      "wins": 162,
+      "losses": 189,
+      "pushes": 2,
+      "net_units": -41.69703,
+      "roi_per_settled_selection": -0.118122,
+      "pending": 6,
       "invalid_or_ambiguous": 0
     },
     "v2": {
-      "selections": 328,
-      "settled": 306,
-      "wins": 155,
-      "losses": 146,
+      "selections": 331,
+      "settled": 327,
+      "wins": 168,
+      "losses": 154,
       "pushes": 5,
-      "net_units": -5.558901,
-      "roi_per_settled_selection": -0.018166,
-      "pending": 22,
+      "net_units": -1.771971,
+      "roi_per_settled_selection": -0.005419,
+      "pending": 4,
       "invalid_or_ambiguous": 0
     },
     "v3": {
-      "selections": 332,
-      "settled": 309,
-      "wins": 147,
-      "losses": 157,
+      "selections": 337,
+      "settled": 330,
+      "wins": 163,
+      "losses": 162,
       "pushes": 5,
-      "net_units": -23.456485,
-      "roi_per_settled_selection": -0.075911,
-      "pending": 23,
+      "net_units": -14.19162,
+      "roi_per_settled_selection": -0.043005,
+      "pending": 7,
       "invalid_or_ambiguous": 0
     }
   },
   "v3_edge_buckets": {
     "3_to_lt5": {
-      "settled": 207,
-      "wins": 93,
-      "losses": 110,
+      "settled": 225,
+      "wins": 106,
+      "losses": 115,
       "pushes": 4,
-      "net_units": -25.633855,
-      "roi_per_settled_selection": -0.123835
+      "net_units": -19.130568,
+      "roi_per_settled_selection": -0.085025
     },
     "5_to_lt7": {
-      "settled": 69,
-      "wins": 34,
+      "settled": 71,
+      "wins": 36,
       "losses": 34,
       "pushes": 1,
-      "net_units": -3.168067,
-      "roi_per_settled_selection": -0.045914
+      "net_units": -1.349885,
+      "roi_per_settled_selection": -0.019012
     },
     "7_to_lt10": {
-      "settled": 24,
-      "wins": 17,
+      "settled": 25,
+      "wins": 18,
       "losses": 7,
       "pushes": 0,
-      "net_units": 8.531584,
-      "roi_per_settled_selection": 0.355483
+      "net_units": 9.47498,
+      "roi_per_settled_selection": 0.378999
     },
     "10_plus": {
       "settled": 9,
@@ -70,9 +70,9 @@
     }
   },
   "pipeline_health": {
-    "total_frozen_selections": 1015,
-    "settled": 943,
-    "pending": 72,
+    "total_frozen_selections": 1027,
+    "settled": 1010,
+    "pending": 17,
     "invalid_selection": 0,
     "ambiguous_result": 0,
     "missing_price": 0,
