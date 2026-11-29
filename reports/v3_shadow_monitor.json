@@ -1105,7 +1105,7 @@
   },
   "pregame_agreement": {
     "method": "independent pregame same-capture V1/V2 margins for newly frozen V3 picks",
-    "covered_v3": 187,
+    "covered_v3": 190,
     "uncovered_v3": 145,
     "rejected_evidence": 0,
     "status_performance": {
@@ -1120,7 +1120,7 @@
         "roi_per_settled_selection": null
       },
       "PASS": {
-        "selections": 158,
+        "selections": 161,
         "settled": 0,
         "pending": 0,
         "wins": 0,
@@ -2808,6 +2808,15 @@
       },
       {
         "season": "2026",
+        "game_id": "a91ec7ebf1a48ebc073c185bcc4feff5",
+        "kickoff_utc": "2026-12-05T01:00:00Z",
+        "matchup": "San Diego State Aztecs at Boise State Broncos",
+        "status": "PASS",
+        "disagreement_points": "0.9419",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
         "game_id": "f88bd531ffad85e814601239984360c9",
         "kickoff_utc": "2026-12-05T01:00:00Z",
         "matchup": "Texas Tech Red Raiders at Utah Utes",
@@ -2822,6 +2831,24 @@
         "matchup": "Toledo Rockets at Buffalo Bulls",
         "status": "PASS",
         "disagreement_points": "0.31389",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
+        "game_id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
+        "kickoff_utc": "2026-12-06T01:00:00Z",
+        "matchup": "North Texas Mean Green at UTSA Roadrunners",
+        "status": "PASS",
+        "disagreement_points": "0.52905",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
+        "game_id": "ea19c798fc1f9c5f8c38a3a60be9448f",
+        "kickoff_utc": "2026-12-12T20:00:00Z",
+        "matchup": "Navy Midshipmen at Army Black Knights",
+        "status": "PASS",
+        "disagreement_points": "2.64256",
         "source": "same_capture_v3_frozen_quote"
       }
     ],
