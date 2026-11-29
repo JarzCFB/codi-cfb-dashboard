@@ -1105,7 +1105,7 @@
   },
   "pregame_agreement": {
     "method": "independent pregame same-capture V1/V2 margins for newly frozen V3 picks",
-    "covered_v3": 191,
+    "covered_v3": 192,
     "uncovered_v3": 145,
     "rejected_evidence": 0,
     "status_performance": {
@@ -1120,7 +1120,7 @@
         "roi_per_settled_selection": null
       },
       "PASS": {
-        "selections": 162,
+        "selections": 163,
         "settled": 0,
         "pending": 0,
         "wins": 0,
@@ -2849,6 +2849,15 @@
         "matchup": "North Texas Mean Green at UTSA Roadrunners",
         "status": "PASS",
         "disagreement_points": "0.52905",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
+        "game_id": "95fd102b4a525d900e4ef4991a705bba",
+        "kickoff_utc": "2026-12-06T01:00:00Z",
+        "matchup": "UCLA Bruins at Indiana Hoosiers",
+        "status": "PASS",
+        "disagreement_points": "2.62399",
         "source": "same_capture_v3_frozen_quote"
       },
       {
