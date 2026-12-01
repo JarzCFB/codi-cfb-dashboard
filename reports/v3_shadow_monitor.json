@@ -1121,7 +1121,7 @@
   },
   "pregame_agreement": {
     "method": "independent pregame same-capture V1/V2 margins for newly frozen V3 picks",
-    "covered_v3": 192,
+    "covered_v3": 193,
     "uncovered_v3": 145,
     "rejected_evidence": 0,
     "status_performance": {
@@ -1136,7 +1136,7 @@
         "roi_per_settled_selection": null
       },
       "PASS": {
-        "selections": 163,
+        "selections": 164,
         "settled": 0,
         "pending": 0,
         "wins": 0,
@@ -2820,6 +2820,15 @@
         "matchup": "Baylor Bears at Houston Cougars",
         "status": "PASS",
         "disagreement_points": "1.83679",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
+        "game_id": "948338a4774b4264af4f2c4b4d603099",
+        "kickoff_utc": "2026-12-05T00:00:00Z",
+        "matchup": "Louisiana Tech Bulldogs at Georgia Southern Eagles",
+        "status": "PASS",
+        "disagreement_points": "0.33982",
         "source": "same_capture_v3_frozen_quote"
       },
       {
