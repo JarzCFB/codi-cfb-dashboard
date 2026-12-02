@@ -45,7 +45,7 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
         run: |
-          if [ "$(TZ=America/Chicago date +%H)" -lt 8 ] || ! [[ "$(TZ=America/Chicago date +%u)" =~ ^(2|6)$ ]]; then
+          if { [ "$(TZ=America/Chicago date +%H)" -lt 8 ] && [[ "$(TZ=America/Chicago date +%u)" =~ ^(2|6)$ ]]; } || ! [[ "$(TZ=America/Chicago date +%u)" =~ ^(2|3|4|5|6)$ ]]; then
             echo 'Outside Central lock window; skipping'
             exit 0
           fi
