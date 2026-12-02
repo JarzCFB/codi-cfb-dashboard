@@ -147,7 +147,7 @@ def main():
     _, window_start, _ = lock_window(now)
     official = path.with_name(window_start.astimezone(CENTRAL).date().isoformat() + "_" + label.replace("_late_recovered", "") + ".csv")
     recovered = official.with_name(official.stem + "_late_recovered.csv")
-    if official.exists() or recovered.exists() or path.exists() or any((path.parent / (window_start.astimezone(CENTRAL).date() + timedelta(days=i)).isoformat()).with_name((window_start.astimezone(CENTRAL).date() + timedelta(days=i)).isoformat() + "_weekday_late_recovered.csv").exists() for i in range(1, 4) if label.startswith("weekday")):
+    if official.exists() or recovered.exists() or path.exists() or any((path.parent / ((window_start.astimezone(CENTRAL).date() + timedelta(days=i)).isoformat() + "_weekday_late_recovered.csv")).exists() for i in range(1, 4) if label.startswith("weekday")):
         print(f"Existing lock preserved: {path}")
         return
     key = os.environ["CFBD_API_KEY"]
