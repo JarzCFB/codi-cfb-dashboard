@@ -1,7 +1,7 @@
 """Immutable, as-of V3 Tuesday/Saturday 8 AM Central game locks.
 
 Independent of the existing first-qualifying prospective selection ledger.
-Every scheduled CFBD regular-season game in the window receives PLAY or PASS.
+Every scheduled CFBD regular-season or postseason game in the window receives PLAY or PASS.
 Missing odds, ratings, or an unsupported matchup are explicit PASS records.
 """
 import csv
@@ -30,12 +30,15 @@ RULE = "v3_all_games_lock_v1_edge3"
 def lock_window(now):
     local = now.astimezone(CENTRAL)
     late = os.environ.get("V3_MANUAL_LATE_LOCK") == "1"
-    if local.weekday() not in (1, 5) or (local.hour < 8 or (local.hour != 8 and not late)):
+    recovery = late and local.weekday() in (2, 3, 4)
+    if not recovery and (local.weekday() not in (1, 5) or (local.hour < 8 or (local.hour != 8 and not late))):
         raise ValueError("Locks may run only Tuesday or Saturday; scheduled locks require 8 AM Central")
     start = local.replace(hour=0, minute=0, second=0, microsecond=0)
-    end = start + timedelta(days=4 if local.weekday() == 1 else 1)
-    label = "weekday" if local.weekday() == 1 else "saturday"
-    if late and local.hour != 8:
+    if recovery:
+        start -= timedelta(days=local.weekday() - 1)
+    end = start + timedelta(days=4 if local.weekday() != 5 else 1)
+    label = "weekday" if local.weekday() != 5 else "saturday"
+    if recovery or (late and local.hour != 8):
         label += "_late_recovered"
     return (label,
             start.astimezone(timezone.utc), end.astimezone(timezone.utc))
@@ -48,7 +51,7 @@ def asof_rows(now, games, odds_rows, v2_ratings):
         kick = utc(game.get("startDate") or game.get("start_date"))
         if not kick or not start <= kick < end or kick <= now:
             continue
-        if str(game.get("seasonType", game.get("season_type", "regular"))).lower() != "regular":
+        if str(game.get("seasonType", game.get("season_type", "regular"))).lower() not in ("regular", "postseason"):
             continue
         home = game.get("homeTeam") or game.get("home_team")
         away = game.get("awayTeam") or game.get("away_team")
@@ -141,13 +144,14 @@ def main():
     label, _, _ = lock_window(now)
     year = now.astimezone(CENTRAL).year
     path = Path("locks") / str(year) / (now.astimezone(CENTRAL).date().isoformat() + "_" + label + ".csv")
-    official = path.with_name(path.name.replace("_late_recovered", ""))
+    _, window_start, _ = lock_window(now)
+    official = path.with_name(window_start.astimezone(CENTRAL).date().isoformat() + "_" + label.replace("_late_recovered", "") + ".csv")
     recovered = official.with_name(official.stem + "_late_recovered.csv")
-    if official.exists() or recovered.exists():
+    if official.exists() or recovered.exists() or path.exists() or any((path.parent / (window_start.astimezone(CENTRAL).date() + timedelta(days=i)).isoformat()).with_name((window_start.astimezone(CENTRAL).date() + timedelta(days=i)).isoformat() + "_weekday_late_recovered.csv").exists() for i in range(1, 4) if label.startswith("weekday")):
         print(f"Existing lock preserved: {path}")
         return
     key = os.environ["CFBD_API_KEY"]
-    games, _ = fetch(CFBD, params={"year": year, "seasonType": "regular"},
+    games, _ = fetch(CFBD, params={"year": year, "seasonType": "both"},
                      headers={"Authorization": "Bearer " + key})
     previous, _ = fetch(CFBD, params={"year": year - 1, "seasonType": "regular"},
                         headers={"Authorization": "Bearer " + key})
