@@ -16,7 +16,7 @@ def _known_fcs(name):
 
 # Provisional-transition teams require an independently verified season roster.
 # The research monitor fails closed; no historical pick is modified.
-PROVISIONAL_FBS_REVIEW = frozenset({'north dakota state', 'sacramento state'})
+PROVISIONAL_FBS_REVIEW = frozenset()  # 2026 FBS roster: NDSU and Sacramento State eligible
 
 def _provisional(name):
     n = normalize(name)
