@@ -3,9 +3,9 @@
   "warning": "Retrospective performance is exploratory; no threshold is validated or applied to official V3",
   "edge_thresholds": {
     "3": {
-      "selections": 337,
+      "selections": 338,
       "settled": 330,
-      "pending": 7,
+      "pending": 8,
       "wins": 163,
       "losses": 162,
       "pushes": 5,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.082426
     },
     "UNCLASSIFIED": {
-      "selections": 116,
+      "selections": 117,
       "settled": 113,
-      "pending": 3,
+      "pending": 4,
       "wins": 52,
       "losses": 58,
       "pushes": 3,
@@ -137,9 +137,9 @@
     "warning": "Descriptive shadow comparison, not a betting recommendation or a change to official V3",
     "thresholds": {
       "3": {
-        "selections": 216,
+        "selections": 217,
         "settled": 209,
-        "pending": 7,
+        "pending": 8,
         "wins": 96,
         "losses": 110,
         "pushes": 3,
@@ -179,12 +179,12 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 116,
+  "unclassified_v3_count": 117,
   "classification_coverage": {
     "counts": {
       "CLASSIFIED": 221,
       "MISSING_V1": 49,
-      "MISSING_V1_AND_V2": 26,
+      "MISSING_V1_AND_V2": 27,
       "MISSING_V2": 41
     },
     "unclassified_details": [
@@ -1113,6 +1113,14 @@
         "game_id": "10779f897a0eba5e7c3d5805ba179cdf",
         "kickoff_utc": "2026-12-05T21:00:00Z",
         "matchup": "Texas Longhorns at Georgia Bulldogs",
+        "reason": "MISSING_V1_AND_V2",
+        "note": "V1/V2 selection absence does not imply a missing model rating"
+      },
+      {
+        "season": "2026",
+        "game_id": "948338a4774b4264af4f2c4b4d603099",
+        "kickoff_utc": "2026-12-05T00:00:00Z",
+        "matchup": "Louisiana Tech Bulldogs at Georgia Southern Eagles",
         "reason": "MISSING_V1_AND_V2",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       }
@@ -3593,6 +3601,12 @@
       "game_id": "10779f897a0eba5e7c3d5805ba179cdf",
       "kickoff_utc": "2026-12-05T21:00:00Z",
       "matchup": "Texas Longhorns at Georgia Bulldogs"
+    },
+    {
+      "season": "2026",
+      "game_id": "948338a4774b4264af4f2c4b4d603099",
+      "kickoff_utc": "2026-12-05T00:00:00Z",
+      "matchup": "Louisiana Tech Bulldogs at Georgia Southern Eagles"
     }
   ],
   "future_pending_v3": [
@@ -3657,6 +3671,15 @@
       "american_odds": "-110.0",
       "edge_points": "3.07538",
       "sportsbook": "BetRivers",
+      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
+    },
+    {
+      "kickoff_utc": "2026-12-05T00:00:00Z",
+      "selection": "Georgia Southern Eagles",
+      "spread": "-2.0",
+      "american_odds": "-112.0",
+      "edge_points": "3.32756",
+      "sportsbook": "LowVig.ag",
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     }
   ]
