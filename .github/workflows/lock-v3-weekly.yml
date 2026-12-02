@@ -50,6 +50,33 @@ jobs:
             exit 0
           fi
           python v3_weekly_lock.py
+          # One-time explicitly requested revision; never overwrite the original.
+          if [ "$(TZ=America/Chicago date +%F)" = "2026-12-02" ] && [ -f locks/2026/2026-12-02_weekday_late_recovered.csv ] && [ ! -f locks/2026/revisions/2026-12-02_weekday_fbs_revision.csv ]; then
+            python - <<'PY'
+          import os
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from v3_weekly_lock import CFBD, fetch, capture, build_v2, asof_rows, save_lock
+          now = datetime.now(timezone.utc)
+          headers = {"Authorization": "Bearer " + os.environ["CFBD_API_KEY"]}
+          games, _ = fetch(CFBD, params={"year": 2026, "seasonType": "both"}, headers=headers)
+          previous, _ = fetch(CFBD, params={"year": 2025, "seasonType": "regular"}, headers=headers)
+          snapshot, _ = capture(now=now, games=games, season=2026)
+          ratings, _ = build_v2(previous, games, now)
+          rows = asof_rows(now, games, snapshot, ratings)
+          for row in rows:
+              row["lock_id"] = "weekday_fbs_revision"
+          target, _ = save_lock(now, rows, root=Path("locks/revisions"))
+          import hashlib
+          dest = Path("locks/2026/revisions/2026-12-02_weekday_fbs_revision.csv")
+          dest.parent.mkdir(parents=True, exist_ok=True)
+          with dest.open("xb") as out:
+              out.write(target.read_bytes())
+          dest.with_suffix(".sha256").write_text(hashlib.sha256(dest.read_bytes()).hexdigest() + "  " + dest.name + "\\n")
+          target.unlink()
+          target.with_suffix(".sha256").unlink()
+          PY
+          fi
       - name: Commit immutable dated lock and hash
         run: |
           git config user.name 'github-actions[bot]'
