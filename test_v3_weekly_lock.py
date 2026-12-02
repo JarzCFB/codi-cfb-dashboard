@@ -64,6 +64,16 @@ class WeeklyLockTests(unittest.TestCase):
         self.assertEqual(rows[0]["decision"], "PASS")
         self.assertEqual(rows[0]["reason"], "no_live_spread_quote")
 
+    def test_postseason_midweek_recovery(self):
+        now = datetime(2026, 12, 2, 14, 0, tzinfo=timezone.utc)
+        games = [{"id": 99, "startDate": "2026-12-05T01:00:00Z",
+                  "homeTeam": "Toledo", "awayTeam": "Akron", "seasonType": "postseason"}]
+        with patch.dict("os.environ", {"V3_MANUAL_LATE_LOCK": "1"}):
+            self.assertEqual(lock_window(now)[0], "weekday_late_recovered")
+            rows = asof_rows(now, games, [], {})
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(rows[0]["locked_at_utc"], "2026-12-02T14:00:00Z")
+
     def test_append_only_lock(self):
         rows = [dict(game_id="1", kickoff_utc="2026-11-18T01:00:00Z",
                      decision="PASS")]
