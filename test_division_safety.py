@@ -15,14 +15,14 @@ class DivisionSafetyTests(unittest.TestCase):
             with self.subTest(home=home, away=away):
                 self.assertEqual(matchup_status(home, away), 'FBS vs FBS')
 
-    def test_provisional_fbs_requires_verification(self):
-        # Do not silently allow transition teams until season-specific status is verified.
+    def test_2026_transition_teams_are_fbs_eligible(self):
+        # Explicit 2026 eligibility for Sacramento State and North Dakota State.
         for home, away in [
             ('UMass Minutemen', 'Sacramento State Hornets'),
             ('Sacramento State Hornets', 'North Dakota State Bison'),
         ]:
             with self.subTest(home=home, away=away):
-                self.assertEqual(matchup_status(home, away), 'Season-specific FBS status requires verification')
+                self.assertEqual(matchup_status(home, away), 'FBS vs FBS')
 
     def test_fcs_suppression(self):
         for home, away in [
