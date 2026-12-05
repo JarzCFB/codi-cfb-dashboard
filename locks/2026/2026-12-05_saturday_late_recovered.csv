@@ -1,0 +1,29 @@
+lock_id,season,game_id,kickoff_utc,home_team,away_team,locked_at_utc,decision,selection,sportsbook_key,sportsbook,spread,american_odds,v3_projected_home_margin,edge_points,reason,quote_captured_at_utc,market_last_update_utc,v1_v2_inputs_sha256
+saturday_late_recovered,2026,401937275,2026-12-05T17:00:00Z,Baldwin Wallace,Utica,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401869536,2026-12-05T17:00:00Z,Buffalo,Toledo,2026-12-05T16:16:58Z,PLAY,Buffalo,bovada,Bovada,8.0,-112.0,-2.14209,5.85791,edge_at_least_3,2026-12-05T16:16:58Z,2026-12-05T16:16:16Z,e0f690339f915b42be3507fc4d7b3457262113a90b0cdcbe5255380c6899485b
+saturday_late_recovered,2026,401937280,2026-12-05T17:00:00Z,Endicott,Springfield,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401934104,2026-12-05T17:00:00Z,Mercer,North Dakota,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401858318,2026-12-05T17:00:00Z,Miami,Wake Forest,2026-12-05T16:16:58Z,PASS,Miami,fanduel,FanDuel,-2.5,-124.0,3.92788,1.42788,edge_below_3,2026-12-05T16:16:58Z,2026-12-05T16:16:45Z,e0f690339f915b42be3507fc4d7b3457262113a90b0cdcbe5255380c6899485b
+saturday_late_recovered,2026,401937273,2026-12-05T17:00:00Z,SUNY Cortland,Merchant Marine,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401935693,2026-12-05T17:00:00Z,Southeastern Oklahoma State,Central Missouri,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401934110,2026-12-05T17:00:00Z,Youngstown State,Tennessee Tech,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401937294,2026-12-05T18:00:00Z,Ferris State,Michigan Tech,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401935694,2026-12-05T18:00:00Z,Northeastern State,Chadron State,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401937276,2026-12-05T18:00:00Z,Saint John's (MN),DePauw,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401937293,2026-12-05T18:00:00Z,Slippery Rock,Kutztown,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401937295,2026-12-05T18:00:00Z,UNC Pembroke,Carson Newman,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401937277,2026-12-05T18:00:00Z,Wheaton (IL),Christopher Newport,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401937274,2026-12-05T18:00:00Z,Wisconsin Platteville,Hardin Simmons,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401937278,2026-12-05T18:00:00Z,Wisconsin Whitewater,Mary Hardin Baylor,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401934108,2026-12-05T19:00:00Z,Lamar,Austin Peay,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401872642,2026-12-05T19:00:00Z,Prairie View A&M,Alabama A&M,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401934109,2026-12-05T19:00:00Z,Stephen F. Austin,Lehigh,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401937297,2026-12-05T20:00:00Z,CSU Pueblo,Harding,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401937279,2026-12-05T20:00:00Z,Linfield,Wartburg,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401934105,2026-12-05T20:00:00Z,Montana State,Harvard,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401934107,2026-12-05T20:00:00Z,South Dakota State,Weber State,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401869545,2026-12-05T21:00:00Z,Georgia,Texas,2026-12-05T16:16:58Z,PLAY,Georgia,fanduel,FanDuel,-7.5,-120.0,11.19282,3.69282,edge_at_least_3,2026-12-05T16:16:58Z,2026-12-05T16:16:45Z,e0f690339f915b42be3507fc4d7b3457262113a90b0cdcbe5255380c6899485b
+saturday_late_recovered,2026,401934106,2026-12-05T21:00:00Z,Tarleton State,Montana,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401869534,2026-12-06T01:00:00Z,Indiana,UCLA,2026-12-05T16:16:58Z,PLAY,UCLA,betrivers,BetRivers,14.5,-112.0,10.92139,3.57861,edge_at_least_3,2026-12-05T16:16:58Z,2026-12-05T16:16:33Z,e0f690339f915b42be3507fc4d7b3457262113a90b0cdcbe5255380c6899485b
+saturday_late_recovered,2026,401869532,2026-12-06T01:00:00Z,UTSA,North Texas,2026-12-05T16:16:58Z,PLAY,North Texas,betrivers,BetRivers,5.5,-113.0,-0.33479,5.83479,edge_at_least_3,2026-12-05T16:16:58Z,2026-12-05T16:16:33Z,e0f690339f915b42be3507fc4d7b3457262113a90b0cdcbe5255380c6899485b
+saturday_late_recovered,2026,401934103,2026-12-06T03:00:00Z,South Dakota,Northern Arizona,2026-12-05T16:16:58Z,PASS,,,,,,,,unsupported_division,,,
