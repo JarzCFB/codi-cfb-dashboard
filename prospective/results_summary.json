@@ -3,46 +3,46 @@
   "models": {
     "v1": {
       "selections": 359,
-      "settled": 353,
-      "wins": 162,
-      "losses": 189,
+      "settled": 356,
+      "wins": 164,
+      "losses": 190,
       "pushes": 2,
-      "net_units": -41.69703,
-      "roi_per_settled_selection": -0.118122,
-      "pending": 6,
+      "net_units": -41.058234,
+      "roi_per_settled_selection": -0.115332,
+      "pending": 3,
       "invalid_or_ambiguous": 0
     },
     "v2": {
       "selections": 331,
-      "settled": 327,
-      "wins": 168,
+      "settled": 328,
+      "wins": 169,
       "losses": 154,
       "pushes": 5,
-      "net_units": -1.771971,
-      "roi_per_settled_selection": -0.005419,
-      "pending": 4,
+      "net_units": -0.86288,
+      "roi_per_settled_selection": -0.002631,
+      "pending": 3,
       "invalid_or_ambiguous": 0
     },
     "v3": {
       "selections": 338,
-      "settled": 330,
-      "wins": 163,
-      "losses": 162,
+      "settled": 334,
+      "wins": 165,
+      "losses": 164,
       "pushes": 5,
-      "net_units": -14.19162,
-      "roi_per_settled_selection": -0.043005,
-      "pending": 8,
+      "net_units": -14.389672,
+      "roi_per_settled_selection": -0.043083,
+      "pending": 4,
       "invalid_or_ambiguous": 0
     }
   },
   "v3_edge_buckets": {
     "3_to_lt5": {
-      "settled": 225,
-      "wins": 106,
-      "losses": 115,
+      "settled": 229,
+      "wins": 108,
+      "losses": 117,
       "pushes": 4,
-      "net_units": -19.130568,
-      "roi_per_settled_selection": -0.085025
+      "net_units": -19.32862,
+      "roi_per_settled_selection": -0.084404
     },
     "5_to_lt7": {
       "settled": 71,
@@ -71,8 +71,8 @@
   },
   "pipeline_health": {
     "total_frozen_selections": 1028,
-    "settled": 1010,
-    "pending": 18,
+    "settled": 1018,
+    "pending": 10,
     "invalid_selection": 0,
     "ambiguous_result": 0,
     "missing_price": 0,

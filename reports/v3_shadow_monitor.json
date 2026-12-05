@@ -4,13 +4,13 @@
   "edge_thresholds": {
     "3": {
       "selections": 338,
-      "settled": 330,
-      "pending": 8,
-      "wins": 163,
-      "losses": 162,
+      "settled": 334,
+      "pending": 4,
+      "wins": 165,
+      "losses": 164,
       "pushes": 5,
-      "net_units": -14.19162,
-      "roi_per_settled_selection": -0.043005
+      "net_units": -14.389672,
+      "roi_per_settled_selection": -0.043083
     },
     "5": {
       "selections": 107,
@@ -56,23 +56,23 @@
     },
     "PASS": {
       "selections": 164,
-      "settled": 160,
-      "pending": 4,
-      "wins": 76,
+      "settled": 161,
+      "pending": 3,
+      "wins": 77,
       "losses": 82,
       "pushes": 2,
-      "net_units": -13.188136,
-      "roi_per_settled_selection": -0.082426
+      "net_units": -12.279045,
+      "roi_per_settled_selection": -0.076267
     },
     "UNCLASSIFIED": {
       "selections": 117,
-      "settled": 113,
-      "pending": 4,
-      "wins": 52,
-      "losses": 58,
+      "settled": 116,
+      "pending": 1,
+      "wins": 53,
+      "losses": 60,
       "pushes": 3,
-      "net_units": -10.796263,
-      "roi_per_settled_selection": -0.095542
+      "net_units": -11.903406,
+      "roi_per_settled_selection": -0.102616
     },
     "UNSTABLE": {
       "selections": 32,
@@ -87,27 +87,27 @@
   },
   "recent_settled_window": {
     "window_days": 14,
-    "through_kickoff_utc": "2026-11-29T02:30:00Z",
+    "through_kickoff_utc": "2026-12-05T17:00:00Z",
     "edge_thresholds": {
       "3": {
-        "selections": 82,
-        "settled": 82,
+        "selections": 65,
+        "settled": 65,
         "pending": 0,
-        "wins": 40,
-        "losses": 40,
-        "pushes": 2,
-        "net_units": -3.753595,
-        "roi_per_settled_selection": -0.045776
+        "wins": 35,
+        "losses": 29,
+        "pushes": 1,
+        "net_units": 2.673637,
+        "roi_per_settled_selection": 0.041133
       },
       "5": {
-        "selections": 15,
-        "settled": 15,
+        "selections": 9,
+        "settled": 9,
         "pending": 0,
-        "wins": 8,
-        "losses": 7,
+        "wins": 7,
+        "losses": 2,
         "pushes": 0,
-        "net_units": 0.322184,
-        "roi_per_settled_selection": 0.021479
+        "net_units": 4.488851,
+        "roi_per_settled_selection": 0.498761
       },
       "7": {
         "selections": 4,
@@ -138,13 +138,13 @@
     "thresholds": {
       "3": {
         "selections": 217,
-        "settled": 209,
-        "pending": 8,
-        "wins": 96,
-        "losses": 110,
+        "settled": 213,
+        "pending": 4,
+        "wins": 98,
+        "losses": 112,
         "pushes": 3,
-        "net_units": -23.180384,
-        "roi_per_settled_selection": -0.110911
+        "net_units": -23.378436,
+        "roi_per_settled_selection": -0.109758
       },
       "5": {
         "selections": 49,
@@ -3611,38 +3611,11 @@
   ],
   "future_pending_v3": [
     {
-      "kickoff_utc": "2026-12-05T01:00:00Z",
-      "selection": "Utah Utes",
-      "spread": "-2.5",
-      "american_odds": "-110.0",
-      "edge_points": "3.39365",
-      "sportsbook": "DraftKings",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-12-05T17:00:00Z",
-      "selection": "Buffalo Bulls",
-      "spread": "6.0",
-      "american_odds": "-110.0",
-      "edge_points": "3.34237",
-      "sportsbook": "DraftKings",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
       "kickoff_utc": "2026-12-06T01:00:00Z",
       "selection": "North Texas Mean Green",
       "spread": "7.5",
       "american_odds": "-110.0",
       "edge_points": "7.47585",
-      "sportsbook": "DraftKings",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-12-05T01:00:00Z",
-      "selection": "Boise State Broncos",
-      "spread": "-14.5",
-      "american_odds": "-112.0",
-      "edge_points": "3.18006",
       "sportsbook": "DraftKings",
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     },
@@ -3671,15 +3644,6 @@
       "american_odds": "-110.0",
       "edge_points": "3.07538",
       "sportsbook": "BetRivers",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-12-05T00:00:00Z",
-      "selection": "Georgia Southern Eagles",
-      "spread": "-2.0",
-      "american_odds": "-112.0",
-      "edge_points": "3.32756",
-      "sportsbook": "LowVig.ag",
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     }
   ]
