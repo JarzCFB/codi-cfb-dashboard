@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T09:09:13.614327Z",
+  "generated_at_utc": "2026-12-05T18:04:03.851756Z",
   "warning": "Earliest observed quote is not necessarily true opening line. Current edge uses frozen V3 margin and same sportsbook spread only; odds price eligibility is not revalidated.",
   "games": [
     {
@@ -20,7 +20,87 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-05T09:09:01Z"
+      "latest_seen_utc": "2026-12-05T18:03:53Z"
+    },
+    {
+      "kickoff_utc": "2026-12-06T01:00:00Z",
+      "away_team": "North Texas Mean Green",
+      "home_team": "UTSA Roadrunners",
+      "sportsbook": "BetOnline.ag",
+      "sportsbook_key": "betonlineag",
+      "first_home_spread": -7.0,
+      "latest_home_spread": -4.0,
+      "movement_points": 3.0,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-05T18:03:53Z"
+    },
+    {
+      "kickoff_utc": "2026-12-06T01:00:00Z",
+      "away_team": "North Texas Mean Green",
+      "home_team": "UTSA Roadrunners",
+      "sportsbook": "BetRivers",
+      "sportsbook_key": "betrivers",
+      "first_home_spread": -7.5,
+      "latest_home_spread": -4.5,
+      "movement_points": 3.0,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "7.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-05T18:03:53Z"
+    },
+    {
+      "kickoff_utc": "2026-12-06T01:00:00Z",
+      "away_team": "North Texas Mean Green",
+      "home_team": "UTSA Roadrunners",
+      "sportsbook": "BetUS",
+      "sportsbook_key": "betus",
+      "first_home_spread": -7.0,
+      "latest_home_spread": -4.0,
+      "movement_points": 3.0,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-05T18:03:53Z"
+    },
+    {
+      "kickoff_utc": "2026-12-06T01:00:00Z",
+      "away_team": "North Texas Mean Green",
+      "home_team": "UTSA Roadrunners",
+      "sportsbook": "Bovada",
+      "sportsbook_key": "bovada",
+      "first_home_spread": -7.5,
+      "latest_home_spread": -4.5,
+      "movement_points": 3.0,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "7.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-05T18:03:53Z"
     },
     {
       "kickoff_utc": "2026-12-06T01:00:00Z",
@@ -40,7 +120,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-05T09:09:01Z"
+      "latest_seen_utc": "2026-12-05T18:03:53Z"
     }
   ]
 }
