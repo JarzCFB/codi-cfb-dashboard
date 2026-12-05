@@ -8,7 +8,12 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/lock-v3-weekly.yml']
+    paths:
+      - '.github/workflows/lock-v3-weekly.yml'
+      - 'v3_weekly_lock.py'
+      - 'test_v3_weekly_lock.py'
+      - 'cfb_division_safety.py'
+      - 'test_division_safety.py'
   schedule:
     # UTC union of CST and CDT lock windows; local guard skips early runs.
     - cron: '0,17,37 13-16 * * 2,6'
