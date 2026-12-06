@@ -3,34 +3,34 @@
   "warning": "Retrospective performance is exploratory; no threshold is validated or applied to official V3",
   "edge_thresholds": {
     "3": {
-      "selections": 338,
-      "settled": 334,
-      "pending": 4,
-      "wins": 165,
+      "selections": 339,
+      "settled": 337,
+      "pending": 2,
+      "wins": 168,
       "losses": 164,
       "pushes": 5,
-      "net_units": -14.389672,
-      "roi_per_settled_selection": -0.043083
+      "net_units": -11.662399,
+      "roi_per_settled_selection": -0.034607
     },
     "5": {
-      "selections": 107,
-      "settled": 105,
+      "selections": 108,
+      "settled": 106,
       "pending": 2,
-      "wins": 57,
+      "wins": 58,
       "losses": 47,
       "pushes": 1,
-      "net_units": 4.938948,
-      "roi_per_settled_selection": 0.047038
+      "net_units": 5.848039,
+      "roi_per_settled_selection": 0.05517
     },
     "7": {
-      "selections": 36,
-      "settled": 34,
+      "selections": 37,
+      "settled": 35,
       "pending": 2,
-      "wins": 21,
+      "wins": 22,
       "losses": 13,
       "pushes": 0,
-      "net_units": 6.288833,
-      "roi_per_settled_selection": 0.184966
+      "net_units": 7.197924,
+      "roi_per_settled_selection": 0.205655
     },
     "10": {
       "selections": 9,
@@ -56,23 +56,23 @@
     },
     "PASS": {
       "selections": 164,
-      "settled": 161,
-      "pending": 3,
-      "wins": 77,
+      "settled": 163,
+      "pending": 1,
+      "wins": 79,
       "losses": 82,
       "pushes": 2,
-      "net_units": -12.279045,
-      "roi_per_settled_selection": -0.076267
+      "net_units": -10.460863,
+      "roi_per_settled_selection": -0.064177
     },
     "UNCLASSIFIED": {
-      "selections": 117,
-      "settled": 116,
+      "selections": 118,
+      "settled": 117,
       "pending": 1,
-      "wins": 53,
+      "wins": 54,
       "losses": 60,
       "pushes": 3,
-      "net_units": -11.903406,
-      "roi_per_settled_selection": -0.102616
+      "net_units": -10.994315,
+      "roi_per_settled_selection": -0.093969
     },
     "UNSTABLE": {
       "selections": 32,
@@ -87,27 +87,27 @@
   },
   "recent_settled_window": {
     "window_days": 14,
-    "through_kickoff_utc": "2026-12-05T17:00:00Z",
+    "through_kickoff_utc": "2026-12-06T01:00:00Z",
     "edge_thresholds": {
       "3": {
-        "selections": 65,
-        "settled": 65,
+        "selections": 48,
+        "settled": 48,
         "pending": 0,
-        "wins": 35,
-        "losses": 29,
+        "wins": 31,
+        "losses": 16,
         "pushes": 1,
-        "net_units": 2.673637,
-        "roi_per_settled_selection": 0.041133
+        "net_units": 11.945763,
+        "roi_per_settled_selection": 0.24887
       },
       "5": {
-        "selections": 9,
-        "settled": 9,
+        "selections": 7,
+        "settled": 7,
         "pending": 0,
-        "wins": 7,
-        "losses": 2,
+        "wins": 6,
+        "losses": 1,
         "pushes": 0,
-        "net_units": 4.488851,
-        "roi_per_settled_selection": 0.498761
+        "net_units": 4.57976,
+        "roi_per_settled_selection": 0.654251
       },
       "7": {
         "selections": 4,
@@ -137,34 +137,34 @@
     "warning": "Descriptive shadow comparison, not a betting recommendation or a change to official V3",
     "thresholds": {
       "3": {
-        "selections": 217,
-        "settled": 213,
-        "pending": 4,
-        "wins": 98,
+        "selections": 218,
+        "settled": 216,
+        "pending": 2,
+        "wins": 101,
         "losses": 112,
         "pushes": 3,
-        "net_units": -23.378436,
-        "roi_per_settled_selection": -0.109758
+        "net_units": -20.651163,
+        "roi_per_settled_selection": -0.095607
       },
       "5": {
-        "selections": 49,
-        "settled": 47,
+        "selections": 50,
+        "settled": 48,
         "pending": 2,
-        "wins": 20,
+        "wins": 21,
         "losses": 27,
         "pushes": 0,
-        "net_units": -8.80021,
-        "roi_per_settled_selection": -0.187239
+        "net_units": -7.891119,
+        "roi_per_settled_selection": -0.164398
       },
       "7": {
-        "selections": 14,
-        "settled": 12,
+        "selections": 15,
+        "settled": 13,
         "pending": 2,
-        "wins": 8,
+        "wins": 9,
         "losses": 4,
         "pushes": 0,
-        "net_units": 3.500243,
-        "roi_per_settled_selection": 0.291687
+        "net_units": 4.409334,
+        "roi_per_settled_selection": 0.33918
       },
       "10": {
         "selections": 0,
@@ -179,10 +179,11 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 117,
+  "unclassified_v3_count": 118,
   "classification_coverage": {
     "counts": {
       "CLASSIFIED": 221,
+      "COHORT_NOT_GENERATED": 1,
       "MISSING_V1": 49,
       "MISSING_V1_AND_V2": 27,
       "MISSING_V2": 41
@@ -1122,6 +1123,14 @@
         "kickoff_utc": "2026-12-05T00:00:00Z",
         "matchup": "Louisiana Tech Bulldogs at Georgia Southern Eagles",
         "reason": "MISSING_V1_AND_V2",
+        "note": "V1/V2 selection absence does not imply a missing model rating"
+      },
+      {
+        "season": "2026",
+        "game_id": "72454370ae4133ce910736bd79a3035c",
+        "kickoff_utc": "2026-12-20T00:30:00Z",
+        "matchup": "Boise State Broncos at Texas Longhorns",
+        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       }
     ],
@@ -3616,18 +3625,15 @@
       "game_id": "948338a4774b4264af4f2c4b4d603099",
       "kickoff_utc": "2026-12-05T00:00:00Z",
       "matchup": "Louisiana Tech Bulldogs at Georgia Southern Eagles"
+    },
+    {
+      "season": "2026",
+      "game_id": "72454370ae4133ce910736bd79a3035c",
+      "kickoff_utc": "2026-12-20T00:30:00Z",
+      "matchup": "Boise State Broncos at Texas Longhorns"
     }
   ],
   "future_pending_v3": [
-    {
-      "kickoff_utc": "2026-12-06T01:00:00Z",
-      "selection": "North Texas Mean Green",
-      "spread": "7.5",
-      "american_odds": "-110.0",
-      "edge_points": "7.47585",
-      "sportsbook": "DraftKings",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
     {
       "kickoff_utc": "2026-12-12T20:00:00Z",
       "selection": "Army Black Knights",
@@ -3638,21 +3644,12 @@
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     },
     {
-      "kickoff_utc": "2026-12-05T21:00:00Z",
-      "selection": "Georgia Bulldogs",
-      "spread": "-7.5",
-      "american_odds": "-110.0",
-      "edge_points": "3.71619",
-      "sportsbook": "MyBookie.ag",
-      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
-    },
-    {
-      "kickoff_utc": "2026-12-06T01:00:00Z",
-      "selection": "UCLA Bruins",
-      "spread": "14.0",
-      "american_odds": "-110.0",
-      "edge_points": "3.07538",
-      "sportsbook": "BetRivers",
+      "kickoff_utc": "2026-12-20T00:30:00Z",
+      "selection": "Boise State Broncos",
+      "spread": "21.0",
+      "american_odds": "-106.0",
+      "edge_points": "8.70455",
+      "sportsbook": "LowVig.ag",
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     }
   ]
