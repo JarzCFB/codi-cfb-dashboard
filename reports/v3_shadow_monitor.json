@@ -55,9 +55,9 @@
       "roi_per_settled_selection": 0.295358
     },
     "PASS": {
-      "selections": 164,
+      "selections": 165,
       "settled": 163,
-      "pending": 1,
+      "pending": 2,
       "wins": 79,
       "losses": 82,
       "pushes": 2,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.064177
     },
     "UNCLASSIFIED": {
-      "selections": 118,
+      "selections": 117,
       "settled": 117,
-      "pending": 1,
+      "pending": 0,
       "wins": 54,
       "losses": 60,
       "pushes": 3,
@@ -179,11 +179,10 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 118,
+  "unclassified_v3_count": 117,
   "classification_coverage": {
     "counts": {
-      "CLASSIFIED": 221,
-      "COHORT_NOT_GENERATED": 1,
+      "CLASSIFIED": 222,
       "MISSING_V1": 49,
       "MISSING_V1_AND_V2": 27,
       "MISSING_V2": 41
@@ -1123,14 +1122,6 @@
         "kickoff_utc": "2026-12-05T00:00:00Z",
         "matchup": "Louisiana Tech Bulldogs at Georgia Southern Eagles",
         "reason": "MISSING_V1_AND_V2",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "72454370ae4133ce910736bd79a3035c",
-        "kickoff_utc": "2026-12-20T00:30:00Z",
-        "matchup": "Boise State Broncos at Texas Longhorns",
-        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       }
     ],
@@ -3625,12 +3616,6 @@
       "game_id": "948338a4774b4264af4f2c4b4d603099",
       "kickoff_utc": "2026-12-05T00:00:00Z",
       "matchup": "Louisiana Tech Bulldogs at Georgia Southern Eagles"
-    },
-    {
-      "season": "2026",
-      "game_id": "72454370ae4133ce910736bd79a3035c",
-      "kickoff_utc": "2026-12-20T00:30:00Z",
-      "matchup": "Boise State Broncos at Texas Longhorns"
     }
   ],
   "future_pending_v3": [
