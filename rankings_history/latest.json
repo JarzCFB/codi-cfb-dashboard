@@ -1,5 +1,5 @@
 {
-  "published_central": "2026-11-29T18:22:10.724350-06:00",
+  "published_central": "2026-12-06T18:18:36.104082-06:00",
   "season": 2026,
   "v2_parameters": {
     "home_adv": 2.5,
@@ -7,976 +7,976 @@
     "prior_weight": 0.5
   },
   "games_used": {
-    "previous_games": 762,
-    "current_games": 743,
-    "prior_teams": 136
+    "previous_games": 763,
+    "current_games": 774,
+    "prior_teams": 137
   },
   "rankings": [
     {
       "team": "georgia",
-      "power_rating": 24.603300737896532,
+      "power_rating": 25.053823171912935,
       "rank": 1,
       "last_week_rank": 1,
       "movement": 0
     },
     {
       "team": "notre dame",
-      "power_rating": 22.111891738086992,
+      "power_rating": 22.126453114169234,
       "rank": 2,
       "last_week_rank": 2,
       "movement": 0
     },
     {
       "team": "ohio state",
-      "power_rating": 18.74425875375183,
+      "power_rating": 18.813711497969113,
       "rank": 3,
-      "last_week_rank": 6,
-      "movement": 3
+      "last_week_rank": 3,
+      "movement": 0
     },
     {
       "team": "miami",
-      "power_rating": 17.900842124125656,
+      "power_rating": 17.596669056895724,
       "rank": 4,
       "last_week_rank": 4,
       "movement": 0
     },
     {
       "team": "texas",
-      "power_rating": 17.756689460801347,
+      "power_rating": 17.34275575680646,
       "rank": 5,
       "last_week_rank": 5,
       "movement": 0
     },
     {
-      "team": "alabama",
-      "power_rating": 16.85617592199125,
-      "rank": 6,
-      "last_week_rank": 3,
-      "movement": -3
-    },
-    {
       "team": "wake forest",
-      "power_rating": 16.820497328374493,
-      "rank": 7,
+      "power_rating": 17.25124360320507,
+      "rank": 6,
       "last_week_rank": 7,
-      "movement": 0
-    },
-    {
-      "team": "indiana",
-      "power_rating": 16.067999380393097,
-      "rank": 8,
-      "last_week_rank": 9,
       "movement": 1
     },
     {
-      "team": "utah",
-      "power_rating": 16.055384095264404,
-      "rank": 9,
-      "last_week_rank": 8,
+      "team": "alabama",
+      "power_rating": 16.87176832231128,
+      "rank": 7,
+      "last_week_rank": 6,
       "movement": -1
     },
     {
+      "team": "indiana",
+      "power_rating": 16.154453226822802,
+      "rank": 8,
+      "last_week_rank": 8,
+      "movement": 0
+    },
+    {
+      "team": "utah",
+      "power_rating": 15.878370566973464,
+      "rank": 9,
+      "last_week_rank": 9,
+      "movement": 0
+    },
+    {
       "team": "tennessee",
-      "power_rating": 14.673528939968866,
+      "power_rating": 14.633126764058973,
       "rank": 10,
       "last_week_rank": 10,
       "movement": 0
     },
     {
       "team": "lsu",
-      "power_rating": 14.289243901879987,
+      "power_rating": 14.184349303441353,
       "rank": 11,
-      "last_week_rank": 12,
+      "last_week_rank": 11,
+      "movement": 0
+    },
+    {
+      "team": "texas tech",
+      "power_rating": 13.892479477952918,
+      "rank": 12,
+      "last_week_rank": 13,
       "movement": 1
     },
     {
       "team": "iowa",
-      "power_rating": 13.68170800028551,
-      "rank": 12,
-      "last_week_rank": 14,
-      "movement": 2
-    },
-    {
-      "team": "texas tech",
-      "power_rating": 13.609780966831758,
+      "power_rating": 13.840605835652458,
       "rank": 13,
-      "last_week_rank": 13,
-      "movement": 0
+      "last_week_rank": 12,
+      "movement": -1
     },
     {
       "team": "oregon",
-      "power_rating": 12.948652666377846,
+      "power_rating": 13.031953193890635,
       "rank": 14,
-      "last_week_rank": 11,
-      "movement": -3
+      "last_week_rank": 14,
+      "movement": 0
     },
     {
       "team": "ole miss",
-      "power_rating": 12.342873725398753,
+      "power_rating": 12.340923402568093,
       "rank": 15,
       "last_week_rank": 15,
       "movement": 0
     },
     {
       "team": "usc",
-      "power_rating": 11.75971595692517,
+      "power_rating": 11.948996746108785,
       "rank": 16,
-      "last_week_rank": 21,
-      "movement": 5
+      "last_week_rank": 16,
+      "movement": 0
     },
     {
       "team": "byu",
-      "power_rating": 10.932347744484131,
+      "power_rating": 10.9571144379654,
       "rank": 17,
-      "last_week_rank": 20,
-      "movement": 3
+      "last_week_rank": 17,
+      "movement": 0
     },
     {
       "team": "arizona",
-      "power_rating": 10.561759906040656,
+      "power_rating": 10.685309634268057,
       "rank": 18,
-      "last_week_rank": 19,
+      "last_week_rank": 18,
+      "movement": 0
+    },
+    {
+      "team": "nebraska",
+      "power_rating": 10.099387015334472,
+      "rank": 19,
+      "last_week_rank": 20,
       "movement": 1
     },
     {
       "team": "louisville",
-      "power_rating": 9.936918612823309,
-      "rank": 19,
-      "last_week_rank": 18,
+      "power_rating": 9.979510129166854,
+      "rank": 20,
+      "last_week_rank": 19,
       "movement": -1
     },
     {
-      "team": "nebraska",
-      "power_rating": 9.775836411324324,
-      "rank": 20,
-      "last_week_rank": 17,
-      "movement": -3
-    },
-    {
       "team": "oklahoma",
-      "power_rating": 9.278598399364427,
+      "power_rating": 9.266330344538883,
       "rank": 21,
-      "last_week_rank": 24,
-      "movement": 3
-    },
-    {
-      "team": "new mexico",
-      "power_rating": 9.25849838590926,
-      "rank": 22,
-      "last_week_rank": 25,
-      "movement": 3
-    },
-    {
-      "team": "liberty",
-      "power_rating": 9.182609103006858,
-      "rank": 23,
-      "last_week_rank": 23,
+      "last_week_rank": 21,
       "movement": 0
     },
     {
       "team": "james madison",
-      "power_rating": 8.898115397151667,
-      "rank": 24,
-      "last_week_rank": 35,
-      "movement": 11
-    },
-    {
-      "team": "northwestern",
-      "power_rating": 8.76189397638334,
-      "rank": 25,
-      "last_week_rank": 26,
-      "movement": 1
-    },
-    {
-      "team": "boise state",
-      "power_rating": 8.758429991802322,
-      "rank": 26,
-      "last_week_rank": 22,
-      "movement": -4
-    },
-    {
-      "team": "wisconsin",
-      "power_rating": 8.70939209173098,
-      "rank": 27,
-      "last_week_rank": 29,
+      "power_rating": 8.978568472376159,
+      "rank": 22,
+      "last_week_rank": 24,
       "movement": 2
     },
     {
+      "team": "northwestern",
+      "power_rating": 8.909111165850623,
+      "rank": 23,
+      "last_week_rank": 25,
+      "movement": 2
+    },
+    {
+      "team": "wisconsin",
+      "power_rating": 8.821456208125147,
+      "rank": 24,
+      "last_week_rank": 27,
+      "movement": 3
+    },
+    {
+      "team": "new mexico",
+      "power_rating": 8.813450434913127,
+      "rank": 25,
+      "last_week_rank": 22,
+      "movement": -3
+    },
+    {
+      "team": "boise state",
+      "power_rating": 8.747701876347962,
+      "rank": 26,
+      "last_week_rank": 26,
+      "movement": 0
+    },
+    {
       "team": "ucla",
-      "power_rating": 8.609603387628907,
+      "power_rating": 8.697614276126169,
+      "rank": 27,
+      "last_week_rank": 28,
+      "movement": 1
+    },
+    {
+      "team": "liberty",
+      "power_rating": 8.270374441006345,
       "rank": 28,
-      "last_week_rank": 16,
-      "movement": -12
+      "last_week_rank": 23,
+      "movement": -5
     },
     {
       "team": "missouri",
-      "power_rating": 8.147203736568637,
+      "power_rating": 8.141760134044883,
       "rank": 29,
-      "last_week_rank": 28,
-      "movement": -1
+      "last_week_rank": 29,
+      "movement": 0
     },
     {
       "team": "penn state",
-      "power_rating": 7.8139301106242405,
+      "power_rating": 7.931691527078597,
       "rank": 30,
-      "last_week_rank": 27,
-      "movement": -3
+      "last_week_rank": 30,
+      "movement": 0
     },
     {
       "team": "florida",
-      "power_rating": 7.694870714484133,
+      "power_rating": 7.695556645008253,
       "rank": 31,
-      "last_week_rank": 34,
-      "movement": 3
+      "last_week_rank": 31,
+      "movement": 0
     },
     {
       "team": "auburn",
-      "power_rating": 7.550841483550159,
+      "power_rating": 7.564078428392759,
       "rank": 32,
-      "last_week_rank": 36,
-      "movement": 4
+      "last_week_rank": 32,
+      "movement": 0
     },
     {
       "team": "baylor",
-      "power_rating": 6.888994942132297,
+      "power_rating": 6.860171098505739,
       "rank": 33,
-      "last_week_rank": 31,
-      "movement": -2
+      "last_week_rank": 33,
+      "movement": 0
     },
     {
       "team": "duke",
-      "power_rating": 6.8149761068173795,
+      "power_rating": 6.84640902553932,
       "rank": 34,
-      "last_week_rank": 30,
-      "movement": -4
+      "last_week_rank": 34,
+      "movement": 0
     },
     {
       "team": "washington",
-      "power_rating": 6.592001372506198,
+      "power_rating": 6.7100916906749255,
       "rank": 35,
-      "last_week_rank": 39,
-      "movement": 4
+      "last_week_rank": 35,
+      "movement": 0
     },
     {
       "team": "houston",
-      "power_rating": 6.566877486589911,
+      "power_rating": 6.694171571216498,
       "rank": 36,
-      "last_week_rank": 33,
-      "movement": -3
-    },
-    {
-      "team": "texas a and m",
-      "power_rating": 5.252432875621241,
-      "rank": 37,
-      "last_week_rank": 40,
-      "movement": 3
+      "last_week_rank": 36,
+      "movement": 0
     },
     {
       "team": "georgia southern",
-      "power_rating": 5.10900740664289,
-      "rank": 38,
-      "last_week_rank": 51,
-      "movement": 13
+      "power_rating": 6.2335149560921135,
+      "rank": 37,
+      "last_week_rank": 38,
+      "movement": 1
     },
     {
-      "team": "oklahoma state",
-      "power_rating": 5.104351246198188,
-      "rank": 39,
-      "last_week_rank": 38,
+      "team": "texas a and m",
+      "power_rating": 5.204117116708561,
+      "rank": 38,
+      "last_week_rank": 37,
       "movement": -1
     },
     {
+      "team": "oklahoma state",
+      "power_rating": 5.15870404205937,
+      "rank": 39,
+      "last_week_rank": 39,
+      "movement": 0
+    },
+    {
       "team": "memphis",
-      "power_rating": 4.9625811453579525,
+      "power_rating": 4.991670668232124,
       "rank": 40,
-      "last_week_rank": 32,
-      "movement": -8
+      "last_week_rank": 40,
+      "movement": 0
     },
     {
       "team": "south carolina",
-      "power_rating": 4.8557644595371245,
+      "power_rating": 4.821607676023349,
       "rank": 41,
       "last_week_rank": 41,
       "movement": 0
     },
     {
       "team": "north texas",
-      "power_rating": 4.781164587085735,
+      "power_rating": 4.740249323836524,
       "rank": 42,
       "last_week_rank": 42,
       "movement": 0
     },
     {
       "team": "kentucky",
-      "power_rating": 4.558163973311276,
+      "power_rating": 4.552236863731652,
       "rank": 43,
       "last_week_rank": 43,
       "movement": 0
     },
     {
-      "team": "oregon state",
-      "power_rating": 3.9586767334249613,
+      "team": "north dakota state",
+      "power_rating": 4.4716490754777,
       "rank": 44,
-      "last_week_rank": 54,
-      "movement": 10
+      "last_week_rank": null,
+      "movement": null
+    },
+    {
+      "team": "oregon state",
+      "power_rating": 4.3416450204524395,
+      "rank": 45,
+      "last_week_rank": 44,
+      "movement": -1
     },
     {
       "team": "north carolina",
-      "power_rating": 3.7939395806655667,
-      "rank": 45,
-      "last_week_rank": 52,
-      "movement": 7
-    },
-    {
-      "team": "kansas",
-      "power_rating": 3.298829738126871,
+      "power_rating": 3.8026396157717226,
       "rank": 46,
-      "last_week_rank": 49,
-      "movement": 3
-    },
-    {
-      "team": "louisiana tech",
-      "power_rating": 3.2494155508786497,
-      "rank": 47,
-      "last_week_rank": 37,
-      "movement": -10
+      "last_week_rank": 45,
+      "movement": -1
     },
     {
       "team": "texas state",
-      "power_rating": 3.146306471414228,
+      "power_rating": 3.368328250269343,
+      "rank": 47,
+      "last_week_rank": 48,
+      "movement": 1
+    },
+    {
+      "team": "kansas",
+      "power_rating": 3.2939789456788633,
       "rank": 48,
-      "last_week_rank": 44,
-      "movement": -4
+      "last_week_rank": 46,
+      "movement": -2
     },
     {
       "team": "illinois",
-      "power_rating": 2.9957608560500844,
+      "power_rating": 3.075321764997734,
       "rank": 49,
-      "last_week_rank": 45,
-      "movement": -4
+      "last_week_rank": 49,
+      "movement": 0
     },
     {
       "team": "virginia",
-      "power_rating": 2.89207789007941,
+      "power_rating": 2.933720638544223,
       "rank": 50,
-      "last_week_rank": 58,
-      "movement": 8
+      "last_week_rank": 50,
+      "movement": 0
     },
     {
       "team": "smu",
-      "power_rating": 2.555615115521939,
+      "power_rating": 2.5923701579643827,
       "rank": 51,
-      "last_week_rank": 47,
-      "movement": -4
+      "last_week_rank": 51,
+      "movement": 0
     },
     {
       "team": "iowa state",
-      "power_rating": 2.4338831178838367,
+      "power_rating": 2.5683063667671426,
       "rank": 52,
-      "last_week_rank": 57,
-      "movement": 5
+      "last_week_rank": 52,
+      "movement": 0
     },
     {
       "team": "tcu",
-      "power_rating": 2.3024477793236864,
+      "power_rating": 2.322771021939378,
       "rank": 53,
-      "last_week_rank": 50,
-      "movement": -3
-    },
-    {
-      "team": "air force",
-      "power_rating": 2.207172390676373,
-      "rank": 54,
-      "last_week_rank": 48,
-      "movement": -6
+      "last_week_rank": 53,
+      "movement": 0
     },
     {
       "team": "tulsa",
-      "power_rating": 2.1398956837459946,
+      "power_rating": 2.146669242889806,
+      "rank": 54,
+      "last_week_rank": 55,
+      "movement": 1
+    },
+    {
+      "team": "louisiana tech",
+      "power_rating": 2.14042222321097,
       "rank": 55,
-      "last_week_rank": 53,
+      "last_week_rank": 47,
+      "movement": -8
+    },
+    {
+      "team": "air force",
+      "power_rating": 1.8299119078803754,
+      "rank": 56,
+      "last_week_rank": 54,
       "movement": -2
     },
     {
       "team": "michigan",
-      "power_rating": 1.5401608343638309,
-      "rank": 56,
-      "last_week_rank": 46,
-      "movement": -10
-    },
-    {
-      "team": "utsa",
-      "power_rating": 1.3774130499980717,
+      "power_rating": 1.6327005895960682,
       "rank": 57,
-      "last_week_rank": 60,
-      "movement": 3
-    },
-    {
-      "team": "toledo",
-      "power_rating": 1.235364199702662,
-      "rank": 58,
-      "last_week_rank": 59,
-      "movement": 1
-    },
-    {
-      "team": "clemson",
-      "power_rating": 0.8786093139368601,
-      "rank": 59,
-      "last_week_rank": 63,
-      "movement": 4
-    },
-    {
-      "team": "florida state",
-      "power_rating": 0.6082313467241114,
-      "rank": 60,
       "last_week_rank": 56,
-      "movement": -4
-    },
-    {
-      "team": "arkansas",
-      "power_rating": 0.07070881906468512,
-      "rank": 61,
-      "last_week_rank": 64,
-      "movement": 3
-    },
-    {
-      "team": "army",
-      "power_rating": -0.01957149918906216,
-      "rank": 62,
-      "last_week_rank": 69,
-      "movement": 7
-    },
-    {
-      "team": "mississippi state",
-      "power_rating": -0.03576907978408601,
-      "rank": 63,
-      "last_week_rank": 62,
       "movement": -1
     },
     {
-      "team": "south florida",
-      "power_rating": -0.14862672435527002,
-      "rank": 64,
-      "last_week_rank": 68,
-      "movement": 4
+      "team": "utsa",
+      "power_rating": 1.5045009781548644,
+      "rank": 58,
+      "last_week_rank": 57,
+      "movement": -1
     },
     {
-      "team": "jacksonville state",
-      "power_rating": -0.1621234062048555,
-      "rank": 65,
-      "last_week_rank": 75,
-      "movement": 10
-    },
-    {
-      "team": "uconn",
-      "power_rating": -0.17437507454640228,
-      "rank": 66,
-      "last_week_rank": 72,
-      "movement": 6
-    },
-    {
-      "team": "louisiana",
-      "power_rating": -0.34039259945046,
-      "rank": 67,
-      "last_week_rank": 67,
+      "team": "clemson",
+      "power_rating": 0.9396240806666356,
+      "rank": 59,
+      "last_week_rank": 59,
       "movement": 0
     },
     {
-      "team": "pittsburgh",
-      "power_rating": -0.7411181810808117,
-      "rank": 68,
-      "last_week_rank": 55,
-      "movement": -13
+      "team": "toledo",
+      "power_rating": 0.8083346272513635,
+      "rank": 60,
+      "last_week_rank": 58,
+      "movement": -2
     },
     {
-      "team": "unlv",
-      "power_rating": -0.7686374083273618,
-      "rank": 69,
-      "last_week_rank": 78,
-      "movement": 9
+      "team": "florida state",
+      "power_rating": 0.5960287071021816,
+      "rank": 61,
+      "last_week_rank": 60,
+      "movement": -1
     },
     {
-      "team": "vanderbilt",
-      "power_rating": -0.7721153114974175,
-      "rank": 70,
-      "last_week_rank": 71,
+      "team": "fresno state",
+      "power_rating": 0.252101675110961,
+      "rank": 62,
+      "last_week_rank": 75,
+      "movement": 13
+    },
+    {
+      "team": "arkansas",
+      "power_rating": 0.048994862014073874,
+      "rank": 63,
+      "last_week_rank": 61,
+      "movement": -2
+    },
+    {
+      "team": "mississippi state",
+      "power_rating": -0.0682965520062294,
+      "rank": 64,
+      "last_week_rank": 63,
+      "movement": -1
+    },
+    {
+      "team": "uconn",
+      "power_rating": -0.0735687898111243,
+      "rank": 65,
+      "last_week_rank": 66,
       "movement": 1
     },
     {
-      "team": "ucf",
-      "power_rating": -0.8338400719483545,
-      "rank": 71,
-      "last_week_rank": 61,
-      "movement": -10
+      "team": "south florida",
+      "power_rating": -0.09483197326722803,
+      "rank": 66,
+      "last_week_rank": 64,
+      "movement": -2
     },
     {
-      "team": "arizona state",
-      "power_rating": -0.9502324565079552,
+      "team": "army",
+      "power_rating": -0.10562265325865214,
+      "rank": 67,
+      "last_week_rank": 62,
+      "movement": -5
+    },
+    {
+      "team": "unlv",
+      "power_rating": -0.2599630314349216,
+      "rank": 68,
+      "last_week_rank": 69,
+      "movement": 1
+    },
+    {
+      "team": "jacksonville state",
+      "power_rating": -0.31569217981907405,
+      "rank": 69,
+      "last_week_rank": 65,
+      "movement": -4
+    },
+    {
+      "team": "louisiana",
+      "power_rating": -0.3963419427358744,
+      "rank": 70,
+      "last_week_rank": 67,
+      "movement": -3
+    },
+    {
+      "team": "pittsburgh",
+      "power_rating": -0.7089234548425607,
+      "rank": 71,
+      "last_week_rank": 68,
+      "movement": -3
+    },
+    {
+      "team": "vanderbilt",
+      "power_rating": -0.7498312346292078,
       "rank": 72,
       "last_week_rank": 70,
       "movement": -2
     },
     {
-      "team": "western michigan",
-      "power_rating": -1.136813609396045,
+      "team": "ucf",
+      "power_rating": -0.7964045520092361,
       "rank": 73,
-      "last_week_rank": 66,
-      "movement": -7
+      "last_week_rank": 71,
+      "movement": -2
+    },
+    {
+      "team": "western michigan",
+      "power_rating": -0.9211488419436391,
+      "rank": 74,
+      "last_week_rank": 73,
+      "movement": -1
+    },
+    {
+      "team": "arizona state",
+      "power_rating": -0.9569979978240318,
+      "rank": 75,
+      "last_week_rank": 72,
+      "movement": -3
     },
     {
       "team": "florida atlantic",
-      "power_rating": -1.30105826299361,
-      "rank": 74,
-      "last_week_rank": 86,
-      "movement": 12
-    },
-    {
-      "team": "fresno state",
-      "power_rating": -1.5762351367842822,
-      "rank": 75,
-      "last_week_rank": 65,
-      "movement": -10
+      "power_rating": -1.2964902421623925,
+      "rank": 76,
+      "last_week_rank": 74,
+      "movement": -2
     },
     {
       "team": "michigan state",
-      "power_rating": -1.6012694314328855,
-      "rank": 76,
+      "power_rating": -1.5154912010547237,
+      "rank": 77,
       "last_week_rank": 76,
+      "movement": -1
+    },
+    {
+      "team": "utah state",
+      "power_rating": -1.6688409967732298,
+      "rank": 78,
+      "last_week_rank": 78,
       "movement": 0
     },
     {
       "team": "navy",
-      "power_rating": -1.6690641926216894,
-      "rank": 77,
-      "last_week_rank": 73,
-      "movement": -4
-    },
-    {
-      "team": "utah state",
-      "power_rating": -1.91309506597236,
-      "rank": 78,
-      "last_week_rank": 82,
-      "movement": 4
+      "power_rating": -1.68453416237371,
+      "rank": 79,
+      "last_week_rank": 77,
+      "movement": -2
     },
     {
       "team": "cincinnati",
-      "power_rating": -2.1748181904008552,
-      "rank": 79,
-      "last_week_rank": 74,
-      "movement": -5
+      "power_rating": -2.096523190243034,
+      "rank": 80,
+      "last_week_rank": 79,
+      "movement": -1
     },
     {
       "team": "minnesota",
-      "power_rating": -2.2072185736386185,
-      "rank": 80,
-      "last_week_rank": 77,
-      "movement": -3
+      "power_rating": -2.109963111459378,
+      "rank": 81,
+      "last_week_rank": 80,
+      "movement": -1
     },
     {
       "team": "west virginia",
-      "power_rating": -2.3521056348323057,
-      "rank": 81,
-      "last_week_rank": 79,
-      "movement": -2
+      "power_rating": -2.3041007703183385,
+      "rank": 82,
+      "last_week_rank": 81,
+      "movement": -1
     },
     {
       "team": "kansas state",
-      "power_rating": -2.873537912827213,
-      "rank": 82,
-      "last_week_rank": 80,
-      "movement": -2
+      "power_rating": -2.81517834294407,
+      "rank": 83,
+      "last_week_rank": 82,
+      "movement": -1
     },
     {
       "team": "purdue",
-      "power_rating": -3.2712557330569583,
-      "rank": 83,
-      "last_week_rank": 84,
-      "movement": 1
+      "power_rating": -3.177473416943793,
+      "rank": 84,
+      "last_week_rank": 83,
+      "movement": -1
     },
     {
       "team": "colorado",
-      "power_rating": -3.487320264723522,
-      "rank": 84,
-      "last_week_rank": 94,
-      "movement": 10
-    },
-    {
-      "team": "wyoming",
-      "power_rating": -3.9399248035939607,
+      "power_rating": -3.4435816822430945,
       "rank": 85,
-      "last_week_rank": 88,
-      "movement": 3
+      "last_week_rank": 84,
+      "movement": -1
     },
     {
-      "team": "virginia tech",
-      "power_rating": -3.9579263680531938,
+      "team": "ohio",
+      "power_rating": -3.7171363861536997,
       "rank": 86,
-      "last_week_rank": 81,
-      "movement": -5
-    },
-    {
-      "team": "washington state",
-      "power_rating": -4.037127392623371,
-      "rank": 87,
-      "last_week_rank": 91,
-      "movement": 4
-    },
-    {
-      "team": "nevada",
-      "power_rating": -4.057953838062265,
-      "rank": 88,
-      "last_week_rank": 83,
-      "movement": -5
-    },
-    {
-      "team": "maryland",
-      "power_rating": -4.1355342515483215,
-      "rank": 89,
-      "last_week_rank": 95,
-      "movement": 6
+      "last_week_rank": 101,
+      "movement": 15
     },
     {
       "team": "buffalo",
-      "power_rating": -4.261457931681129,
-      "rank": 90,
+      "power_rating": -3.7240797380538475,
+      "rank": 87,
       "last_week_rank": 90,
-      "movement": 0
+      "movement": 3
     },
     {
-      "team": "nc state",
-      "power_rating": -4.32668547335732,
+      "team": "washington state",
+      "power_rating": -3.7583867305977674,
+      "rank": 88,
+      "last_week_rank": 87,
+      "movement": -1
+    },
+    {
+      "team": "virginia tech",
+      "power_rating": -3.9467358025992167,
+      "rank": 89,
+      "last_week_rank": 86,
+      "movement": -3
+    },
+    {
+      "team": "maryland",
+      "power_rating": -4.040287762711316,
+      "rank": 90,
+      "last_week_rank": 89,
+      "movement": -1
+    },
+    {
+      "team": "nevada",
+      "power_rating": -4.157998751861731,
       "rank": 91,
-      "last_week_rank": 85,
-      "movement": -6
+      "last_week_rank": 88,
+      "movement": -3
     },
     {
       "team": "san diego state",
-      "power_rating": -4.67883548931153,
+      "power_rating": -4.167781221828486,
       "rank": 92,
       "last_week_rank": 92,
       "movement": 0
     },
     {
-      "team": "syracuse",
-      "power_rating": -4.76859776834621,
+      "team": "nc state",
+      "power_rating": -4.274255046241702,
       "rank": 93,
-      "last_week_rank": 89,
-      "movement": -4
+      "last_week_rank": 91,
+      "movement": -2
     },
     {
-      "team": "kennesaw state",
-      "power_rating": -5.043520792570327,
+      "team": "syracuse",
+      "power_rating": -4.735463938432439,
       "rank": 94,
-      "last_week_rank": 97,
-      "movement": 3
+      "last_week_rank": 93,
+      "movement": -1
     },
     {
-      "team": "georgia state",
-      "power_rating": -5.154216268619898,
+      "team": "miami oh",
+      "power_rating": -4.760594519223924,
       "rank": 95,
       "last_week_rank": 98,
       "movement": 3
     },
     {
-      "team": "south alabama",
-      "power_rating": -5.197708018618276,
+      "team": "wyoming",
+      "power_rating": -4.965732602975257,
       "rank": 96,
-      "last_week_rank": 99,
-      "movement": 3
+      "last_week_rank": 85,
+      "movement": -11
+    },
+    {
+      "team": "georgia state",
+      "power_rating": -4.994472721568143,
+      "rank": 97,
+      "last_week_rank": 95,
+      "movement": -2
+    },
+    {
+      "team": "south alabama",
+      "power_rating": -5.127495275969178,
+      "rank": 98,
+      "last_week_rank": 96,
+      "movement": -2
+    },
+    {
+      "team": "kennesaw state",
+      "power_rating": -5.148828679191167,
+      "rank": 99,
+      "last_week_rank": 94,
+      "movement": -5
     },
     {
       "team": "east carolina",
-      "power_rating": -5.204890603484313,
-      "rank": 97,
-      "last_week_rank": 87,
-      "movement": -10
-    },
-    {
-      "team": "miami oh",
-      "power_rating": -5.248388955935448,
-      "rank": 98,
-      "last_week_rank": 102,
-      "movement": 4
-    },
-    {
-      "team": "uab",
-      "power_rating": -5.330355059491666,
-      "rank": 99,
-      "last_week_rank": 96,
+      "power_rating": -5.183558785429192,
+      "rank": 100,
+      "last_week_rank": 97,
       "movement": -3
     },
     {
-      "team": "delaware",
-      "power_rating": -5.428176073237132,
-      "rank": 100,
-      "last_week_rank": 93,
-      "movement": -7
+      "team": "uab",
+      "power_rating": -5.321203023828695,
+      "rank": 101,
+      "last_week_rank": 99,
+      "movement": -2
     },
     {
-      "team": "ohio",
-      "power_rating": -5.91339415289397,
-      "rank": 101,
-      "last_week_rank": 104,
-      "movement": 3
+      "team": "delaware",
+      "power_rating": -5.535524994309018,
+      "rank": 102,
+      "last_week_rank": 100,
+      "movement": -2
     },
     {
       "team": "tulane",
-      "power_rating": -5.918570372818243,
-      "rank": 102,
-      "last_week_rank": 101,
+      "power_rating": -5.897583305488261,
+      "rank": 103,
+      "last_week_rank": 102,
       "movement": -1
     },
     {
-      "team": "fiu",
-      "power_rating": -6.255365208365538,
-      "rank": 103,
-      "last_week_rank": 105,
+      "team": "central michigan",
+      "power_rating": -6.149980933935207,
+      "rank": 104,
+      "last_week_rank": 106,
       "movement": 2
     },
     {
-      "team": "boston college",
-      "power_rating": -6.62537960208985,
-      "rank": 104,
-      "last_week_rank": 100,
-      "movement": -4
-    },
-    {
-      "team": "hawaii",
-      "power_rating": -6.726584643194314,
+      "team": "fiu",
+      "power_rating": -6.332015999621291,
       "rank": 105,
-      "last_week_rank": 106,
-      "movement": 1
+      "last_week_rank": 103,
+      "movement": -2
     },
     {
-      "team": "central michigan",
-      "power_rating": -6.845448720824985,
+      "team": "boston college",
+      "power_rating": -6.609893213428938,
       "rank": 106,
-      "last_week_rank": 107,
-      "movement": 1
+      "last_week_rank": 104,
+      "movement": -2
     },
     {
       "team": "san jose state",
-      "power_rating": -7.017467910514021,
+      "power_rating": -6.775766668521663,
       "rank": 107,
-      "last_week_rank": 108,
+      "last_week_rank": 107,
+      "movement": 0
+    },
+    {
+      "team": "rutgers",
+      "power_rating": -7.337824508319705,
+      "rank": 108,
+      "last_week_rank": 109,
       "movement": 1
     },
     {
       "team": "stanford",
-      "power_rating": -7.345680857439794,
-      "rank": 108,
-      "last_week_rank": 112,
-      "movement": 4
-    },
-    {
-      "team": "rutgers",
-      "power_rating": -7.571649643107781,
+      "power_rating": -7.356438112495725,
       "rank": 109,
-      "last_week_rank": 111,
-      "movement": 2
+      "last_week_rank": 108,
+      "movement": -1
     },
     {
-      "team": "appalachian state",
-      "power_rating": -7.8059010374826086,
+      "team": "hawaii",
+      "power_rating": -7.37568957090404,
       "rank": 110,
-      "last_week_rank": 110,
-      "movement": 0
-    },
-    {
-      "team": "temple",
-      "power_rating": -8.035872145660448,
-      "rank": 111,
-      "last_week_rank": 115,
-      "movement": 4
-    },
-    {
-      "team": "middle tennessee",
-      "power_rating": -8.17493934455909,
-      "rank": 112,
-      "last_week_rank": 113,
-      "movement": 1
-    },
-    {
-      "team": "georgia tech",
-      "power_rating": -8.225917147869644,
-      "rank": 113,
-      "last_week_rank": 103,
-      "movement": -10
-    },
-    {
-      "team": "arkansas state",
-      "power_rating": -9.112587006037797,
-      "rank": 114,
-      "last_week_rank": 116,
-      "movement": 2
-    },
-    {
-      "team": "marshall",
-      "power_rating": -9.15442577712855,
-      "rank": 115,
-      "last_week_rank": 117,
-      "movement": 2
-    },
-    {
-      "team": "coastal carolina",
-      "power_rating": -9.85253619944852,
-      "rank": 116,
-      "last_week_rank": 109,
-      "movement": -7
-    },
-    {
-      "team": "california",
-      "power_rating": -10.05845278137981,
-      "rank": 117,
-      "last_week_rank": 123,
-      "movement": 6
-    },
-    {
-      "team": "troy",
-      "power_rating": -10.446018609367787,
-      "rank": 118,
-      "last_week_rank": 118,
-      "movement": 0
-    },
-    {
-      "team": "old dominion",
-      "power_rating": -10.57424619778738,
-      "rank": 119,
-      "last_week_rank": 114,
+      "last_week_rank": 105,
       "movement": -5
     },
     {
-      "team": "western kentucky",
-      "power_rating": -11.104804709303723,
-      "rank": 120,
-      "last_week_rank": 121,
-      "movement": 1
+      "team": "appalachian state",
+      "power_rating": -7.69742000153935,
+      "rank": 111,
+      "last_week_rank": 110,
+      "movement": -1
     },
     {
-      "team": "missouri state",
-      "power_rating": -11.24956672859462,
-      "rank": 121,
-      "last_week_rank": 119,
+      "team": "temple",
+      "power_rating": -8.03893862677427,
+      "rank": 112,
+      "last_week_rank": 111,
+      "movement": -1
+    },
+    {
+      "team": "georgia tech",
+      "power_rating": -8.154474440337486,
+      "rank": 113,
+      "last_week_rank": 113,
+      "movement": 0
+    },
+    {
+      "team": "middle tennessee",
+      "power_rating": -8.28430927697875,
+      "rank": 114,
+      "last_week_rank": 112,
       "movement": -2
     },
     {
-      "team": "southern miss",
-      "power_rating": -11.499015100760444,
+      "team": "marshall",
+      "power_rating": -9.057180085185081,
+      "rank": 115,
+      "last_week_rank": 115,
+      "movement": 0
+    },
+    {
+      "team": "arkansas state",
+      "power_rating": -9.18469658979898,
+      "rank": 116,
+      "last_week_rank": 114,
+      "movement": -2
+    },
+    {
+      "team": "coastal carolina",
+      "power_rating": -9.818272009187087,
+      "rank": 117,
+      "last_week_rank": 116,
+      "movement": -1
+    },
+    {
+      "team": "california",
+      "power_rating": -9.971973256437298,
+      "rank": 118,
+      "last_week_rank": 117,
+      "movement": -1
+    },
+    {
+      "team": "troy",
+      "power_rating": -10.442481958251127,
+      "rank": 119,
+      "last_week_rank": 118,
+      "movement": -1
+    },
+    {
+      "team": "old dominion",
+      "power_rating": -10.536223415030957,
+      "rank": 120,
+      "last_week_rank": 119,
+      "movement": -1
+    },
+    {
+      "team": "western kentucky",
+      "power_rating": -11.188297703556664,
+      "rank": 121,
+      "last_week_rank": 120,
+      "movement": -1
+    },
+    {
+      "team": "missouri state",
+      "power_rating": -11.356751657786688,
       "rank": 122,
-      "last_week_rank": 125,
-      "movement": 3
+      "last_week_rank": 121,
+      "movement": -1
     },
     {
       "team": "rice",
-      "power_rating": -11.633071840346483,
+      "power_rating": -11.492139404134921,
       "rank": 123,
-      "last_week_rank": 120,
+      "last_week_rank": 123,
+      "movement": 0
+    },
+    {
+      "team": "umass",
+      "power_rating": -11.509990654754866,
+      "rank": 124,
+      "last_week_rank": 126,
+      "movement": 2
+    },
+    {
+      "team": "southern miss",
+      "power_rating": -11.56385062679348,
+      "rank": 125,
+      "last_week_rank": 122,
       "movement": -3
     },
     {
       "team": "new mexico state",
-      "power_rating": -11.815589061521115,
-      "rank": 124,
-      "last_week_rank": 122,
+      "power_rating": -11.997133721183001,
+      "rank": 126,
+      "last_week_rank": 124,
       "movement": -2
     },
     {
       "team": "eastern michigan",
-      "power_rating": -12.66001065526218,
-      "rank": 125,
-      "last_week_rank": 124,
-      "movement": -1
-    },
-    {
-      "team": "umass",
-      "power_rating": -13.740292552072994,
-      "rank": 126,
-      "last_week_rank": 128,
-      "movement": 2
+      "power_rating": -12.166037932349004,
+      "rank": 127,
+      "last_week_rank": 125,
+      "movement": -2
     },
     {
       "team": "bowling green",
-      "power_rating": -13.872499438272499,
-      "rank": 127,
-      "last_week_rank": 126,
-      "movement": -1
-    },
-    {
-      "team": "colorado state",
-      "power_rating": -13.91982260281871,
+      "power_rating": -12.23916021349104,
       "rank": 128,
       "last_week_rank": 127,
       "movement": -1
     },
     {
-      "team": "charlotte",
-      "power_rating": -15.935204751039347,
+      "team": "colorado state",
+      "power_rating": -13.7448218777003,
       "rank": 129,
-      "last_week_rank": 132,
-      "movement": 3
+      "last_week_rank": 128,
+      "movement": -1
     },
     {
       "team": "ball state",
-      "power_rating": -15.999202098615388,
+      "power_rating": -14.859102766932462,
       "rank": 130,
       "last_week_rank": 130,
       "movement": 0
     },
     {
       "team": "northern illinois",
-      "power_rating": -16.287881160203966,
+      "power_rating": -15.184262804088346,
       "rank": 131,
       "last_week_rank": 131,
       "movement": 0
     },
     {
-      "team": "ul monroe",
-      "power_rating": -16.45924705224909,
+      "team": "charlotte",
+      "power_rating": -15.929662573742082,
       "rank": 132,
       "last_week_rank": 129,
       "movement": -3
     },
     {
-      "team": "sam houston",
-      "power_rating": -16.976433947639627,
+      "team": "ul monroe",
+      "power_rating": -16.528326984563,
       "rank": 133,
-      "last_week_rank": 133,
-      "movement": 0
+      "last_week_rank": 132,
+      "movement": -1
     },
     {
-      "team": "kent state",
-      "power_rating": -17.20147625333294,
+      "team": "sam houston",
+      "power_rating": -17.07017589128232,
       "rank": 134,
-      "last_week_rank": 134,
-      "movement": 0
+      "last_week_rank": 133,
+      "movement": -1
     },
     {
       "team": "akron",
-      "power_rating": -17.540902843178753,
+      "power_rating": -17.07274309368533,
       "rank": 135,
       "last_week_rank": 135,
       "movement": 0
     },
     {
-      "team": "utep",
-      "power_rating": -21.426866161324227,
+      "team": "kent state",
+      "power_rating": -18.085383855834024,
       "rank": 136,
-      "last_week_rank": 136,
-      "movement": 0
+      "last_week_rank": 134,
+      "movement": -2
     },
     {
       "team": "sacramento state",
-      "power_rating": null,
-      "rank": null,
+      "power_rating": -18.690418657283146,
+      "rank": 137,
       "last_week_rank": null,
       "movement": null
     },
     {
-      "team": "north dakota state",
-      "power_rating": null,
-      "rank": null,
-      "last_week_rank": null,
-      "movement": null
+      "team": "utep",
+      "power_rating": -21.184903303175343,
+      "rank": 138,
+      "last_week_rank": 136,
+      "movement": -2
     }
   ]
 }
