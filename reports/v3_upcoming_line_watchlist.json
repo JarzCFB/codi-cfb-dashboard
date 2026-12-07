@@ -1,5 +1,66 @@
 {
-  "generated_at_utc": "2026-12-06T17:54:31.701669Z",
+  "generated_at_utc": "2026-12-07T09:52:16.560655Z",
   "warning": "Earliest observed quote is not necessarily true opening line. Current edge uses frozen V3 margin and same sportsbook spread only; odds price eligibility is not revalidated.",
-  "games": []
+  "games": [
+    {
+      "kickoff_utc": "2026-12-12T20:00:00Z",
+      "away_team": "Navy Midshipmen",
+      "home_team": "Army Black Knights",
+      "sportsbook": "FanDuel",
+      "sportsbook_key": "fanduel",
+      "first_home_spread": 1.5,
+      "latest_home_spread": -1.5,
+      "movement_points": -3.0,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-07T09:52:09Z"
+    },
+    {
+      "kickoff_utc": "2026-12-19T01:00:00Z",
+      "away_team": "Indiana Hoosiers",
+      "home_team": "BYU Cougars",
+      "sportsbook": "BetOnline.ag",
+      "sportsbook_key": "betonlineag",
+      "first_home_spread": 2.5,
+      "latest_home_spread": -1.0,
+      "movement_points": -3.5,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-07T09:52:09Z"
+    },
+    {
+      "kickoff_utc": "2026-12-19T01:00:00Z",
+      "away_team": "Indiana Hoosiers",
+      "home_team": "BYU Cougars",
+      "sportsbook": "LowVig.ag",
+      "sportsbook_key": "lowvig",
+      "first_home_spread": 2.5,
+      "latest_home_spread": -1.0,
+      "movement_points": -3.5,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-07T09:52:09Z"
+    }
+  ]
 }

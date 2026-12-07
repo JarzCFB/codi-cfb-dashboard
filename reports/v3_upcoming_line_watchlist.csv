@@ -1,1 +1,4 @@
 kickoff_utc,away_team,home_team,sportsbook,sportsbook_key,first_home_spread,latest_home_spread,movement_points,severity,crossed_key_numbers,locked_decision,locked_selection,locked_spread,locked_edge,current_edge_at_same_book,edge_change,lock_status,latest_seen_utc
+2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,FanDuel,fanduel,1.5,-1.5,-3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-07T09:52:09Z
+2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,BetOnline.ag,betonlineag,2.5,-1.0,-3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-07T09:52:09Z
+2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,LowVig.ag,lowvig,2.5,-1.0,-3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-07T09:52:09Z
