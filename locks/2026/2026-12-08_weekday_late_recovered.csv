@@ -1,0 +1,2 @@
+lock_id,season,game_id,kickoff_utc,home_team,away_team,locked_at_utc,decision,selection,sportsbook_key,sportsbook,spread,american_odds,v3_projected_home_margin,edge_points,reason,quote_captured_at_utc,market_last_update_utc,v1_v2_inputs_sha256
+weekday_late_recovered,2026,401934111,2026-12-12T02:00:00Z,Montana State,Mercer,2026-12-08T23:52:08Z,PASS,,,,,,,,unsupported_division,,,
