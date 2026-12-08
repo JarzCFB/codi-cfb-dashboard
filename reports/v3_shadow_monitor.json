@@ -183,9 +183,10 @@
   "classification_coverage": {
     "counts": {
       "CLASSIFIED": 241,
+      "COHORT_NOT_GENERATED": 3,
       "MISSING_V1": 54,
-      "MISSING_V1_AND_V2": 29,
-      "MISSING_V2": 44
+      "MISSING_V1_AND_V2": 27,
+      "MISSING_V2": 43
     },
     "unclassified_details": [
       {
@@ -1129,7 +1130,7 @@
         "game_id": "2b9c57781640f89a366cb84deb8ca152",
         "kickoff_utc": "2026-12-15T22:30:00Z",
         "matchup": "Kennesaw State Owls at Tulsa Golden Hurricane",
-        "reason": "MISSING_V2",
+        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
@@ -1153,7 +1154,7 @@
         "game_id": "4dccf0f0b6da823c8123e0539eff1250",
         "kickoff_utc": "2027-01-01T17:00:00Z",
         "matchup": "Tennessee Volunteers at Notre Dame Fighting Irish",
-        "reason": "MISSING_V1_AND_V2",
+        "reason": "MISSING_V1",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
@@ -1169,7 +1170,7 @@
         "game_id": "6fd97de30fbff4a569670f4fd117c34f",
         "kickoff_utc": "2026-12-25T00:00:00Z",
         "matchup": "San Diego State Aztecs at UNLV Rebels",
-        "reason": "MISSING_V1_AND_V2",
+        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
@@ -1177,7 +1178,7 @@
         "game_id": "8e52a80ab735764d2b74aa0eeeac9978",
         "kickoff_utc": "2026-12-18T19:30:00Z",
         "matchup": "Cincinnati Bearcats at Alabama Crimson Tide",
-        "reason": "MISSING_V1",
+        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
@@ -1209,7 +1210,7 @@
   },
   "pregame_agreement": {
     "method": "independent pregame same-capture V1/V2 margins for newly frozen V3 picks",
-    "covered_v3": 223,
+    "covered_v3": 226,
     "uncovered_v3": 145,
     "rejected_evidence": 0,
     "status_performance": {
@@ -1224,7 +1225,7 @@
         "roi_per_settled_selection": null
       },
       "PASS": {
-        "selections": 191,
+        "selections": 192,
         "settled": 0,
         "pending": 0,
         "wins": 0,
@@ -1234,7 +1235,7 @@
         "roi_per_settled_selection": null
       },
       "UNSTABLE": {
-        "selections": 20,
+        "selections": 22,
         "settled": 0,
         "pending": 0,
         "wins": 0,
@@ -3029,6 +3030,15 @@
       },
       {
         "season": "2026",
+        "game_id": "3a3e2a092374bb4b00bc443f3feb8abc",
+        "kickoff_utc": "2026-12-19T01:00:00Z",
+        "matchup": "Indiana Hoosiers at BYU Cougars",
+        "status": "UNSTABLE",
+        "disagreement_points": "3.35177",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
         "game_id": "72454370ae4133ce910736bd79a3035c",
         "kickoff_utc": "2026-12-20T00:30:00Z",
         "matchup": "Boise State Broncos at Texas Longhorns",
@@ -3061,6 +3071,15 @@
         "matchup": "Louisiana Ragin Cajuns at Jacksonville State Gamecocks",
         "status": "PASS",
         "disagreement_points": "0.46345",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
+        "game_id": "af8900e946a6840c2f6e9b3af9282d8e",
+        "kickoff_utc": "2026-12-23T22:30:00Z",
+        "matchup": "UTSA Roadrunners at Air Force Falcons",
+        "status": "PASS",
+        "disagreement_points": "0.78903",
         "source": "same_capture_v3_frozen_quote"
       },
       {
@@ -3151,6 +3170,15 @@
         "matchup": "Houston Cougars at Oregon Ducks",
         "status": "PASS",
         "disagreement_points": "4.57514",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
+        "game_id": "bf2ce709283431569460ec0071bc947b",
+        "kickoff_utc": "2026-12-30T16:30:00Z",
+        "matchup": "Louisville Cardinals at Auburn Tigers",
+        "status": "UNSTABLE",
+        "disagreement_points": "1.56565",
         "source": "same_capture_v3_frozen_quote"
       },
       {
