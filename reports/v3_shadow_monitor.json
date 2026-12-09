@@ -55,9 +55,9 @@
       "roi_per_settled_selection": 0.295358
     },
     "PASS": {
-      "selections": 182,
+      "selections": 187,
       "settled": 163,
-      "pending": 19,
+      "pending": 24,
       "wins": 79,
       "losses": 82,
       "pushes": 2,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.064177
     },
     "UNCLASSIFIED": {
-      "selections": 130,
+      "selections": 124,
       "settled": 117,
-      "pending": 13,
+      "pending": 7,
       "wins": 54,
       "losses": 60,
       "pushes": 3,
@@ -75,9 +75,9 @@
       "roi_per_settled_selection": -0.093969
     },
     "UNSTABLE": {
-      "selections": 34,
+      "selections": 35,
       "settled": 32,
-      "pending": 2,
+      "pending": 3,
       "wins": 18,
       "losses": 14,
       "pushes": 0,
@@ -179,11 +179,10 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 130,
+  "unclassified_v3_count": 124,
   "classification_coverage": {
     "counts": {
-      "CLASSIFIED": 242,
-      "COHORT_NOT_GENERATED": 6,
+      "CLASSIFIED": 248,
       "MISSING_V1": 54,
       "MISSING_V1_AND_V2": 27,
       "MISSING_V2": 43
@@ -1127,14 +1126,6 @@
       },
       {
         "season": "2026",
-        "game_id": "2b9c57781640f89a366cb84deb8ca152",
-        "kickoff_utc": "2026-12-15T22:30:00Z",
-        "matchup": "Kennesaw State Owls at Tulsa Golden Hurricane",
-        "reason": "COHORT_NOT_GENERATED",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
         "game_id": "2e4a59a16f781cbe48729602229c826b",
         "kickoff_utc": "2026-12-30T20:00:00Z",
         "matchup": "Penn State Nittany Lions at Kentucky Wildcats",
@@ -1167,22 +1158,6 @@
       },
       {
         "season": "2026",
-        "game_id": "6fd97de30fbff4a569670f4fd117c34f",
-        "kickoff_utc": "2026-12-25T00:00:00Z",
-        "matchup": "San Diego State Aztecs at UNLV Rebels",
-        "reason": "COHORT_NOT_GENERATED",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "8e52a80ab735764d2b74aa0eeeac9978",
-        "kickoff_utc": "2026-12-18T19:30:00Z",
-        "matchup": "Cincinnati Bearcats at Alabama Crimson Tide",
-        "reason": "COHORT_NOT_GENERATED",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
         "game_id": "91cd365f6b05c2b79cfade8a41549b89",
         "kickoff_utc": "2026-12-27T00:30:00Z",
         "matchup": "Minnesota Golden Gophers at UCF Knights",
@@ -1203,30 +1178,6 @@
         "kickoff_utc": "2026-12-23T01:30:00Z",
         "matchup": "Arizona State Sun Devils at Washington Huskies",
         "reason": "MISSING_V1",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "af8900e946a6840c2f6e9b3af9282d8e",
-        "kickoff_utc": "2026-12-23T22:30:00Z",
-        "matchup": "UTSA Roadrunners at Air Force Falcons",
-        "reason": "COHORT_NOT_GENERATED",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "bf2ce709283431569460ec0071bc947b",
-        "kickoff_utc": "2026-12-30T16:30:00Z",
-        "matchup": "Louisville Cardinals at Auburn Tigers",
-        "reason": "COHORT_NOT_GENERATED",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "f009fa70a49dbbb086cac6fd37683994",
-        "kickoff_utc": "2026-12-22T18:30:00Z",
-        "matchup": "Delaware Blue Hens at Miami (OH) RedHawks",
-        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       }
     ],
@@ -4021,12 +3972,6 @@
     },
     {
       "season": "2026",
-      "game_id": "2b9c57781640f89a366cb84deb8ca152",
-      "kickoff_utc": "2026-12-15T22:30:00Z",
-      "matchup": "Kennesaw State Owls at Tulsa Golden Hurricane"
-    },
-    {
-      "season": "2026",
       "game_id": "2e4a59a16f781cbe48729602229c826b",
       "kickoff_utc": "2026-12-30T20:00:00Z",
       "matchup": "Penn State Nittany Lions at Kentucky Wildcats"
@@ -4051,18 +3996,6 @@
     },
     {
       "season": "2026",
-      "game_id": "6fd97de30fbff4a569670f4fd117c34f",
-      "kickoff_utc": "2026-12-25T00:00:00Z",
-      "matchup": "San Diego State Aztecs at UNLV Rebels"
-    },
-    {
-      "season": "2026",
-      "game_id": "8e52a80ab735764d2b74aa0eeeac9978",
-      "kickoff_utc": "2026-12-18T19:30:00Z",
-      "matchup": "Cincinnati Bearcats at Alabama Crimson Tide"
-    },
-    {
-      "season": "2026",
       "game_id": "91cd365f6b05c2b79cfade8a41549b89",
       "kickoff_utc": "2026-12-27T00:30:00Z",
       "matchup": "Minnesota Golden Gophers at UCF Knights"
@@ -4078,24 +4011,6 @@
       "game_id": "d677fdea16b36a6b8db435d9decff508",
       "kickoff_utc": "2026-12-23T01:30:00Z",
       "matchup": "Arizona State Sun Devils at Washington Huskies"
-    },
-    {
-      "season": "2026",
-      "game_id": "af8900e946a6840c2f6e9b3af9282d8e",
-      "kickoff_utc": "2026-12-23T22:30:00Z",
-      "matchup": "UTSA Roadrunners at Air Force Falcons"
-    },
-    {
-      "season": "2026",
-      "game_id": "bf2ce709283431569460ec0071bc947b",
-      "kickoff_utc": "2026-12-30T16:30:00Z",
-      "matchup": "Louisville Cardinals at Auburn Tigers"
-    },
-    {
-      "season": "2026",
-      "game_id": "f009fa70a49dbbb086cac6fd37683994",
-      "kickoff_utc": "2026-12-22T18:30:00Z",
-      "matchup": "Delaware Blue Hens at Miami (OH) RedHawks"
     }
   ],
   "future_pending_v3": [
