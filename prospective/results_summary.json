@@ -2,36 +2,36 @@
   "method": "frozen first qualifying prospective selection per game and model; hypothetical one-unit flat stake",
   "models": {
     "v1": {
-      "selections": 385,
+      "selections": 391,
       "settled": 358,
       "wins": 166,
       "losses": 190,
       "pushes": 2,
       "net_units": -39.205747,
       "roi_per_settled_selection": -0.109513,
-      "pending": 27,
+      "pending": 33,
       "invalid_or_ambiguous": 0
     },
     "v2": {
-      "selections": 362,
+      "selections": 368,
       "settled": 330,
       "wins": 171,
       "losses": 154,
       "pushes": 5,
       "net_units": 0.989607,
       "roi_per_settled_selection": 0.002999,
-      "pending": 32,
+      "pending": 38,
       "invalid_or_ambiguous": 0
     },
     "v3": {
-      "selections": 368,
+      "selections": 372,
       "settled": 337,
       "wins": 168,
       "losses": 164,
       "pushes": 5,
       "net_units": -11.662399,
       "roi_per_settled_selection": -0.034607,
-      "pending": 31,
+      "pending": 35,
       "invalid_or_ambiguous": 0
     }
   },
@@ -70,9 +70,9 @@
     }
   },
   "pipeline_health": {
-    "total_frozen_selections": 1115,
+    "total_frozen_selections": 1131,
     "settled": 1025,
-    "pending": 90,
+    "pending": 106,
     "invalid_selection": 0,
     "ambiguous_result": 0,
     "missing_price": 0,
