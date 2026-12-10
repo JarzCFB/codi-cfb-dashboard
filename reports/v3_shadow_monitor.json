@@ -3,9 +3,9 @@
   "warning": "Retrospective performance is exploratory; no threshold is validated or applied to official V3",
   "edge_thresholds": {
     "3": {
-      "selections": 372,
+      "selections": 373,
       "settled": 337,
-      "pending": 35,
+      "pending": 36,
       "wins": 168,
       "losses": 164,
       "pushes": 5,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.064177
     },
     "UNCLASSIFIED": {
-      "selections": 124,
+      "selections": 125,
       "settled": 117,
-      "pending": 7,
+      "pending": 8,
       "wins": 54,
       "losses": 60,
       "pushes": 3,
@@ -137,9 +137,9 @@
     "warning": "Descriptive shadow comparison, not a betting recommendation or a change to official V3",
     "thresholds": {
       "3": {
-        "selections": 251,
+        "selections": 252,
         "settled": 216,
-        "pending": 35,
+        "pending": 36,
         "wins": 101,
         "losses": 112,
         "pushes": 3,
@@ -179,12 +179,12 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 124,
+  "unclassified_v3_count": 125,
   "classification_coverage": {
     "counts": {
       "CLASSIFIED": 248,
       "MISSING_V1": 54,
-      "MISSING_V1_AND_V2": 27,
+      "MISSING_V1_AND_V2": 28,
       "MISSING_V2": 43
     },
     "unclassified_details": [
@@ -1178,6 +1178,14 @@
         "kickoff_utc": "2026-12-23T01:30:00Z",
         "matchup": "Arizona State Sun Devils at Washington Huskies",
         "reason": "MISSING_V1",
+        "note": "V1/V2 selection absence does not imply a missing model rating"
+      },
+      {
+        "season": "2026",
+        "game_id": "300f25965fc41a09de342864c6acebca",
+        "kickoff_utc": "2026-12-28T22:00:00Z",
+        "matchup": "Duke Blue Devils at Arizona Wildcats",
+        "reason": "MISSING_V1_AND_V2",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       }
     ],
@@ -4020,6 +4028,12 @@
       "game_id": "d677fdea16b36a6b8db435d9decff508",
       "kickoff_utc": "2026-12-23T01:30:00Z",
       "matchup": "Arizona State Sun Devils at Washington Huskies"
+    },
+    {
+      "season": "2026",
+      "game_id": "300f25965fc41a09de342864c6acebca",
+      "kickoff_utc": "2026-12-28T22:00:00Z",
+      "matchup": "Duke Blue Devils at Arizona Wildcats"
     }
   ],
   "future_pending_v3": [
@@ -4336,6 +4350,15 @@
       "american_odds": "-110.0",
       "edge_points": "7.33117",
       "sportsbook": "BetMGM",
+      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
+    },
+    {
+      "kickoff_utc": "2026-12-28T22:00:00Z",
+      "selection": "Arizona Wildcats",
+      "spread": "-4.0",
+      "american_odds": "-110.0",
+      "edge_points": "3.19488",
+      "sportsbook": "BetUS",
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     }
   ]
