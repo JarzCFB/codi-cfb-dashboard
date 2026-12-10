@@ -1193,7 +1193,7 @@
   },
   "pregame_agreement": {
     "method": "independent pregame same-capture V1/V2 margins for newly frozen V3 picks",
-    "covered_v3": 228,
+    "covered_v3": 229,
     "uncovered_v3": 145,
     "rejected_evidence": 0,
     "status_performance": {
@@ -1208,7 +1208,7 @@
         "roi_per_settled_selection": null
       },
       "PASS": {
-        "selections": 194,
+        "selections": 195,
         "settled": 0,
         "pending": 0,
         "wins": 0,
@@ -3036,6 +3036,15 @@
         "matchup": "Appalachian State Mountaineers at Middle Tennessee Blue Raiders",
         "status": "PASS",
         "disagreement_points": "1.53889",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
+        "game_id": "be5b68d6fff3371df67b57000711f8ea",
+        "kickoff_utc": "2026-12-21T19:30:00Z",
+        "matchup": "Western Michigan Broncos at Texas State Bobcats",
+        "status": "PASS",
+        "disagreement_points": "0.34234",
         "source": "same_capture_v3_frozen_quote"
       },
       {
