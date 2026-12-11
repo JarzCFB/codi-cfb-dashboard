@@ -13,25 +13,25 @@
       "invalid_or_ambiguous": 0
     },
     "v2": {
-      "selections": 368,
+      "selections": 370,
       "settled": 330,
       "wins": 171,
       "losses": 154,
       "pushes": 5,
       "net_units": 0.989607,
       "roi_per_settled_selection": 0.002999,
-      "pending": 38,
+      "pending": 40,
       "invalid_or_ambiguous": 0
     },
     "v3": {
-      "selections": 373,
+      "selections": 375,
       "settled": 337,
       "wins": 168,
       "losses": 164,
       "pushes": 5,
       "net_units": -11.662399,
       "roi_per_settled_selection": -0.034607,
-      "pending": 36,
+      "pending": 38,
       "invalid_or_ambiguous": 0
     }
   },
@@ -70,9 +70,9 @@
     }
   },
   "pipeline_health": {
-    "total_frozen_selections": 1132,
+    "total_frozen_selections": 1136,
     "settled": 1025,
-    "pending": 107,
+    "pending": 111,
     "invalid_selection": 0,
     "ambiguous_result": 0,
     "missing_price": 0,
