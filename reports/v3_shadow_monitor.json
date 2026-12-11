@@ -1193,7 +1193,7 @@
   },
   "pregame_agreement": {
     "method": "independent pregame same-capture V1/V2 margins for newly frozen V3 picks",
-    "covered_v3": 229,
+    "covered_v3": 230,
     "uncovered_v3": 145,
     "rejected_evidence": 0,
     "status_performance": {
@@ -1208,7 +1208,7 @@
         "roi_per_settled_selection": null
       },
       "PASS": {
-        "selections": 195,
+        "selections": 196,
         "settled": 0,
         "pending": 0,
         "wins": 0,
@@ -3171,6 +3171,15 @@
         "matchup": "Duke Blue Devils at Arizona Wildcats",
         "status": "PASS",
         "disagreement_points": "1.54751",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
+        "game_id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d",
+        "kickoff_utc": "2026-12-29T22:30:00Z",
+        "matchup": "Oklahoma State Cowboys at Clemson Tigers",
+        "status": "PASS",
+        "disagreement_points": "3.07738",
         "source": "same_capture_v3_frozen_quote"
       },
       {

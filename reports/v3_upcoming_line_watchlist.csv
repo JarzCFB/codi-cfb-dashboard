@@ -1,35 +1,41 @@
 kickoff_utc,away_team,home_team,sportsbook,sportsbook_key,first_home_spread,latest_home_spread,movement_points,severity,crossed_key_numbers,locked_decision,locked_selection,locked_spread,locked_edge,current_edge_at_same_book,edge_change,lock_status,latest_seen_utc
-2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,DraftKings,draftkings,-1.5,2.5,4.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,BetMGM,betmgm,-1.0,2.5,3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,BetRivers,betrivers,-1.0,2.5,3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,BetUS,betus,-1.0,2.5,3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,Bovada,bovada,-1.0,2.5,3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,MyBookie.ag,mybookieag,-1.0,2.5,3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-18T16:00:00Z,UConn Huskies,Florida Atlantic Owls,BetOnline.ag,betonlineag,7.5,3.0,-4.5,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-18T16:00:00Z,UConn Huskies,Florida Atlantic Owls,LowVig.ag,lowvig,7.5,3.0,-4.5,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-18T16:00:00Z,UConn Huskies,Florida Atlantic Owls,FanDuel,fanduel,6.5,2.5,-4.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,BetOnline.ag,betonlineag,2.5,-2.0,-4.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,LowVig.ag,lowvig,2.5,-2.0,-4.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,DraftKings,draftkings,2.5,-1.5,-4.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,FanDuel,fanduel,2.5,-1.5,-4.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,BetMGM,betmgm,1.5,-2.0,-3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,BetRivers,betrivers,2.0,-1.5,-3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-21T19:30:00Z,Western Michigan Broncos,Texas State Bobcats,BetOnline.ag,betonlineag,-7.5,-12.5,-5.0,MAJOR_5_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-21T19:30:00Z,Western Michigan Broncos,Texas State Bobcats,LowVig.ag,lowvig,-7.5,-12.5,-5.0,MAJOR_5_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-21T19:30:00Z,Western Michigan Broncos,Texas State Bobcats,FanDuel,fanduel,-7.5,-11.5,-4.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,DraftKings,draftkings,-2.5,3.0,5.5,MAJOR_5_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,BetUS,betus,-2.0,3.0,5.0,MAJOR_5_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,FanDuel,fanduel,-2.5,2.5,5.0,MAJOR_5_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,BetOnline.ag,betonlineag,-1.5,3.0,4.5,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,BetRivers,betrivers,-2.0,2.5,4.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,Bovada,bovada,-2.0,2.5,4.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,LowVig.ag,lowvig,-1.5,3.0,4.5,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-23T19:00:00Z,Louisiana Ragin Cajuns,Jacksonville State Gamecocks,FanDuel,fanduel,1.5,-1.5,-3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-24T02:00:00Z,Liberty Flames,New Mexico Lobos,BetOnline.ag,betonlineag,0.0,3.0,3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-24T02:00:00Z,Liberty Flames,New Mexico Lobos,LowVig.ag,lowvig,0.0,3.0,3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-26T17:00:00Z,Virginia Cavaliers,Northwestern Wildcats,FanDuel,fanduel,1.5,-1.5,-3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-26T20:30:00Z,Illinois Fighting Illini,North Carolina Tar Heels,Bovada,bovada,-3.5,-6.5,-3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-26T20:30:00Z,Illinois Fighting Illini,North Carolina Tar Heels,FanDuel,fanduel,-3.5,-6.5,-3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-30T16:30:00Z,Louisville Cardinals,Auburn Tigers,FanDuel,fanduel,-1.5,-7.5,-6.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2026-12-31T20:45:00Z,USC Trojans,Ole Miss Rebels,FanDuel,fanduel,2.5,-1.5,-4.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
-2027-01-01T00:30:00Z,Baylor Bears,Missouri Tigers,FanDuel,fanduel,-7.5,-1.5,6.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-10T06:53:37Z
+2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,DraftKings,draftkings,-1.5,3.0,4.5,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,BetMGM,betmgm,-1.0,3.0,4.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,BetUS,betus,-1.0,3.0,4.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,Bovada,bovada,-1.0,3.0,4.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,BetRivers,betrivers,-1.0,2.5,3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,MyBookie.ag,mybookieag,-1.0,2.5,3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,BetOnline.ag,betonlineag,0.0,3.0,3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,LowVig.ag,lowvig,0.0,3.0,3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-18T16:00:00Z,UConn Huskies,Florida Atlantic Owls,BetOnline.ag,betonlineag,7.5,3.0,-4.5,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-18T16:00:00Z,UConn Huskies,Florida Atlantic Owls,LowVig.ag,lowvig,7.5,3.0,-4.5,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-18T16:00:00Z,UConn Huskies,Florida Atlantic Owls,FanDuel,fanduel,6.5,2.5,-4.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,BetOnline.ag,betonlineag,2.5,-2.0,-4.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,LowVig.ag,lowvig,2.5,-2.0,-4.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,DraftKings,draftkings,2.5,-1.5,-4.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,FanDuel,fanduel,2.5,-1.5,-4.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-19T01:00:00Z,Indiana Hoosiers,BYU Cougars,BetMGM,betmgm,1.5,-2.0,-3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-21T19:30:00Z,Western Michigan Broncos,Texas State Bobcats,BetOnline.ag,betonlineag,-7.5,-12.5,-5.0,MAJOR_5_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-21T19:30:00Z,Western Michigan Broncos,Texas State Bobcats,FanDuel,fanduel,-7.5,-12.5,-5.0,MAJOR_5_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-21T19:30:00Z,Western Michigan Broncos,Texas State Bobcats,LowVig.ag,lowvig,-7.5,-12.5,-5.0,MAJOR_5_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,DraftKings,draftkings,-2.5,3.0,5.5,MAJOR_5_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,BetUS,betus,-2.0,3.0,5.0,MAJOR_5_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,FanDuel,fanduel,-2.5,2.5,5.0,MAJOR_5_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,BetOnline.ag,betonlineag,-1.5,3.0,4.5,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,BetRivers,betrivers,-2.0,2.5,4.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,Bovada,bovada,-2.0,2.5,4.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-22T18:30:00Z,Delaware Blue Hens,Miami (OH) RedHawks,LowVig.ag,lowvig,-1.5,3.0,4.5,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-23T19:00:00Z,Louisiana Ragin Cajuns,Jacksonville State Gamecocks,DraftKings,draftkings,-1.5,2.5,4.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-23T19:00:00Z,Louisiana Ragin Cajuns,Jacksonville State Gamecocks,BetMGM,betmgm,-1.0,2.5,3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-23T19:00:00Z,Louisiana Ragin Cajuns,Jacksonville State Gamecocks,Bovada,bovada,-1.0,2.5,3.5,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-23T19:00:00Z,Louisiana Ragin Cajuns,Jacksonville State Gamecocks,BetUS,betus,-1.0,2.0,3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-24T02:00:00Z,Liberty Flames,New Mexico Lobos,BetOnline.ag,betonlineag,0.0,3.0,3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-24T02:00:00Z,Liberty Flames,New Mexico Lobos,LowVig.ag,lowvig,0.0,3.0,3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-26T17:00:00Z,Virginia Cavaliers,Northwestern Wildcats,FanDuel,fanduel,1.5,-1.5,-3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-26T20:30:00Z,Illinois Fighting Illini,North Carolina Tar Heels,Bovada,bovada,-3.5,-6.5,-3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-26T20:30:00Z,Illinois Fighting Illini,North Carolina Tar Heels,FanDuel,fanduel,-3.5,-6.5,-3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-29T22:30:00Z,Oklahoma State Cowboys,Clemson Tigers,DraftKings,draftkings,2.5,-1.5,-4.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-29T22:30:00Z,Oklahoma State Cowboys,Clemson Tigers,FanDuel,fanduel,1.5,-1.5,-3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-30T16:30:00Z,Louisville Cardinals,Auburn Tigers,FanDuel,fanduel,-1.5,-7.5,-6.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2026-12-31T20:45:00Z,USC Trojans,Ole Miss Rebels,FanDuel,fanduel,2.5,-1.5,-4.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
+2027-01-01T00:30:00Z,Baylor Bears,Missouri Tigers,FanDuel,fanduel,-7.5,-3.5,4.0,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-11T02:39:31Z
