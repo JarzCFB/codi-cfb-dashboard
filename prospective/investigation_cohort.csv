@@ -273,6 +273,7 @@ season,game_id,kickoff_utc,home_team,away_team,classified_at_utc,v1_margin,v2_ma
 2026,59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,2026-12-07T09:52:09Z,-7.534,-7.18749,-7.52886,0.347,true,PASS,V1/V2 agreement under 5 pts
 2026,68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Central Michigan Chippewas,Marshall Thundering Herd,2026-12-07T09:52:09Z,5.42453,5.4072,6.59319,0.017,true,PASS,V1/V2 agreement under 5 pts
 2026,a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,2026-12-07T09:52:09Z,-1.01249,-1.34111,-0.8326,0.329,true,PASS,V1/V2 agreement under 5 pts
+2026,c19bc0f5ff3f1da6ee3a1f6bc9ea570d,2026-12-29T22:30:00Z,Clemson Tigers,Oklahoma State Cowboys,2026-12-11T02:39:31Z,-4.79646,-1.71908,-2.20128,3.077,true,PASS,V1/V2 agreement under 5 pts
 2026,bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Auburn Tigers,Louisville Cardinals,2026-12-08T05:41:41Z,-1.48108,0.08457,0.22732,1.566,false,UNSTABLE,models disagree on projected winner
 2026,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Utah Utes,Miami Hurricanes,2026-12-07T09:52:09Z,0.08295,0.7817,1.24466,0.699,true,PASS,V1/V2 agreement under 5 pts
 2026,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Nebraska Cornhuskers,Florida Gators,2026-12-07T09:52:09Z,3.52112,4.90383,5.64318,1.383,true,PASS,V1/V2 agreement under 5 pts
