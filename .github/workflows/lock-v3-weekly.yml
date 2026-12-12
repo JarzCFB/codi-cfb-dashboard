@@ -6,6 +6,7 @@ on:
       - "test_v3_weekly_lock.py"
       - ".github/workflows/lock-v3-weekly.yml"
   workflow_dispatch:
+  # 2026-12-12: requested pregame lock recovery via existing main push trigger.
   push:
     branches: [main]
     paths:
