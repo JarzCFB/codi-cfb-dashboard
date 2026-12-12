@@ -1193,7 +1193,7 @@
   },
   "pregame_agreement": {
     "method": "independent pregame same-capture V1/V2 margins for newly frozen V3 picks",
-    "covered_v3": 230,
+    "covered_v3": 231,
     "uncovered_v3": 145,
     "rejected_evidence": 0,
     "status_performance": {
@@ -1218,7 +1218,7 @@
         "roi_per_settled_selection": null
       },
       "UNSTABLE": {
-        "selections": 22,
+        "selections": 23,
         "settled": 0,
         "pending": 0,
         "wins": 0,
@@ -3288,6 +3288,15 @@
         "matchup": "Oklahoma Sooners at Wisconsin Badgers",
         "status": "PASS",
         "disagreement_points": "2.866",
+        "source": "same_capture_v3_frozen_quote"
+      },
+      {
+        "season": "2026",
+        "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+        "kickoff_utc": "2027-01-02T20:30:00Z",
+        "matchup": "Memphis Tigers at Louisiana Tech Bulldogs",
+        "status": "UNSTABLE",
+        "disagreement_points": "3.8688",
         "source": "same_capture_v3_frozen_quote"
       },
       {
