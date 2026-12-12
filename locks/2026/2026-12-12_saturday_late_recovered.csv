@@ -1,0 +1,7 @@
+lock_id,season,game_id,kickoff_utc,home_team,away_team,locked_at_utc,decision,selection,sportsbook_key,sportsbook,spread,american_odds,v3_projected_home_margin,edge_points,reason,quote_captured_at_utc,market_last_update_utc,v1_v2_inputs_sha256
+saturday_late_recovered,2026,401938638,2026-12-12T18:00:00Z,Wheaton (IL),Linfield,2026-12-12T17:36:59Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401938640,2026-12-12T18:00:00Z,Wisconsin Whitewater,Saint John's (MN),2026-12-12T17:36:59Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401862844,2026-12-12T20:00:00Z,Army,Navy,2026-12-12T17:36:59Z,PASS,,,,,,,,no_live_spread_quote,,,
+saturday_late_recovered,2026,401934114,2026-12-12T20:00:00Z,Stephen F. Austin,Austin Peay,2026-12-12T17:36:59Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401938677,2026-12-12T20:30:00Z,Slippery Rock,Harding,2026-12-12T17:36:59Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401934113,2026-12-13T00:45:00Z,Tarleton State,South Dakota,2026-12-12T17:36:59Z,PASS,,,,,,,,unsupported_division,,,
