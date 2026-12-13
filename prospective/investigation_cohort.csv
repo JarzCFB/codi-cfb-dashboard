@@ -281,4 +281,5 @@ season,game_id,kickoff_utc,home_team,away_team,classified_at_utc,v1_margin,v2_ma
 2026,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,2026-12-07T09:52:09Z,0.82709,3.78159,3.95643,2.954,true,PASS,V1/V2 agreement under 5 pts
 2026,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,2026-12-07T09:52:09Z,7.65811,2.40849,4.71112,5.25,true,CAUTION,moderate V1/V2 disagreement (5-9.9 pts)
 2026,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,2026-12-07T09:52:09Z,4.92113,2.05513,3.65437,2.866,true,PASS,V1/V2 agreement under 5 pts
+2026,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T20:30:00Z,Louisiana Tech Bulldogs,Memphis Tigers,2026-12-12T08:47:16Z,3.51755,-0.35125,1.25461,3.869,false,UNSTABLE,models disagree on projected winner
 2026,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,2026-12-07T09:52:09Z,12.9786,14.11604,15.96675,1.137,true,PASS,V1/V2 agreement under 5 pts

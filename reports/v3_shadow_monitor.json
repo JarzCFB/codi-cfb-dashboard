@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.058529
     },
     "UNCLASSIFIED": {
-      "selections": 126,
+      "selections": 125,
       "settled": 117,
-      "pending": 9,
+      "pending": 8,
       "wins": 54,
       "losses": 60,
       "pushes": 3,
@@ -75,9 +75,9 @@
       "roi_per_settled_selection": -0.093969
     },
     "UNSTABLE": {
-      "selections": 35,
+      "selections": 36,
       "settled": 32,
-      "pending": 3,
+      "pending": 4,
       "wins": 18,
       "losses": 14,
       "pushes": 0,
@@ -179,11 +179,10 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 126,
+  "unclassified_v3_count": 125,
   "classification_coverage": {
     "counts": {
-      "CLASSIFIED": 250,
-      "COHORT_NOT_GENERATED": 1,
+      "CLASSIFIED": 251,
       "MISSING_V1": 54,
       "MISSING_V1_AND_V2": 28,
       "MISSING_V2": 43
@@ -1187,14 +1186,6 @@
         "kickoff_utc": "2026-12-28T22:00:00Z",
         "matchup": "Duke Blue Devils at Arizona Wildcats",
         "reason": "MISSING_V1_AND_V2",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "500a7e732e1d2743b1e412c987f7a7be",
-        "kickoff_utc": "2027-01-02T20:30:00Z",
-        "matchup": "Memphis Tigers at Louisiana Tech Bulldogs",
-        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       }
     ],
@@ -4070,12 +4061,6 @@
       "game_id": "300f25965fc41a09de342864c6acebca",
       "kickoff_utc": "2026-12-28T22:00:00Z",
       "matchup": "Duke Blue Devils at Arizona Wildcats"
-    },
-    {
-      "season": "2026",
-      "game_id": "500a7e732e1d2743b1e412c987f7a7be",
-      "kickoff_utc": "2027-01-02T20:30:00Z",
-      "matchup": "Memphis Tigers at Louisiana Tech Bulldogs"
     }
   ],
   "future_pending_v3": [
