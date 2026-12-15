@@ -18,6 +18,8 @@ on:
   schedule:
     # UTC union of CST and CDT lock windows; local guard skips early runs.
     - cron: '0,17,37 13-16 * * 2,6'
+    # Recovery attempts later on lock days; Python preserves immutable locks and excludes started games.
+    - cron: '17,47 17-23 * * 2,6'
 permissions:
   contents: write
 concurrency:
