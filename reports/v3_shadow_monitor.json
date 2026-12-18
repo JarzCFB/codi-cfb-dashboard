@@ -183,7 +183,8 @@
   "classification_coverage": {
     "counts": {
       "CLASSIFIED": 251,
-      "MISSING_V1": 54,
+      "COHORT_NOT_GENERATED": 1,
+      "MISSING_V1": 53,
       "MISSING_V1_AND_V2": 28,
       "MISSING_V2": 43
     },
@@ -1177,7 +1178,7 @@
         "game_id": "d677fdea16b36a6b8db435d9decff508",
         "kickoff_utc": "2026-12-23T01:30:00Z",
         "matchup": "Arizona State Sun Devils at Washington Huskies",
-        "reason": "MISSING_V1",
+        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
