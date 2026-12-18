@@ -263,6 +263,7 @@ season,game_id,kickoff_utc,home_team,away_team,classified_at_utc,v1_margin,v2_ma
 2026,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,2026-12-07T09:52:09Z,0.37422,1.91311,2.27036,1.539,true,PASS,V1/V2 agreement under 5 pts
 2026,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,2026-12-08T21:23:36Z,7.13182,6.78948,,0.342,true,PASS,V1/V2 agreement under 5 pts
 2026,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,2026-12-08T21:23:36Z,3.69357,3.27493,4.33117,0.419,true,PASS,V1/V2 agreement under 5 pts
+2026,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,2026-12-18T06:39:50Z,5.21901,10.16709,10.50463,4.948,true,PASS,V1/V2 agreement under 5 pts
 2026,f035cad2bdb8b19bf0938d18f4915676,2026-12-23T19:00:00Z,Jacksonville State Gamecocks,Louisiana Ragin Cajuns,2026-12-07T09:52:09Z,2.1172,2.58065,3.31278,0.463,true,PASS,V1/V2 agreement under 5 pts
 2026,af8900e946a6840c2f6e9b3af9282d8e,2026-12-23T22:30:00Z,Air Force Falcons,UTSA Roadrunners,2026-12-08T05:41:41Z,3.61444,2.82541,3.93383,0.789,true,PASS,V1/V2 agreement under 5 pts
 2026,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,2026-12-07T09:52:09Z,14.77546,14.19808,16.53533,0.577,true,PASS,V1/V2 agreement under 5 pts

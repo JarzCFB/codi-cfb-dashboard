@@ -55,9 +55,9 @@
       "roi_per_settled_selection": 0.295358
     },
     "PASS": {
-      "selections": 189,
+      "selections": 190,
       "settled": 164,
-      "pending": 25,
+      "pending": 26,
       "wins": 80,
       "losses": 82,
       "pushes": 2,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.058529
     },
     "UNCLASSIFIED": {
-      "selections": 125,
+      "selections": 124,
       "settled": 117,
-      "pending": 8,
+      "pending": 7,
       "wins": 54,
       "losses": 60,
       "pushes": 3,
@@ -179,11 +179,10 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 125,
+  "unclassified_v3_count": 124,
   "classification_coverage": {
     "counts": {
-      "CLASSIFIED": 251,
-      "COHORT_NOT_GENERATED": 1,
+      "CLASSIFIED": 252,
       "MISSING_V1": 53,
       "MISSING_V1_AND_V2": 28,
       "MISSING_V2": 43
@@ -1171,14 +1170,6 @@
         "kickoff_utc": "2026-12-31T00:30:00Z",
         "matchup": "Texas Tech Red Raiders at Utah Utes",
         "reason": "MISSING_V2",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "d677fdea16b36a6b8db435d9decff508",
-        "kickoff_utc": "2026-12-23T01:30:00Z",
-        "matchup": "Arizona State Sun Devils at Washington Huskies",
-        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
@@ -4050,12 +4041,6 @@
       "game_id": "af3a5f5c28eba8dc6706fe43c156de6f",
       "kickoff_utc": "2026-12-31T00:30:00Z",
       "matchup": "Texas Tech Red Raiders at Utah Utes"
-    },
-    {
-      "season": "2026",
-      "game_id": "d677fdea16b36a6b8db435d9decff508",
-      "kickoff_utc": "2026-12-23T01:30:00Z",
-      "matchup": "Arizona State Sun Devils at Washington Huskies"
     },
     {
       "season": "2026",
