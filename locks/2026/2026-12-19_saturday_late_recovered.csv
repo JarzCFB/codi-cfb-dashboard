@@ -1,0 +1,9 @@
+lock_id,season,game_id,kickoff_utc,home_team,away_team,locked_at_utc,decision,selection,sportsbook_key,sportsbook,spread,american_odds,v3_projected_home_margin,edge_points,reason,quote_captured_at_utc,market_last_update_utc,v1_v2_inputs_sha256
+saturday_late_recovered,2026,401942197,2026-12-19T17:00:00Z,SUNY Cortland,Baldwin Wallace,2026-12-19T16:46:12Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401874296,2026-12-19T17:00:00Z,Tennessee,Iowa,2026-12-19T16:46:12Z,PASS,Tennessee,betrivers,BetRivers,-3.0,-121.0,4.31349,1.31349,edge_below_3,2026-12-19T16:46:12Z,2026-12-19T16:44:38Z,2dcc363c6fa73365f3a7ed625dedd2bca999c6d5d1480a8b5bda53187f12a18e
+saturday_late_recovered,2026,401942196,2026-12-19T20:00:00Z,Wisconsin Whitewater,Wheaton (IL),2026-12-19T16:46:12Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401874297,2026-12-19T20:30:00Z,Texas,Boise State,2026-12-19T16:46:12Z,PLAY,Boise State,bovada,Bovada,18.0,-110.0,12.27903,5.72097,edge_at_least_3,2026-12-19T16:46:12Z,2026-12-19T16:45:22Z,2dcc363c6fa73365f3a7ed625dedd2bca999c6d5d1480a8b5bda53187f12a18e
+saturday_late_recovered,2026,401942206,2026-12-19T21:00:00Z,Ferris State,Harding,2026-12-19T16:46:12Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401935634,2026-12-19T21:00:00Z,South Dakota State,South Dakota,2026-12-19T16:46:12Z,PASS,,,,,,,,unsupported_division,,,
+saturday_late_recovered,2026,401874298,2026-12-20T00:30:00Z,Miami,Texas Tech,2026-12-19T16:46:12Z,PASS,Miami,bovada,Bovada,-7.5,-105.0,7.96158,0.46158,edge_below_3,2026-12-19T16:46:12Z,2026-12-19T16:45:22Z,2dcc363c6fa73365f3a7ed625dedd2bca999c6d5d1480a8b5bda53187f12a18e
+saturday_late_recovered,2026,401935635,2026-12-20T01:00:00Z,Montana State,Stephen F. Austin,2026-12-19T16:46:12Z,PASS,,,,,,,,unsupported_division,,,
