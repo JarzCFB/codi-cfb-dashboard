@@ -1,5 +1,5 @@
 {
-  "published_central": "2026-12-14T01:59:24.320365-06:00",
+  "published_central": "2026-12-20T15:40:24.897522-06:00",
   "season": 2026,
   "v2_parameters": {
     "home_adv": 2.5,
@@ -555,15 +555,15 @@
       "team": "navy",
       "power_rating": -1.615670989487051,
       "rank": 78,
-      "last_week_rank": 79,
-      "movement": 1
+      "last_week_rank": 78,
+      "movement": 0
     },
     {
       "team": "utah state",
       "power_rating": -1.668737354600061,
       "rank": 79,
-      "last_week_rank": 78,
-      "movement": -1
+      "last_week_rank": 79,
+      "movement": 0
     },
     {
       "team": "cincinnati",
