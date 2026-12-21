@@ -55,9 +55,9 @@
       "roi_per_settled_selection": 0.295358
     },
     "PASS": {
-      "selections": 190,
+      "selections": 192,
       "settled": 164,
-      "pending": 26,
+      "pending": 28,
       "wins": 80,
       "losses": 82,
       "pushes": 2,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.058529
     },
     "UNCLASSIFIED": {
-      "selections": 130,
+      "selections": 128,
       "settled": 117,
-      "pending": 13,
+      "pending": 11,
       "wins": 54,
       "losses": 60,
       "pushes": 3,
@@ -179,11 +179,10 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 130,
+  "unclassified_v3_count": 128,
   "classification_coverage": {
     "counts": {
-      "CLASSIFIED": 252,
-      "COHORT_NOT_GENERATED": 2,
+      "CLASSIFIED": 254,
       "MISSING_V1": 53,
       "MISSING_V1_AND_V2": 31,
       "MISSING_V2": 44
@@ -1183,14 +1182,6 @@
       },
       {
         "season": "2026",
-        "game_id": "0a6f35ed622c81bbdbe44f5cb7e40082",
-        "kickoff_utc": "2027-01-15T00:30:00Z",
-        "matchup": "BYU Cougars at Wake Forest Demon Deacons",
-        "reason": "COHORT_NOT_GENERATED",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
         "game_id": "2491806f3e9381c078782e5b73d34c28",
         "kickoff_utc": "2027-01-16T00:30:00Z",
         "matchup": "Iowa Hawkeyes at Utah Utes",
@@ -1211,14 +1202,6 @@
         "kickoff_utc": "2027-01-15T00:30:00Z",
         "matchup": "BYU Cougars at Texas Longhorns",
         "reason": "MISSING_V1_AND_V2",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "a9323f3671761db3d8268f78f341cfd1",
-        "kickoff_utc": "2027-01-16T00:30:00Z",
-        "matchup": "Notre Dame Fighting Irish at Utah Utes",
-        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
@@ -4153,12 +4136,6 @@
     },
     {
       "season": "2026",
-      "game_id": "0a6f35ed622c81bbdbe44f5cb7e40082",
-      "kickoff_utc": "2027-01-15T00:30:00Z",
-      "matchup": "BYU Cougars at Wake Forest Demon Deacons"
-    },
-    {
-      "season": "2026",
       "game_id": "2491806f3e9381c078782e5b73d34c28",
       "kickoff_utc": "2027-01-16T00:30:00Z",
       "matchup": "Iowa Hawkeyes at Utah Utes"
@@ -4174,12 +4151,6 @@
       "game_id": "7ceb6c8ea561e231bbe6ea39b5259f7d",
       "kickoff_utc": "2027-01-15T00:30:00Z",
       "matchup": "BYU Cougars at Texas Longhorns"
-    },
-    {
-      "season": "2026",
-      "game_id": "a9323f3671761db3d8268f78f341cfd1",
-      "kickoff_utc": "2027-01-16T00:30:00Z",
-      "matchup": "Notre Dame Fighting Irish at Utah Utes"
     },
     {
       "season": "2026",
