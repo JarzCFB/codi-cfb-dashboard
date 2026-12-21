@@ -29,6 +29,11 @@ RULE = "v3_all_games_lock_v1_edge3"
 
 def lock_window(now):
     local = now.astimezone(CENTRAL)
+    # Explicit date-scoped Monday request; routine Tuesday/Saturday windows stay unchanged.
+    if local.weekday() == 0 and os.environ.get("V3_MANUAL_EXTRA_LOCK_DATE") == local.date().isoformat():
+        start = local.replace(hour=0, minute=0, second=0, microsecond=0)
+        end = start + timedelta(days=1)
+        return "monday_manual", start.astimezone(timezone.utc), end.astimezone(timezone.utc)
     late = os.environ.get("V3_MANUAL_LATE_LOCK") == "1"
     recovery = late and local.weekday() in (2, 3, 4)
     if not recovery and (local.weekday() not in (1, 5) or (local.hour < 8 or (local.hour != 8 and not late))):

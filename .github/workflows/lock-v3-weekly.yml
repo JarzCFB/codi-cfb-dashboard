@@ -50,10 +50,14 @@ jobs:
       - name: Lock upcoming games with as-of PLAY or PASS (late locks labeled separately)
         env:
           V3_MANUAL_LATE_LOCK: '1'
+          # One-day Monday bowl lock explicitly requested by Codi; expires at midnight CT.
+          V3_MANUAL_EXTRA_LOCK_DATE: '2026-12-21'
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
         run: |
-          if { [ "$(TZ=America/Chicago date +%H)" -lt 8 ] && [[ "$(TZ=America/Chicago date +%u)" =~ ^(2|6)$ ]]; } || ! [[ "$(TZ=America/Chicago date +%u)" =~ ^(2|3|4|5|6)$ ]]; then
+          if [ "$(TZ=America/Chicago date +%F)" = "$V3_MANUAL_EXTRA_LOCK_DATE" ]; then
+            echo 'Explicitly requested one-day lock'
+          elif { [ "$(TZ=America/Chicago date +%H)" -lt 8 ] && [[ "$(TZ=America/Chicago date +%u)" =~ ^(2|6)$ ]]; } || ! [[ "$(TZ=America/Chicago date +%u)" =~ ^(2|3|4|5|6)$ ]]; then
             echo 'Outside Central lock window; skipping'
             exit 0
           fi

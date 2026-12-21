@@ -74,6 +74,28 @@ class WeeklyLockTests(unittest.TestCase):
             self.assertEqual(len(rows), 1)
             self.assertEqual(rows[0]["locked_at_utc"], "2026-12-02T14:00:00Z")
 
+    def test_date_scoped_monday_manual_lock(self):
+        now = datetime(2026, 12, 21, 15, 30, tzinfo=timezone.utc)
+        games = [
+            {"id": 90, "startDate": "2026-12-21T15:00:00Z", "homeTeam": "Toledo", "awayTeam": "Akron"},
+            {"id": 91, "startDate": "2026-12-21T16:00:00Z", "homeTeam": "Toledo", "awayTeam": "Akron"},
+            {"id": 92, "startDate": "2026-12-22T16:00:00Z", "homeTeam": "Ohio", "awayTeam": "Miami (OH)"},
+        ]
+        with patch.dict("os.environ", {"V3_MANUAL_EXTRA_LOCK_DATE": "2026-12-20", "V3_MANUAL_LATE_LOCK": "1"}):
+            with self.assertRaises(ValueError):
+                lock_window(now)
+        with patch.dict("os.environ", {"V3_MANUAL_EXTRA_LOCK_DATE": "2026-12-21"}):
+            self.assertEqual(lock_window(now)[0], "monday_manual")
+            rows = asof_rows(now, games, [], {})
+            self.assertEqual([r["game_id"] for r in rows], ["91"])
+            self.assertEqual(rows[0]["locked_at_utc"], "2026-12-21T15:30:00Z")
+            with tempfile.TemporaryDirectory() as d:
+                target, digest = save_lock(now, rows, root=Path(d))
+                self.assertEqual(target.name, "2026-12-21_monday_manual.csv")
+                self.assertEqual(len(digest), 64)
+                with self.assertRaises(FileExistsError):
+                    save_lock(now, rows, root=Path(d))
+
     def test_append_only_lock(self):
         rows = [dict(game_id="1", kickoff_utc="2026-11-18T01:00:00Z",
                      decision="PASS")]
