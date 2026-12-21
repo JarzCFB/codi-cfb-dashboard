@@ -3,9 +3,9 @@
   "warning": "Retrospective performance is exploratory; no threshold is validated or applied to official V3",
   "edge_thresholds": {
     "3": {
-      "selections": 376,
+      "selections": 382,
       "settled": 338,
-      "pending": 38,
+      "pending": 44,
       "wins": 169,
       "losses": 164,
       "pushes": 5,
@@ -13,9 +13,9 @@
       "roi_per_settled_selection": -0.031954
     },
     "5": {
-      "selections": 127,
+      "selections": 128,
       "settled": 107,
-      "pending": 20,
+      "pending": 21,
       "wins": 59,
       "losses": 47,
       "pushes": 1,
@@ -23,9 +23,9 @@
       "roi_per_settled_selection": 0.062711
     },
     "7": {
-      "selections": 50,
+      "selections": 51,
       "settled": 36,
-      "pending": 14,
+      "pending": 15,
       "wins": 23,
       "losses": 13,
       "pushes": 0,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.058529
     },
     "UNCLASSIFIED": {
-      "selections": 124,
+      "selections": 130,
       "settled": 117,
-      "pending": 7,
+      "pending": 13,
       "wins": 54,
       "losses": 60,
       "pushes": 3,
@@ -137,9 +137,9 @@
     "warning": "Descriptive shadow comparison, not a betting recommendation or a change to official V3",
     "thresholds": {
       "3": {
-        "selections": 255,
+        "selections": 261,
         "settled": 217,
-        "pending": 38,
+        "pending": 44,
         "wins": 102,
         "losses": 112,
         "pushes": 3,
@@ -147,9 +147,9 @@
         "roi_per_settled_selection": -0.091194
       },
       "5": {
-        "selections": 69,
+        "selections": 70,
         "settled": 49,
-        "pending": 20,
+        "pending": 21,
         "wins": 22,
         "losses": 27,
         "pushes": 0,
@@ -157,9 +157,9 @@
         "roi_per_settled_selection": -0.14345
       },
       "7": {
-        "selections": 28,
+        "selections": 29,
         "settled": 14,
-        "pending": 14,
+        "pending": 15,
         "wins": 10,
         "losses": 4,
         "pushes": 0,
@@ -179,13 +179,14 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 124,
+  "unclassified_v3_count": 130,
   "classification_coverage": {
     "counts": {
       "CLASSIFIED": 252,
+      "COHORT_NOT_GENERATED": 2,
       "MISSING_V1": 53,
-      "MISSING_V1_AND_V2": 28,
-      "MISSING_V2": 43
+      "MISSING_V1_AND_V2": 31,
+      "MISSING_V2": 44
     },
     "unclassified_details": [
       {
@@ -1178,6 +1179,54 @@
         "kickoff_utc": "2026-12-28T22:00:00Z",
         "matchup": "Duke Blue Devils at Arizona Wildcats",
         "reason": "MISSING_V1_AND_V2",
+        "note": "V1/V2 selection absence does not imply a missing model rating"
+      },
+      {
+        "season": "2026",
+        "game_id": "0a6f35ed622c81bbdbe44f5cb7e40082",
+        "kickoff_utc": "2027-01-15T00:30:00Z",
+        "matchup": "BYU Cougars at Wake Forest Demon Deacons",
+        "reason": "COHORT_NOT_GENERATED",
+        "note": "V1/V2 selection absence does not imply a missing model rating"
+      },
+      {
+        "season": "2026",
+        "game_id": "2491806f3e9381c078782e5b73d34c28",
+        "kickoff_utc": "2027-01-16T00:30:00Z",
+        "matchup": "Iowa Hawkeyes at Utah Utes",
+        "reason": "MISSING_V1_AND_V2",
+        "note": "V1/V2 selection absence does not imply a missing model rating"
+      },
+      {
+        "season": "2026",
+        "game_id": "366e07cb355b054b5747aa173e789f93",
+        "kickoff_utc": "2027-01-01T17:00:00Z",
+        "matchup": "Iowa Hawkeyes at Notre Dame Fighting Irish",
+        "reason": "MISSING_V1_AND_V2",
+        "note": "V1/V2 selection absence does not imply a missing model rating"
+      },
+      {
+        "season": "2026",
+        "game_id": "7ceb6c8ea561e231bbe6ea39b5259f7d",
+        "kickoff_utc": "2027-01-15T00:30:00Z",
+        "matchup": "BYU Cougars at Texas Longhorns",
+        "reason": "MISSING_V1_AND_V2",
+        "note": "V1/V2 selection absence does not imply a missing model rating"
+      },
+      {
+        "season": "2026",
+        "game_id": "a9323f3671761db3d8268f78f341cfd1",
+        "kickoff_utc": "2027-01-16T00:30:00Z",
+        "matchup": "Notre Dame Fighting Irish at Utah Utes",
+        "reason": "COHORT_NOT_GENERATED",
+        "note": "V1/V2 selection absence does not imply a missing model rating"
+      },
+      {
+        "season": "2026",
+        "game_id": "f91ac5fb290d73ae6de4db4e66d2a3ce",
+        "kickoff_utc": "2027-01-16T00:30:00Z",
+        "matchup": "Iowa Hawkeyes at Miami Hurricanes",
+        "reason": "MISSING_V2",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       }
     ],
@@ -4101,6 +4150,42 @@
       "game_id": "300f25965fc41a09de342864c6acebca",
       "kickoff_utc": "2026-12-28T22:00:00Z",
       "matchup": "Duke Blue Devils at Arizona Wildcats"
+    },
+    {
+      "season": "2026",
+      "game_id": "0a6f35ed622c81bbdbe44f5cb7e40082",
+      "kickoff_utc": "2027-01-15T00:30:00Z",
+      "matchup": "BYU Cougars at Wake Forest Demon Deacons"
+    },
+    {
+      "season": "2026",
+      "game_id": "2491806f3e9381c078782e5b73d34c28",
+      "kickoff_utc": "2027-01-16T00:30:00Z",
+      "matchup": "Iowa Hawkeyes at Utah Utes"
+    },
+    {
+      "season": "2026",
+      "game_id": "366e07cb355b054b5747aa173e789f93",
+      "kickoff_utc": "2027-01-01T17:00:00Z",
+      "matchup": "Iowa Hawkeyes at Notre Dame Fighting Irish"
+    },
+    {
+      "season": "2026",
+      "game_id": "7ceb6c8ea561e231bbe6ea39b5259f7d",
+      "kickoff_utc": "2027-01-15T00:30:00Z",
+      "matchup": "BYU Cougars at Texas Longhorns"
+    },
+    {
+      "season": "2026",
+      "game_id": "a9323f3671761db3d8268f78f341cfd1",
+      "kickoff_utc": "2027-01-16T00:30:00Z",
+      "matchup": "Notre Dame Fighting Irish at Utah Utes"
+    },
+    {
+      "season": "2026",
+      "game_id": "f91ac5fb290d73ae6de4db4e66d2a3ce",
+      "kickoff_utc": "2027-01-16T00:30:00Z",
+      "matchup": "Iowa Hawkeyes at Miami Hurricanes"
     }
   ],
   "future_pending_v3": [
@@ -4444,6 +4529,60 @@
       "american_odds": "-120.0",
       "edge_points": "4.75461",
       "sportsbook": "FanDuel",
+      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
+    },
+    {
+      "kickoff_utc": "2027-01-15T00:30:00Z",
+      "selection": "Wake Forest Demon Deacons",
+      "spread": "-3.0",
+      "american_odds": "-115.0",
+      "edge_points": "7.93677",
+      "sportsbook": "DraftKings",
+      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
+    },
+    {
+      "kickoff_utc": "2027-01-16T00:30:00Z",
+      "selection": "Utah Utes",
+      "spread": "-2.5",
+      "american_odds": "-110.0",
+      "edge_points": "3.31711",
+      "sportsbook": "DraftKings",
+      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
+    },
+    {
+      "kickoff_utc": "2027-01-01T17:00:00Z",
+      "selection": "Notre Dame Fighting Irish",
+      "spread": "-9.0",
+      "american_odds": "-106.0",
+      "edge_points": "3.1238",
+      "sportsbook": "LowVig.ag",
+      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
+    },
+    {
+      "kickoff_utc": "2027-01-15T00:30:00Z",
+      "selection": "Texas Longhorns",
+      "spread": "-6.5",
+      "american_odds": "-110.0",
+      "edge_points": "3.07935",
+      "sportsbook": "DraftKings",
+      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
+    },
+    {
+      "kickoff_utc": "2027-01-16T00:30:00Z",
+      "selection": "Utah Utes",
+      "spread": "7.5",
+      "american_odds": "-105.0",
+      "edge_points": "4.54529",
+      "sportsbook": "DraftKings",
+      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
+    },
+    {
+      "kickoff_utc": "2027-01-16T00:30:00Z",
+      "selection": "Miami Hurricanes",
+      "spread": "-4.5",
+      "american_odds": "-115.0",
+      "edge_points": "3.41889",
+      "sportsbook": "DraftKings",
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     }
   ]
