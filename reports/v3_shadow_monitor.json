@@ -3,9 +3,9 @@
   "warning": "Retrospective performance is exploratory; no threshold is validated or applied to official V3",
   "edge_thresholds": {
     "3": {
-      "selections": 382,
+      "selections": 383,
       "settled": 338,
-      "pending": 44,
+      "pending": 45,
       "wins": 169,
       "losses": 164,
       "pushes": 5,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.058529
     },
     "UNCLASSIFIED": {
-      "selections": 128,
+      "selections": 129,
       "settled": 117,
-      "pending": 11,
+      "pending": 12,
       "wins": 54,
       "losses": 60,
       "pushes": 3,
@@ -137,9 +137,9 @@
     "warning": "Descriptive shadow comparison, not a betting recommendation or a change to official V3",
     "thresholds": {
       "3": {
-        "selections": 261,
+        "selections": 262,
         "settled": 217,
-        "pending": 44,
+        "pending": 45,
         "wins": 102,
         "losses": 112,
         "pushes": 3,
@@ -179,12 +179,12 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 128,
+  "unclassified_v3_count": 129,
   "classification_coverage": {
     "counts": {
       "CLASSIFIED": 254,
       "COHORT_NOT_GENERATED": 1,
-      "MISSING_V1": 53,
+      "MISSING_V1": 54,
       "MISSING_V1_AND_V2": 30,
       "MISSING_V2": 44
     },
@@ -1211,6 +1211,14 @@
         "kickoff_utc": "2027-01-16T00:30:00Z",
         "matchup": "Iowa Hawkeyes at Miami Hurricanes",
         "reason": "MISSING_V2",
+        "note": "V1/V2 selection absence does not imply a missing model rating"
+      },
+      {
+        "season": "2026",
+        "game_id": "350ae1d590df02749e999ccbbfc20b74",
+        "kickoff_utc": "2027-01-16T00:30:00Z",
+        "matchup": "Miami Hurricanes at Notre Dame Fighting Irish",
+        "reason": "MISSING_V1",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       }
     ],
@@ -4167,6 +4175,12 @@
       "game_id": "f91ac5fb290d73ae6de4db4e66d2a3ce",
       "kickoff_utc": "2027-01-16T00:30:00Z",
       "matchup": "Iowa Hawkeyes at Miami Hurricanes"
+    },
+    {
+      "season": "2026",
+      "game_id": "350ae1d590df02749e999ccbbfc20b74",
+      "kickoff_utc": "2027-01-16T00:30:00Z",
+      "matchup": "Miami Hurricanes at Notre Dame Fighting Irish"
     }
   ],
   "future_pending_v3": [
@@ -4564,6 +4578,15 @@
       "american_odds": "-115.0",
       "edge_points": "3.41889",
       "sportsbook": "DraftKings",
+      "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
+    },
+    {
+      "kickoff_utc": "2027-01-16T00:30:00Z",
+      "selection": "Notre Dame Fighting Irish",
+      "spread": "-3.5",
+      "american_odds": "-110.0",
+      "edge_points": "4.05689",
+      "sportsbook": "FanDuel",
       "verification": "FROZEN QUOTE ONLY - current price and QB/injury status not verified"
     }
   ]
