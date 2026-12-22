@@ -55,9 +55,9 @@
       "roi_per_settled_selection": 0.295358
     },
     "PASS": {
-      "selections": 192,
+      "selections": 193,
       "settled": 164,
-      "pending": 28,
+      "pending": 29,
       "wins": 80,
       "losses": 82,
       "pushes": 2,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.058529
     },
     "UNCLASSIFIED": {
-      "selections": 129,
+      "selections": 128,
       "settled": 117,
-      "pending": 12,
+      "pending": 11,
       "wins": 54,
       "losses": 60,
       "pushes": 3,
@@ -179,11 +179,10 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 129,
+  "unclassified_v3_count": 128,
   "classification_coverage": {
     "counts": {
-      "CLASSIFIED": 254,
-      "COHORT_NOT_GENERATED": 1,
+      "CLASSIFIED": 255,
       "MISSING_V1": 54,
       "MISSING_V1_AND_V2": 30,
       "MISSING_V2": 44
@@ -1179,14 +1178,6 @@
         "kickoff_utc": "2026-12-28T22:00:00Z",
         "matchup": "Duke Blue Devils at Arizona Wildcats",
         "reason": "MISSING_V1_AND_V2",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "2491806f3e9381c078782e5b73d34c28",
-        "kickoff_utc": "2027-01-16T00:30:00Z",
-        "matchup": "Iowa Hawkeyes at Utah Utes",
-        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
@@ -4151,12 +4142,6 @@
       "game_id": "300f25965fc41a09de342864c6acebca",
       "kickoff_utc": "2026-12-28T22:00:00Z",
       "matchup": "Duke Blue Devils at Arizona Wildcats"
-    },
-    {
-      "season": "2026",
-      "game_id": "2491806f3e9381c078782e5b73d34c28",
-      "kickoff_utc": "2027-01-16T00:30:00Z",
-      "matchup": "Iowa Hawkeyes at Utah Utes"
     },
     {
       "season": "2026",

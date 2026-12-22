@@ -286,4 +286,5 @@ season,game_id,kickoff_utc,home_team,away_team,classified_at_utc,v1_margin,v2_ma
 2026,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,2026-12-07T09:52:09Z,12.9786,14.11604,15.96675,1.137,true,PASS,V1/V2 agreement under 5 pts
 2026,0a6f35ed622c81bbdbe44f5cb7e40082,2027-01-15T00:30:00Z,Wake Forest Demon Deacons,BYU Cougars,2026-12-21T07:17:23Z,10.87124,8.794,10.93677,2.077,true,PASS,V1/V2 agreement under 5 pts
 2026,e3fbd4373e1cad4764c4b085cf0edcd4,2027-01-15T00:30:00Z,Georgia Bulldogs,Wake Forest Demon Deacons,2026-12-21T07:17:23Z,5.84492,10.30245,,4.458,true,PASS,V1/V2 agreement under 5 pts
+2026,2491806f3e9381c078782e5b73d34c28,2027-01-16T00:30:00Z,Utah Utes,Iowa Hawkeyes,2026-12-22T07:34:27Z,5.24462,4.53764,5.81711,0.707,true,PASS,V1/V2 agreement under 5 pts
 2026,a9323f3671761db3d8268f78f341cfd1,2027-01-16T00:30:00Z,Utah Utes,Notre Dame Fighting Irish,2026-12-21T07:17:23Z,-1.40385,-3.75235,-2.95471,2.348,true,PASS,V1/V2 agreement under 5 pts
