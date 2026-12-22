@@ -3,15 +3,27 @@ on:
   pull_request:
     paths:
       - "v3_weekly_lock.py"
+      - "v3_lock_schedule.py"
       - "test_v3_weekly_lock.py"
       - ".github/workflows/lock-v3-weekly.yml"
   workflow_dispatch:
+    inputs:
+      extra_lock_date:
+        description: 'Optional explicit Monday lock date (YYYY-MM-DD)'
+        required: false
+        type: string
+  # Independent event-driven fallback using the existing capture workflow.
+  workflow_run:
+    workflows: ["Capture CFB pregame snapshots"]
+    types: [completed]
+    branches: [main]
   # 2026-12-12: requested pregame lock recovery via existing main push trigger.
   push:
     branches: [main]
     paths:
       - '.github/workflows/lock-v3-weekly.yml'
       - 'v3_weekly_lock.py'
+      - 'v3_lock_schedule.py'
       - 'test_v3_weekly_lock.py'
       - 'cfb_division_safety.py'
       - 'test_division_safety.py'
@@ -27,69 +39,50 @@ concurrency:
   cancel-in-progress: false
 jobs:
   test:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - run: pip install requests numpy pandas scipy
-      - run: python -m unittest -v test_v3_weekly_lock.py test_v3_upcoming_watchlist.py
-  lock:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    needs: test
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - run: pip install requests numpy pandas scipy
+      - run: python -m unittest -v test_v3_weekly_lock.py test_v3_upcoming_watchlist.py
+  lock:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      V3_MANUAL_LATE_LOCK: '1'
+      V3_MANUAL_EXTRA_LOCK_DATE: ${{ inputs.extra_lock_date || '' }}
+    steps:
+      # Always check current main, not a stale triggering commit.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify lock window and existing checksum
+        id: guard
+        run: python3 v3_lock_schedule.py
+      - uses: actions/setup-python@v5
+        if: steps.guard.outputs.needed == 'true'
+        with:
+          python-version: '3.11'
+      - if: steps.guard.outputs.needed == 'true'
+        run: pip install requests numpy pandas scipy
       - name: Run lock unit tests
-        run: python -m unittest -v test_v3_weekly_lock.py test_v3_upcoming_watchlist.py
-      - name: Lock upcoming games with as-of PLAY or PASS (late locks labeled separately)
+        if: steps.guard.outputs.needed == 'true'
+        # Run normal-schedule tests without the dispatch override.
         env:
-          V3_MANUAL_LATE_LOCK: '1'
-          # One-day Monday bowl lock explicitly requested by Codi; expires at midnight CT.
-          V3_MANUAL_EXTRA_LOCK_DATE: '2026-12-21'
+          V3_MANUAL_LATE_LOCK: '0'
+          V3_MANUAL_EXTRA_LOCK_DATE: ''
+        run: python -m unittest -v test_v3_weekly_lock.py test_v3_upcoming_watchlist.py
+      - name: Lock upcoming games with fresh odds (late recovery labeled separately)
+        if: steps.guard.outputs.needed == 'true'
+        env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
-        run: |
-          if [ "$(TZ=America/Chicago date +%F)" = "$V3_MANUAL_EXTRA_LOCK_DATE" ]; then
-            echo 'Explicitly requested one-day lock'
-          elif { [ "$(TZ=America/Chicago date +%H)" -lt 8 ] && [[ "$(TZ=America/Chicago date +%u)" =~ ^(2|6)$ ]]; } || ! [[ "$(TZ=America/Chicago date +%u)" =~ ^(2|3|4|5|6)$ ]]; then
-            echo 'Outside Central lock window; skipping'
-            exit 0
-          fi
-          python v3_weekly_lock.py
-          # One-time explicitly requested revision; never overwrite the original.
-          if [ "$(TZ=America/Chicago date +%F)" = "2026-12-02" ] && [ -f locks/2026/2026-12-02_weekday_late_recovered.csv ] && [ ! -f locks/2026/revisions/2026-12-02_weekday_fbs_revision.csv ]; then
-            python - <<'PY'
-          import os
-          from datetime import datetime, timezone
-          from pathlib import Path
-          from v3_weekly_lock import CFBD, fetch, capture, build_v2, asof_rows, save_lock
-          now = datetime.now(timezone.utc)
-          headers = {"Authorization": "Bearer " + os.environ["CFBD_API_KEY"]}
-          games, _ = fetch(CFBD, params={"year": 2026, "seasonType": "both"}, headers=headers)
-          previous, _ = fetch(CFBD, params={"year": 2025, "seasonType": "regular"}, headers=headers)
-          snapshot, _ = capture(now=now, games=games, season=2026)
-          ratings, _ = build_v2(previous, games, now)
-          rows = asof_rows(now, games, snapshot, ratings)
-          for row in rows:
-              row["lock_id"] = "weekday_fbs_revision"
-          target, _ = save_lock(now, rows, root=Path("locks/revisions"))
-          import hashlib
-          dest = Path("locks/2026/revisions/2026-12-02_weekday_fbs_revision.csv")
-          dest.parent.mkdir(parents=True, exist_ok=True)
-          with dest.open("xb") as out:
-              out.write(target.read_bytes())
-          dest.with_suffix(".sha256").write_text(hashlib.sha256(dest.read_bytes()).hexdigest() + "  " + dest.name + "\\n")
-          target.unlink()
-          target.with_suffix(".sha256").unlink()
-          PY
-          fi
+        run: python v3_weekly_lock.py
       - name: Commit immutable dated lock and hash
+        if: steps.guard.outputs.needed == 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

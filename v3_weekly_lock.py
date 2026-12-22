@@ -10,7 +10,6 @@ import json
 import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 from cfb_division_safety import model_allowed
 from cfb_team_matching import canonical_school, match_rating
@@ -18,35 +17,14 @@ from cfb_v2_experimental import build_v2, projected_margin
 from prospective_capture import V3_INTERCEPT, V3_SLOPE, V3_V2_WEIGHT, number
 from snapshot_capture import capture, fetch, ratings_from_prior_games, utc
 
-CENTRAL = ZoneInfo("America/Chicago")
+from v3_lock_schedule import CENTRAL, lock_window, verified_existing_lock
+
 CFBD = "https://api.collegefootballdata.com/games"
 FIELDS = ("lock_id season game_id kickoff_utc home_team away_team locked_at_utc "
           "decision selection sportsbook_key sportsbook spread american_odds "
           "v3_projected_home_margin edge_points reason quote_captured_at_utc "
           "market_last_update_utc v1_v2_inputs_sha256").split()
 RULE = "v3_all_games_lock_v1_edge3"
-
-
-def lock_window(now):
-    local = now.astimezone(CENTRAL)
-    # Explicit date-scoped Monday request; routine Tuesday/Saturday windows stay unchanged.
-    if local.weekday() == 0 and os.environ.get("V3_MANUAL_EXTRA_LOCK_DATE") == local.date().isoformat():
-        start = local.replace(hour=0, minute=0, second=0, microsecond=0)
-        end = start + timedelta(days=1)
-        return "monday_manual", start.astimezone(timezone.utc), end.astimezone(timezone.utc)
-    late = os.environ.get("V3_MANUAL_LATE_LOCK") == "1"
-    recovery = late and local.weekday() in (2, 3, 4)
-    if not recovery and (local.weekday() not in (1, 5) or (local.hour < 8 or (local.hour != 8 and not late))):
-        raise ValueError("Locks may run only Tuesday or Saturday; scheduled locks require 8 AM Central")
-    start = local.replace(hour=0, minute=0, second=0, microsecond=0)
-    if recovery:
-        start -= timedelta(days=local.weekday() - 1)
-    end = start + timedelta(days=4 if local.weekday() != 5 else 1)
-    label = "weekday" if local.weekday() != 5 else "saturday"
-    if recovery or (late and local.hour != 8):
-        label += "_late_recovered"
-    return (label,
-            start.astimezone(timezone.utc), end.astimezone(timezone.utc))
 
 
 def asof_rows(now, games, odds_rows, v2_ratings):
@@ -148,12 +126,9 @@ def main():
     now = datetime.now(timezone.utc)
     label, _, _ = lock_window(now)
     year = now.astimezone(CENTRAL).year
-    path = Path("locks") / str(year) / (now.astimezone(CENTRAL).date().isoformat() + "_" + label + ".csv")
-    _, window_start, _ = lock_window(now)
-    official = path.with_name(window_start.astimezone(CENTRAL).date().isoformat() + "_" + label.replace("_late_recovered", "") + ".csv")
-    recovered = official.with_name(official.stem + "_late_recovered.csv")
-    if official.exists() or recovered.exists() or path.exists() or any((path.parent / ((window_start.astimezone(CENTRAL).date() + timedelta(days=i)).isoformat() + "_weekday_late_recovered.csv")).exists() for i in range(1, 4) if label.startswith("weekday")):
-        print(f"Existing lock preserved: {path}")
+    existing = verified_existing_lock(now)
+    if existing:
+        print(f"Existing lock preserved: {existing}")
         return
     key = os.environ["CFBD_API_KEY"]
     games, _ = fetch(CFBD, params={"year": year, "seasonType": "both"},

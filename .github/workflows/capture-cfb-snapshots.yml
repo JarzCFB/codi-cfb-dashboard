@@ -18,6 +18,8 @@ on:
     # GitHub Actions cron is UTC. Manual workflow_dispatch remains available.
     - cron: '17 1,9,17 * * 0-4'
     - cron: '17 1,5,9,13,17,21 * * 5,6'
+    # Independent 8:11 AM Central lock heartbeat (13:11 CDT / 14:11 CST).
+    - cron: '11 13,14 * * 2,6'
 permissions:
   contents: write
 concurrency:

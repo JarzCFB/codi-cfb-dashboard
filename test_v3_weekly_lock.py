@@ -5,6 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from v3_weekly_lock import asof_rows, lock_window, save_lock
+from v3_lock_schedule import lock_needed
 
 TUES = datetime(2026, 11, 17, 14, 0, tzinfo=timezone.utc)
 SAT = datetime(2026, 11, 14, 14, 0, tzinfo=timezone.utc)
@@ -95,6 +96,32 @@ class WeeklyLockTests(unittest.TestCase):
                 self.assertEqual(len(digest), 64)
                 with self.assertRaises(FileExistsError):
                     save_lock(now, rows, root=Path(d))
+
+    def test_fallback_gate_no_duplicate_and_checksum(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            now = datetime(2026, 11, 17, 15, 30, tzinfo=timezone.utc)
+            before = datetime(2026, 11, 17, 13, 59, tzinfo=timezone.utc)
+            later = datetime(2026, 11, 18, 15, 30, tzinfo=timezone.utc)
+            with patch.dict("os.environ", {"V3_MANUAL_LATE_LOCK": "1"}):
+                self.assertFalse(lock_needed(before, root)[0])
+                self.assertTrue(lock_needed(now, root)[0])
+                target, _ = save_lock(now, [dict(game_id="1", kickoff_utc="2026-11-18T01:00:00Z", decision="PASS")], root)
+                self.assertFalse(lock_needed(now, root)[0])
+                self.assertFalse(lock_needed(later, root)[0])
+                checksum = target.with_suffix(".sha256")
+                checksum.write_text("bad checksum")
+                with self.assertRaises(RuntimeError):
+                    lock_needed(now, root)
+
+    def test_fallback_gate_preserves_official_saturday(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            later = datetime(2026, 11, 14, 18, 0, tzinfo=timezone.utc)
+            with patch.dict("os.environ", {"V3_MANUAL_LATE_LOCK": "1"}):
+                self.assertTrue(lock_needed(SAT, root)[0])
+                save_lock(SAT, [dict(game_id="1", kickoff_utc="2026-11-14T19:00:00Z", decision="PASS")], root)
+                self.assertFalse(lock_needed(later, root)[0])
 
     def test_append_only_lock(self):
         rows = [dict(game_id="1", kickoff_utc="2026-11-18T01:00:00Z",
