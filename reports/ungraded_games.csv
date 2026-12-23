@@ -11,10 +11,10 @@ season,game_id,kickoff_utc,home_team,away_team,reason
 2026,caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Miami Hurricanes,Texas Tech Red Raiders,no_matching_cfbd_game
 2026,8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,no_matching_cfbd_game
 2026,be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,no_matching_cfbd_game
-2026,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,awaiting_score_feed
-2026,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Georgia Southern Eagles,Toledo Rockets,upcoming_game
-2026,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,upcoming_game
-2026,f035cad2bdb8b19bf0938d18f4915676,2026-12-23T19:00:00Z,Jacksonville State Gamecocks,Louisiana Ragin Cajuns,upcoming_game
+2026,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,no_matching_cfbd_game
+2026,ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:10:00Z,Georgia Southern Eagles,Toledo Rockets,no_matching_cfbd_game
+2026,d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,no_matching_cfbd_game
+2026,f035cad2bdb8b19bf0938d18f4915676,2026-12-23T19:00:00Z,Jacksonville State Gamecocks,Louisiana Ragin Cajuns,awaiting_score_feed
 2026,af8900e946a6840c2f6e9b3af9282d8e,2026-12-23T22:30:00Z,Air Force Falcons,UTSA Roadrunners,upcoming_game
 2026,3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,upcoming_game
 2026,33c9688a56ae6199caaa2686d405f3c6,2026-12-24T02:00:00Z,New Mexico Lobos,Liberty Flames,upcoming_game
