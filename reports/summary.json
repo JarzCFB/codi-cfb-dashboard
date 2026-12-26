@@ -1,10 +1,10 @@
 {
   "ambiguous_score_match": 0,
-  "awaiting_score_feed": 0,
+  "awaiting_score_feed": 16,
   "excluded_unverified_division": 2508,
   "graded_games": 606,
   "graded_quotes": 10954,
-  "input_rows": 251592,
+  "input_rows": 253636,
   "invalid_or_post_kickoff": 370,
   "losses": 5337,
   "missing_prediction_or_price": 5456,
@@ -15,6 +15,6 @@
   "unique_games_division_suppressed": 24,
   "unique_games_in_snapshots": 697,
   "unique_latest_quotes": 11748,
-  "upcoming_game": 456,
+  "upcoming_game": 440,
   "wins": 5337
 }
