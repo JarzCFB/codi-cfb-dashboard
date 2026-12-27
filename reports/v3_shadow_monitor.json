@@ -183,8 +183,9 @@
   "classification_coverage": {
     "counts": {
       "CLASSIFIED": 255,
+      "COHORT_NOT_GENERATED": 1,
       "MISSING_V1": 54,
-      "MISSING_V1_AND_V2": 30,
+      "MISSING_V1_AND_V2": 29,
       "MISSING_V2": 44
     },
     "unclassified_details": [
@@ -1177,7 +1178,7 @@
         "game_id": "300f25965fc41a09de342864c6acebca",
         "kickoff_utc": "2026-12-28T22:00:00Z",
         "matchup": "Duke Blue Devils at Arizona Wildcats",
-        "reason": "MISSING_V1_AND_V2",
+        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
