@@ -55,9 +55,9 @@
       "roi_per_settled_selection": 0.295358
     },
     "PASS": {
-      "selections": 193,
+      "selections": 194,
       "settled": 164,
-      "pending": 29,
+      "pending": 30,
       "wins": 80,
       "losses": 82,
       "pushes": 2,
@@ -65,9 +65,9 @@
       "roi_per_settled_selection": -0.058529
     },
     "UNCLASSIFIED": {
-      "selections": 128,
+      "selections": 126,
       "settled": 117,
-      "pending": 11,
+      "pending": 9,
       "wins": 54,
       "losses": 60,
       "pushes": 3,
@@ -75,9 +75,9 @@
       "roi_per_settled_selection": -0.093969
     },
     "UNSTABLE": {
-      "selections": 36,
+      "selections": 37,
       "settled": 32,
-      "pending": 4,
+      "pending": 5,
       "wins": 18,
       "losses": 14,
       "pushes": 0,
@@ -179,11 +179,10 @@
     }
   },
   "research_guardrail": "Recent windows are descriptive and end at the latest settled kickoff. Do not choose or change an official threshold based on in-sample results.",
-  "unclassified_v3_count": 128,
+  "unclassified_v3_count": 126,
   "classification_coverage": {
     "counts": {
-      "CLASSIFIED": 255,
-      "COHORT_NOT_GENERATED": 2,
+      "CLASSIFIED": 257,
       "MISSING_V1": 53,
       "MISSING_V1_AND_V2": 29,
       "MISSING_V2": 44
@@ -1127,14 +1126,6 @@
       },
       {
         "season": "2026",
-        "game_id": "2e4a59a16f781cbe48729602229c826b",
-        "kickoff_utc": "2026-12-30T20:00:00Z",
-        "matchup": "Penn State Nittany Lions at Kentucky Wildcats",
-        "reason": "COHORT_NOT_GENERATED",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
         "game_id": "4ccfae94cd012a831b8e7b9fbcbe8b02",
         "kickoff_utc": "2026-12-31T19:00:00Z",
         "matchup": "SMU Mustangs at UCLA Bruins",
@@ -1171,14 +1162,6 @@
         "kickoff_utc": "2026-12-31T00:30:00Z",
         "matchup": "Texas Tech Red Raiders at Utah Utes",
         "reason": "MISSING_V2",
-        "note": "V1/V2 selection absence does not imply a missing model rating"
-      },
-      {
-        "season": "2026",
-        "game_id": "300f25965fc41a09de342864c6acebca",
-        "kickoff_utc": "2026-12-28T22:00:00Z",
-        "matchup": "Duke Blue Devils at Arizona Wildcats",
-        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
@@ -4104,12 +4087,6 @@
     },
     {
       "season": "2026",
-      "game_id": "2e4a59a16f781cbe48729602229c826b",
-      "kickoff_utc": "2026-12-30T20:00:00Z",
-      "matchup": "Penn State Nittany Lions at Kentucky Wildcats"
-    },
-    {
-      "season": "2026",
       "game_id": "4ccfae94cd012a831b8e7b9fbcbe8b02",
       "kickoff_utc": "2026-12-31T19:00:00Z",
       "matchup": "SMU Mustangs at UCLA Bruins"
@@ -4137,12 +4114,6 @@
       "game_id": "af3a5f5c28eba8dc6706fe43c156de6f",
       "kickoff_utc": "2026-12-31T00:30:00Z",
       "matchup": "Texas Tech Red Raiders at Utah Utes"
-    },
-    {
-      "season": "2026",
-      "game_id": "300f25965fc41a09de342864c6acebca",
-      "kickoff_utc": "2026-12-28T22:00:00Z",
-      "matchup": "Duke Blue Devils at Arizona Wildcats"
     },
     {
       "season": "2026",
