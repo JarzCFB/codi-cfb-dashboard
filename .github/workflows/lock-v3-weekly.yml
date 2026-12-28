@@ -53,8 +53,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       V3_MANUAL_LATE_LOCK: '1'
-      # One-day pregame recovery; the date guard prevents use on other dates.
-      V3_MANUAL_EXTRA_LOCK_DATE: ${{ inputs.extra_lock_date || '2026-12-28' }}
+      V3_MANUAL_EXTRA_LOCK_DATE: ${{ inputs.extra_lock_date || '' }}
     steps:
       # Always check current main, not a stale triggering commit.
       - uses: actions/checkout@v4
