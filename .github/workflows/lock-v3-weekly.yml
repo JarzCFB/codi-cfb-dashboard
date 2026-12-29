@@ -18,6 +18,7 @@ on:
     types: [completed]
     branches: [main]
   # 2026-12-12: requested pregame lock recovery via existing main push trigger.
+  # 2026-12-29: recover the missing Tuesday lock before kickoff; schedule unchanged.
   push:
     branches: [main]
     paths:
