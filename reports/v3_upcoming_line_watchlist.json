@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T08:21:55.748661Z",
+  "generated_at_utc": "2026-12-29T17:17:55.653168Z",
   "warning": "Earliest observed quote is not necessarily true opening line. Current edge uses frozen V3 margin and same sportsbook spread only; odds price eligibility is not revalidated.",
   "games": [
     {
@@ -20,7 +20,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-29T22:30:00Z",
@@ -40,7 +40,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-29T22:30:00Z",
@@ -60,7 +60,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-29T22:30:00Z",
@@ -80,7 +80,27 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-29T22:30:00Z",
+      "away_team": "Oklahoma State Cowboys",
+      "home_team": "Clemson Tigers",
+      "sportsbook": "FanDuel",
+      "sportsbook_key": "fanduel",
+      "first_home_spread": 1.5,
+      "latest_home_spread": -3.5,
+      "movement_points": -5.0,
+      "severity": "MAJOR_5_PLUS",
+      "crossed_key_numbers": "3.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-29T22:30:00Z",
@@ -100,7 +120,27 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-29T22:30:00Z",
+      "away_team": "Oklahoma State Cowboys",
+      "home_team": "Clemson Tigers",
+      "sportsbook": "BetRivers",
+      "sportsbook_key": "betrivers",
+      "first_home_spread": 1.5,
+      "latest_home_spread": -3.0,
+      "movement_points": -4.5,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-29T22:30:00Z",
@@ -120,47 +160,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
-    },
-    {
-      "kickoff_utc": "2026-12-29T22:30:00Z",
-      "away_team": "Oklahoma State Cowboys",
-      "home_team": "Clemson Tigers",
-      "sportsbook": "BetRivers",
-      "sportsbook_key": "betrivers",
-      "first_home_spread": 1.5,
-      "latest_home_spread": -2.5,
-      "movement_points": -4.0,
-      "severity": "SIGNIFICANT_3_PLUS",
-      "crossed_key_numbers": "",
-      "locked_decision": "",
-      "locked_selection": "",
-      "locked_spread": "",
-      "locked_edge": "",
-      "current_edge_at_same_book": "",
-      "edge_change": "",
-      "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-28T21:38:17Z"
-    },
-    {
-      "kickoff_utc": "2026-12-29T22:30:00Z",
-      "away_team": "Oklahoma State Cowboys",
-      "home_team": "Clemson Tigers",
-      "sportsbook": "FanDuel",
-      "sportsbook_key": "fanduel",
-      "first_home_spread": 1.5,
-      "latest_home_spread": -2.5,
-      "movement_points": -4.0,
-      "severity": "SIGNIFICANT_3_PLUS",
-      "crossed_key_numbers": "",
-      "locked_decision": "",
-      "locked_selection": "",
-      "locked_spread": "",
-      "locked_edge": "",
-      "current_edge_at_same_book": "",
-      "edge_change": "",
-      "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-30T16:30:00Z",
@@ -169,8 +169,8 @@
       "sportsbook": "FanDuel",
       "sportsbook_key": "fanduel",
       "first_home_spread": -1.5,
-      "latest_home_spread": -10.5,
-      "movement_points": -9.0,
+      "latest_home_spread": -13.5,
+      "movement_points": -12.0,
       "severity": "MAJOR_5_PLUS",
       "crossed_key_numbers": "3.0,7.0",
       "locked_decision": "",
@@ -180,7 +180,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-30T16:30:00Z",
@@ -189,8 +189,8 @@
       "sportsbook": "BetRivers",
       "sportsbook_key": "betrivers",
       "first_home_spread": -6.5,
-      "latest_home_spread": -11.5,
-      "movement_points": -5.0,
+      "latest_home_spread": -14.0,
+      "movement_points": -7.5,
       "severity": "MAJOR_5_PLUS",
       "crossed_key_numbers": "7.0",
       "locked_decision": "",
@@ -200,27 +200,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-28T21:38:17Z"
-    },
-    {
-      "kickoff_utc": "2026-12-30T16:30:00Z",
-      "away_team": "Louisville Cardinals",
-      "home_team": "Auburn Tigers",
-      "sportsbook": "BetOnline.ag",
-      "sportsbook_key": "betonlineag",
-      "first_home_spread": -7.5,
-      "latest_home_spread": -12.0,
-      "movement_points": -4.5,
-      "severity": "SIGNIFICANT_3_PLUS",
-      "crossed_key_numbers": "",
-      "locked_decision": "",
-      "locked_selection": "",
-      "locked_spread": "",
-      "locked_edge": "",
-      "current_edge_at_same_book": "",
-      "edge_change": "",
-      "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-30T16:30:00Z",
@@ -229,9 +209,9 @@
       "sportsbook": "BetUS",
       "sportsbook_key": "betus",
       "first_home_spread": -7.0,
-      "latest_home_spread": -11.5,
-      "movement_points": -4.5,
-      "severity": "SIGNIFICANT_3_PLUS",
+      "latest_home_spread": -14.0,
+      "movement_points": -7.0,
+      "severity": "MAJOR_5_PLUS",
       "crossed_key_numbers": "7.0",
       "locked_decision": "",
       "locked_selection": "",
@@ -240,7 +220,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-30T16:30:00Z",
@@ -249,9 +229,9 @@
       "sportsbook": "Bovada",
       "sportsbook_key": "bovada",
       "first_home_spread": -7.0,
-      "latest_home_spread": -11.5,
-      "movement_points": -4.5,
-      "severity": "SIGNIFICANT_3_PLUS",
+      "latest_home_spread": -14.0,
+      "movement_points": -7.0,
+      "severity": "MAJOR_5_PLUS",
       "crossed_key_numbers": "7.0",
       "locked_decision": "",
       "locked_selection": "",
@@ -260,7 +240,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-30T16:30:00Z",
@@ -269,9 +249,9 @@
       "sportsbook": "DraftKings",
       "sportsbook_key": "draftkings",
       "first_home_spread": -7.0,
-      "latest_home_spread": -11.5,
-      "movement_points": -4.5,
-      "severity": "SIGNIFICANT_3_PLUS",
+      "latest_home_spread": -14.0,
+      "movement_points": -7.0,
+      "severity": "MAJOR_5_PLUS",
       "crossed_key_numbers": "7.0",
       "locked_decision": "",
       "locked_selection": "",
@@ -280,27 +260,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
-    },
-    {
-      "kickoff_utc": "2026-12-30T16:30:00Z",
-      "away_team": "Louisville Cardinals",
-      "home_team": "Auburn Tigers",
-      "sportsbook": "LowVig.ag",
-      "sportsbook_key": "lowvig",
-      "first_home_spread": -7.5,
-      "latest_home_spread": -12.0,
-      "movement_points": -4.5,
-      "severity": "SIGNIFICANT_3_PLUS",
-      "crossed_key_numbers": "",
-      "locked_decision": "",
-      "locked_selection": "",
-      "locked_spread": "",
-      "locked_edge": "",
-      "current_edge_at_same_book": "",
-      "edge_change": "",
-      "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-30T16:30:00Z",
@@ -309,9 +269,9 @@
       "sportsbook": "BetMGM",
       "sportsbook_key": "betmgm",
       "first_home_spread": -7.5,
-      "latest_home_spread": -11.0,
-      "movement_points": -3.5,
-      "severity": "SIGNIFICANT_3_PLUS",
+      "latest_home_spread": -14.0,
+      "movement_points": -6.5,
+      "severity": "MAJOR_5_PLUS",
       "crossed_key_numbers": "",
       "locked_decision": "",
       "locked_selection": "",
@@ -320,17 +280,57 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
-      "kickoff_utc": "2026-12-31T00:30:00Z",
-      "away_team": "Miami Hurricanes",
-      "home_team": "Utah Utes",
-      "sportsbook": "BetRivers",
-      "sportsbook_key": "betrivers",
-      "first_home_spread": 3.0,
-      "latest_home_spread": -1.0,
-      "movement_points": -4.0,
+      "kickoff_utc": "2026-12-30T16:30:00Z",
+      "away_team": "Louisville Cardinals",
+      "home_team": "Auburn Tigers",
+      "sportsbook": "BetOnline.ag",
+      "sportsbook_key": "betonlineag",
+      "first_home_spread": -7.5,
+      "latest_home_spread": -14.0,
+      "movement_points": -6.5,
+      "severity": "MAJOR_5_PLUS",
+      "crossed_key_numbers": "",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-30T16:30:00Z",
+      "away_team": "Louisville Cardinals",
+      "home_team": "Auburn Tigers",
+      "sportsbook": "LowVig.ag",
+      "sportsbook_key": "lowvig",
+      "first_home_spread": -7.5,
+      "latest_home_spread": -14.0,
+      "movement_points": -6.5,
+      "severity": "MAJOR_5_PLUS",
+      "crossed_key_numbers": "",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-30T20:00:00Z",
+      "away_team": "Penn State Nittany Lions",
+      "home_team": "Kentucky Wildcats",
+      "sportsbook": "BetMGM",
+      "sportsbook_key": "betmgm",
+      "first_home_spread": -3.0,
+      "latest_home_spread": -6.0,
+      "movement_points": -3.0,
       "severity": "SIGNIFICANT_3_PLUS",
       "crossed_key_numbers": "3.0",
       "locked_decision": "",
@@ -340,7 +340,147 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-28T21:38:17Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-30T20:00:00Z",
+      "away_team": "Penn State Nittany Lions",
+      "home_team": "Kentucky Wildcats",
+      "sportsbook": "BetOnline.ag",
+      "sportsbook_key": "betonlineag",
+      "first_home_spread": -3.0,
+      "latest_home_spread": -6.0,
+      "movement_points": -3.0,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "3.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-30T20:00:00Z",
+      "away_team": "Penn State Nittany Lions",
+      "home_team": "Kentucky Wildcats",
+      "sportsbook": "BetUS",
+      "sportsbook_key": "betus",
+      "first_home_spread": -3.0,
+      "latest_home_spread": -6.0,
+      "movement_points": -3.0,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "3.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-30T20:00:00Z",
+      "away_team": "Penn State Nittany Lions",
+      "home_team": "Kentucky Wildcats",
+      "sportsbook": "Bovada",
+      "sportsbook_key": "bovada",
+      "first_home_spread": -3.0,
+      "latest_home_spread": -6.0,
+      "movement_points": -3.0,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "3.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-30T20:00:00Z",
+      "away_team": "Penn State Nittany Lions",
+      "home_team": "Kentucky Wildcats",
+      "sportsbook": "DraftKings",
+      "sportsbook_key": "draftkings",
+      "first_home_spread": -3.0,
+      "latest_home_spread": -6.0,
+      "movement_points": -3.0,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "3.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-30T20:00:00Z",
+      "away_team": "Penn State Nittany Lions",
+      "home_team": "Kentucky Wildcats",
+      "sportsbook": "LowVig.ag",
+      "sportsbook_key": "lowvig",
+      "first_home_spread": -3.0,
+      "latest_home_spread": -6.0,
+      "movement_points": -3.0,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "3.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-31T00:30:00Z",
+      "away_team": "Miami Hurricanes",
+      "home_team": "Utah Utes",
+      "sportsbook": "DraftKings",
+      "sportsbook_key": "draftkings",
+      "first_home_spread": 3.0,
+      "latest_home_spread": -1.5,
+      "movement_points": -4.5,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "3.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-31T00:30:00Z",
+      "away_team": "Miami Hurricanes",
+      "home_team": "Utah Utes",
+      "sportsbook": "BetRivers",
+      "sportsbook_key": "betrivers",
+      "first_home_spread": 3.0,
+      "latest_home_spread": -0.5,
+      "movement_points": -3.5,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "3.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-31T19:00:00Z",
@@ -360,7 +500,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-31T19:00:00Z",
@@ -380,7 +520,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-31T19:00:00Z",
@@ -400,7 +540,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-31T19:00:00Z",
@@ -420,7 +560,27 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-31T19:00:00Z",
+      "away_team": "SMU Mustangs",
+      "home_team": "UCLA Bruins",
+      "sportsbook": "BetMGM",
+      "sportsbook_key": "betmgm",
+      "first_home_spread": -5.0,
+      "latest_home_spread": -8.0,
+      "movement_points": -3.0,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "7.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-31T19:00:00Z",
@@ -440,7 +600,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-31T19:00:00Z",
@@ -460,7 +620,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2026-12-31T20:45:00Z",
@@ -469,8 +629,48 @@
       "sportsbook": "FanDuel",
       "sportsbook_key": "fanduel",
       "first_home_spread": 2.5,
-      "latest_home_spread": -1.5,
-      "movement_points": -4.0,
+      "latest_home_spread": -3.5,
+      "movement_points": -6.0,
+      "severity": "MAJOR_5_PLUS",
+      "crossed_key_numbers": "3.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-31T20:45:00Z",
+      "away_team": "USC Trojans",
+      "home_team": "Ole Miss Rebels",
+      "sportsbook": "BetMGM",
+      "sportsbook_key": "betmgm",
+      "first_home_spread": 1.0,
+      "latest_home_spread": -3.5,
+      "movement_points": -4.5,
+      "severity": "SIGNIFICANT_3_PLUS",
+      "crossed_key_numbers": "3.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2026-12-31T20:45:00Z",
+      "away_team": "USC Trojans",
+      "home_team": "Ole Miss Rebels",
+      "sportsbook": "BetRivers",
+      "sportsbook_key": "betrivers",
+      "first_home_spread": 0.5,
+      "latest_home_spread": -2.5,
+      "movement_points": -3.0,
       "severity": "SIGNIFICANT_3_PLUS",
       "crossed_key_numbers": "",
       "locked_decision": "",
@@ -480,7 +680,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2027-01-01T00:30:00Z",
@@ -500,7 +700,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2027-01-02T01:00:00Z",
@@ -540,7 +740,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2027-01-02T17:00:00Z",
@@ -560,7 +760,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2027-01-02T17:00:00Z",
@@ -580,7 +780,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2027-01-02T20:30:00Z",
@@ -600,7 +800,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2027-01-02T20:30:00Z",
@@ -620,7 +820,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T16:18:27Z"
     },
     {
       "kickoff_utc": "2027-01-02T20:30:00Z",
@@ -640,7 +840,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2027-01-02T20:30:00Z",
@@ -660,27 +860,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-28T21:38:17Z"
-    },
-    {
-      "kickoff_utc": "2027-01-02T20:30:00Z",
-      "away_team": "Memphis Tigers",
-      "home_team": "Louisiana Tech Bulldogs",
-      "sportsbook": "DraftKings",
-      "sportsbook_key": "draftkings",
-      "first_home_spread": -2.5,
-      "latest_home_spread": 10.5,
-      "movement_points": 13.0,
-      "severity": "MAJOR_5_PLUS",
-      "crossed_key_numbers": "3.0,7.0",
-      "locked_decision": "",
-      "locked_selection": "",
-      "locked_spread": "",
-      "locked_edge": "",
-      "current_edge_at_same_book": "",
-      "edge_change": "",
-      "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2027-01-02T20:30:00Z",
@@ -700,7 +880,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2027-01-02T20:30:00Z",
@@ -720,7 +900,7 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     },
     {
       "kickoff_utc": "2027-01-02T20:30:00Z",
@@ -740,7 +920,27 @@
       "current_edge_at_same_book": "",
       "edge_change": "",
       "lock_status": "NOT_LOCKED",
-      "latest_seen_utc": "2026-12-29T08:21:49Z"
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
+    },
+    {
+      "kickoff_utc": "2027-01-02T20:30:00Z",
+      "away_team": "Memphis Tigers",
+      "home_team": "Louisiana Tech Bulldogs",
+      "sportsbook": "DraftKings",
+      "sportsbook_key": "draftkings",
+      "first_home_spread": -2.5,
+      "latest_home_spread": 10.0,
+      "movement_points": 12.5,
+      "severity": "MAJOR_5_PLUS",
+      "crossed_key_numbers": "3.0,7.0",
+      "locked_decision": "",
+      "locked_selection": "",
+      "locked_spread": "",
+      "locked_edge": "",
+      "current_edge_at_same_book": "",
+      "edge_change": "",
+      "lock_status": "NOT_LOCKED",
+      "latest_seen_utc": "2026-12-29T17:17:49Z"
     }
   ]
 }
