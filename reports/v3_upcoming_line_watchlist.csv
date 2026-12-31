@@ -1,29 +1,26 @@
 kickoff_utc,away_team,home_team,sportsbook,sportsbook_key,first_home_spread,latest_home_spread,movement_points,severity,crossed_key_numbers,locked_decision,locked_selection,locked_spread,locked_edge,current_edge_at_same_book,edge_change,lock_status,latest_seen_utc
-2026-12-31T00:30:00Z,Miami Hurricanes,Utah Utes,DraftKings,draftkings,3.0,-1.5,-4.5,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T00:30:00Z,Miami Hurricanes,Utah Utes,Bovada,bovada,3.0,-1.0,-4.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T00:30:00Z,Miami Hurricanes,Utah Utes,BetRivers,betrivers,3.0,-0.5,-3.5,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,BetOnline.ag,betonlineag,-4.5,-8.5,-4.0,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,BetUS,betus,-4.5,-8.5,-4.0,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,Bovada,bovada,-4.0,-8.0,-4.0,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,DraftKings,draftkings,-4.5,-8.5,-4.0,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,FanDuel,fanduel,-4.5,-8.5,-4.0,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,LowVig.ag,lowvig,-4.5,-8.5,-4.0,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,BetMGM,betmgm,-5.0,-8.0,-3.0,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,BetRivers,betrivers,-4.5,-7.5,-3.0,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T20:45:00Z,USC Trojans,Ole Miss Rebels,FanDuel,fanduel,2.5,-3.5,-6.0,MAJOR_5_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T20:45:00Z,USC Trojans,Ole Miss Rebels,BetMGM,betmgm,1.0,-3.5,-4.5,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2026-12-31T20:45:00Z,USC Trojans,Ole Miss Rebels,BetRivers,betrivers,0.5,-3.5,-4.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-01T00:30:00Z,Baylor Bears,Missouri Tigers,FanDuel,fanduel,-7.5,-2.5,5.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
+2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,Bovada,bovada,-4.0,-10.5,-6.5,MAJOR_5_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,BetOnline.ag,betonlineag,-4.5,-10.0,-5.5,MAJOR_5_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,BetRivers,betrivers,-4.5,-10.0,-5.5,MAJOR_5_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,BetUS,betus,-4.5,-10.0,-5.5,MAJOR_5_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,DraftKings,draftkings,-4.5,-10.0,-5.5,MAJOR_5_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,LowVig.ag,lowvig,-4.5,-10.0,-5.5,MAJOR_5_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,BetMGM,betmgm,-5.0,-10.0,-5.0,MAJOR_5_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2026-12-31T19:00:00Z,SMU Mustangs,UCLA Bruins,FanDuel,fanduel,-4.5,-9.5,-5.0,MAJOR_5_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2026-12-31T20:45:00Z,USC Trojans,Ole Miss Rebels,FanDuel,fanduel,2.5,-3.5,-6.0,MAJOR_5_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2026-12-31T20:45:00Z,USC Trojans,Ole Miss Rebels,BetMGM,betmgm,1.0,-3.5,-4.5,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2026-12-31T20:45:00Z,USC Trojans,Ole Miss Rebels,BetRivers,betrivers,0.5,-3.5,-4.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-01T00:30:00Z,Baylor Bears,Missouri Tigers,FanDuel,fanduel,-7.5,-2.5,5.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
 2027-01-02T01:00:00Z,Boise State Broncos,Wake Forest Demon Deacons,FanDuel,fanduel,-15.5,-12.5,3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-19T20:17:49Z
-2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,BetOnline.ag,betonlineag,5.5,2.5,-3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,BetRivers,betrivers,6.0,3.0,-3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,FanDuel,fanduel,5.5,2.5,-3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,LowVig.ag,lowvig,5.5,2.5,-3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,FanDuel,fanduel,-3.5,10.5,14.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetMGM,betmgm,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetOnline.ag,betonlineag,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetRivers,betrivers,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetUS,betus,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,DraftKings,draftkings,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,LowVig.ag,lowvig,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,Bovada,bovada,-2.5,10.0,12.5,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-30T22:47:03Z
+2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,BetOnline.ag,betonlineag,5.5,2.5,-3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,BetRivers,betrivers,6.0,3.0,-3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,FanDuel,fanduel,5.5,2.5,-3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,LowVig.ag,lowvig,5.5,2.5,-3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,FanDuel,fanduel,-3.5,10.5,14.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetMGM,betmgm,-2.5,11.0,13.5,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetOnline.ag,betonlineag,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetRivers,betrivers,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetUS,betus,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,Bovada,bovada,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,DraftKings,draftkings,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z
+2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,LowVig.ag,lowvig,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T07:58:07Z

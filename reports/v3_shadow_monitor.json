@@ -183,7 +183,8 @@
   "classification_coverage": {
     "counts": {
       "CLASSIFIED": 257,
-      "MISSING_V1": 53,
+      "COHORT_NOT_GENERATED": 1,
+      "MISSING_V1": 52,
       "MISSING_V1_AND_V2": 29,
       "MISSING_V2": 44
     },
@@ -1129,7 +1130,7 @@
         "game_id": "4ccfae94cd012a831b8e7b9fbcbe8b02",
         "kickoff_utc": "2026-12-31T19:00:00Z",
         "matchup": "SMU Mustangs at UCLA Bruins",
-        "reason": "MISSING_V1",
+        "reason": "COHORT_NOT_GENERATED",
         "note": "V1/V2 selection absence does not imply a missing model rating"
       },
       {
