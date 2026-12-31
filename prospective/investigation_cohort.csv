@@ -280,6 +280,7 @@ season,game_id,kickoff_utc,home_team,away_team,classified_at_utc,v1_margin,v2_ma
 2026,2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Kentucky Wildcats,Penn State Nittany Lions,2026-12-28T20:03:02Z,1.91896,-0.87945,0.37258,2.798,false,UNSTABLE,models disagree on projected winner
 2026,3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Utah Utes,Miami Hurricanes,2026-12-07T09:52:09Z,0.08295,0.7817,1.24466,0.699,true,PASS,V1/V2 agreement under 5 pts
 2026,74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Nebraska Cornhuskers,Florida Gators,2026-12-07T09:52:09Z,3.52112,4.90383,5.64318,1.383,true,PASS,V1/V2 agreement under 5 pts
+2026,4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,UCLA Bruins,SMU Mustangs,2026-12-31T07:58:07Z,6.63028,8.60524,9.59577,1.975,true,PASS,V1/V2 agreement under 5 pts
 2026,6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,Ole Miss Rebels,USC Trojans,2026-12-07T09:52:09Z,4.08713,2.89193,4.12092,1.195,true,PASS,V1/V2 agreement under 5 pts
 2026,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,2026-12-07T09:52:09Z,0.82709,3.78159,3.95643,2.954,true,PASS,V1/V2 agreement under 5 pts
 2026,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,2026-12-07T09:52:09Z,7.65811,2.40849,4.71112,5.25,true,CAUTION,moderate V1/V2 disagreement (5-9.9 pts)
