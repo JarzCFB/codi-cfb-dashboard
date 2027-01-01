@@ -1,15 +1,1 @@
 kickoff_utc,away_team,home_team,sportsbook,sportsbook_key,first_home_spread,latest_home_spread,movement_points,severity,crossed_key_numbers,locked_decision,locked_selection,locked_spread,locked_edge,current_edge_at_same_book,edge_change,lock_status,latest_seen_utc
-2027-01-01T00:30:00Z,Baylor Bears,Missouri Tigers,FanDuel,fanduel,-7.5,-3.5,4.0,SIGNIFICANT_3_PLUS,7.0,,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T01:00:00Z,Boise State Broncos,Wake Forest Demon Deacons,FanDuel,fanduel,-15.5,-12.5,3.0,SIGNIFICANT_3_PLUS,,,,,,,,NOT_LOCKED,2026-12-19T20:17:49Z
-2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,BetRivers,betrivers,6.0,2.5,-3.5,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,BetOnline.ag,betonlineag,5.5,2.5,-3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,FanDuel,fanduel,5.5,2.5,-3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T17:00:00Z,Oklahoma Sooners,Wisconsin Badgers,LowVig.ag,lowvig,5.5,2.5,-3.0,SIGNIFICANT_3_PLUS,3.0,,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,FanDuel,fanduel,-3.5,11.5,15.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetMGM,betmgm,-2.5,11.0,13.5,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetOnline.ag,betonlineag,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetRivers,betrivers,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,BetUS,betus,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,Bovada,bovada,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,DraftKings,draftkings,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
-2027-01-02T20:30:00Z,Memphis Tigers,Louisiana Tech Bulldogs,LowVig.ag,lowvig,-2.5,10.5,13.0,MAJOR_5_PLUS,"3.0,7.0",,,,,,,NOT_LOCKED,2026-12-31T22:41:23Z
