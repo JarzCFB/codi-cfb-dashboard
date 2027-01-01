@@ -13,14 +13,14 @@
       "invalid_or_ambiguous": 0
     },
     "v2": {
-      "selections": 377,
+      "selections": 387,
       "settled": 331,
       "wins": 172,
       "losses": 154,
       "pushes": 5,
       "net_units": 1.851676,
       "roi_per_settled_selection": 0.005594,
-      "pending": 46,
+      "pending": 56,
       "invalid_or_ambiguous": 0
     },
     "v3": {
@@ -70,9 +70,9 @@
     }
   },
   "pipeline_health": {
-    "total_frozen_selections": 1162,
+    "total_frozen_selections": 1172,
     "settled": 1028,
-    "pending": 134,
+    "pending": 144,
     "invalid_selection": 0,
     "ambiguous_result": 0,
     "missing_price": 0,
