@@ -680,19 +680,32 @@ season,game_id,kickoff_utc,home_team,away_team,division_status,home_canonical,aw
 2026,ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,FBS vs FBS,missouri,baylor
 2026,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,FBS vs FBS,notre dame,iowa
 2026,4dccf0f0b6da823c8123e0539eff1250,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Tennessee Volunteers,FBS vs FBS,notre dame,tennessee
+2027,366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,FBS vs FBS,notre dame,iowa
 2026,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,Georgia Bulldogs,BYU Cougars,FBS vs FBS,georgia,byu
 2026,c50ba8aa619a54139df6e3acdfd4307e,2027-01-01T21:00:00Z,Georgia Bulldogs,Indiana Hoosiers,FBS vs FBS,georgia,indiana
+2027,876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,Georgia Bulldogs,BYU Cougars,FBS vs FBS,georgia,byu
 2026,d5cae4cd064ed28305646a7d10837992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Boise State Broncos,FBS vs FBS,wake forest,boise state
 2026,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,FBS vs FBS,wake forest,texas
+2027,5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,FBS vs FBS,wake forest,texas
 2026,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,FBS vs FBS,wisconsin,oklahoma
+2027,497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,FBS vs FBS,wisconsin,oklahoma
 2026,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T20:30:00Z,Louisiana Tech Bulldogs,Memphis Tigers,FBS vs FBS,louisiana tech,memphis
+2027,500a7e732e1d2743b1e412c987f7a7be,2027-01-02T20:30:00Z,Louisiana Tech Bulldogs,Memphis Tigers,FBS vs FBS,louisiana tech,memphis
 2026,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,FBS vs FBS,north dakota state,ohio
+2027,93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,FBS vs FBS,north dakota state,ohio
 2026,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,FBS vs FBS,lsu,iowa state
+2027,6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,FBS vs FBS,lsu,iowa state
 2026,962916610bbe937795f6f29a51d87d11,2027-01-15T00:30:00Z,Georgia Bulldogs,Texas Longhorns,FBS vs FBS,georgia,texas
 2026,e3fbd4373e1cad4764c4b085cf0edcd4,2027-01-15T00:30:00Z,Georgia Bulldogs,Wake Forest Demon Deacons,FBS vs FBS,georgia,wake forest
+2027,962916610bbe937795f6f29a51d87d11,2027-01-15T00:30:00Z,Georgia Bulldogs,Texas Longhorns,FBS vs FBS,georgia,texas
+2027,e3fbd4373e1cad4764c4b085cf0edcd4,2027-01-15T00:30:00Z,Georgia Bulldogs,Wake Forest Demon Deacons,FBS vs FBS,georgia,wake forest
 2026,7ceb6c8ea561e231bbe6ea39b5259f7d,2027-01-15T00:30:00Z,Texas Longhorns,BYU Cougars,FBS vs FBS,texas,byu
+2027,7ceb6c8ea561e231bbe6ea39b5259f7d,2027-01-15T00:30:00Z,Texas Longhorns,BYU Cougars,FBS vs FBS,texas,byu
 2026,0a6f35ed622c81bbdbe44f5cb7e40082,2027-01-15T00:30:00Z,Wake Forest Demon Deacons,BYU Cougars,FBS vs FBS,wake forest,byu
+2027,0a6f35ed622c81bbdbe44f5cb7e40082,2027-01-15T00:30:00Z,Wake Forest Demon Deacons,BYU Cougars,FBS vs FBS,wake forest,byu
 2026,f91ac5fb290d73ae6de4db4e66d2a3ce,2027-01-16T00:30:00Z,Miami Hurricanes,Iowa Hawkeyes,FBS vs FBS,miami,iowa
 2026,350ae1d590df02749e999ccbbfc20b74,2027-01-16T00:30:00Z,Notre Dame Fighting Irish,Miami Hurricanes,FBS vs FBS,notre dame,miami
 2026,2491806f3e9381c078782e5b73d34c28,2027-01-16T00:30:00Z,Utah Utes,Iowa Hawkeyes,FBS vs FBS,utah,iowa
 2026,a9323f3671761db3d8268f78f341cfd1,2027-01-16T00:30:00Z,Utah Utes,Notre Dame Fighting Irish,FBS vs FBS,utah,notre dame
+2027,a9323f3671761db3d8268f78f341cfd1,2027-01-16T00:30:00Z,Utah Utes,Notre Dame Fighting Irish,FBS vs FBS,utah,notre dame
+2027,2491806f3e9381c078782e5b73d34c28,2027-01-16T00:31:00Z,Utah Utes,Iowa Hawkeyes,FBS vs FBS,utah,iowa
