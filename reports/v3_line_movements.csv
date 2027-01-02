@@ -7,10 +7,12 @@ season,home_team,away_team,kickoff_utc,sportsbook_key,sportsbook,first_seen_utc,
 2027,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-17.5,-17.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-17.5,-17.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,lowvig,LowVig.ag,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-17.5,-17.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
-2027,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,-9.5,-9.5,0.0,0.0,UNCHANGED,NORMAL,,3,earliest_observed_same_sportsbook,False
+2027,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,-9.5,-9.5,0.0,0.0,UNCHANGED,NORMAL,,4,earliest_observed_same_sportsbook,False
 2027,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-12.5,-12.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-12.5,-12.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:31:00Z,draftkings,DraftKings,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,-13.5,-13.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:31:00Z,fanduel,FanDuel,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,-12.5,-12.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betmgm,BetMGM,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,11.5,11.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betonlineag,BetOnline.ag,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,11.5,11.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betrivers,BetRivers,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,10.5,10.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
@@ -19,6 +21,14 @@ season,home_team,away_team,kickoff_utc,sportsbook_key,sportsbook,first_seen_utc,
 2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,10.5,11.5,1.0,1.0,TOWARD_AWAY,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,11.5,11.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,lowvig,LowVig.ag,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,11.5,11.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T21:00:00Z,betmgm,BetMGM,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,12.5,14.0,1.5,1.5,TOWARD_AWAY,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T21:00:00Z,betonlineag,BetOnline.ag,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,13.0,13.5,0.5,0.5,TOWARD_AWAY,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T21:00:00Z,betrivers,BetRivers,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,13.0,14.0,1.0,1.0,TOWARD_AWAY,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T21:00:00Z,betus,BetUS,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,13.0,13.5,0.5,0.5,TOWARD_AWAY,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T21:00:00Z,bovada,Bovada,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,13.0,14.0,1.0,1.0,TOWARD_AWAY,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T21:00:00Z,draftkings,DraftKings,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,12.5,13.5,1.0,1.0,TOWARD_AWAY,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T21:00:00Z,fanduel,FanDuel,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,11.5,13.5,2.0,2.0,TOWARD_AWAY,WATCH_2_PLUS,,2,earliest_observed_same_sportsbook,False
+2027,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T21:00:00Z,lowvig,LowVig.ag,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,13.0,13.5,0.5,0.5,TOWARD_AWAY,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betmgm,BetMGM,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-7.0,-7.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betonlineag,BetOnline.ag,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-7.0,-7.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betrivers,BetRivers,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-6.5,-7.0,-0.5,0.5,TOWARD_HOME,NORMAL,,2,earliest_observed_same_sportsbook,False
@@ -27,19 +37,31 @@ season,home_team,away_team,kickoff_utc,sportsbook_key,sportsbook,first_seen_utc,
 2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-7.0,-7.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-6.5,-6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,lowvig,LowVig.ag,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-7.0,-7.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
-2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betmgm,BetMGM,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betonlineag,BetOnline.ag,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betrivers,BetRivers,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,-10.5,-10.0,0.5,0.5,TOWARD_AWAY,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betus,BetUS,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,bovada,Bovada,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,-10.0,-10.5,-0.5,0.5,TOWARD_HOME,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,-10.5,-10.5,0.0,0.0,UNCHANGED,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,lowvig,LowVig.ag,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,3,earliest_observed_same_sportsbook,False
+2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:50:00Z,betmgm,BetMGM,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,-6.5,-6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:50:00Z,betonlineag,BetOnline.ag,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,-6.5,-6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:50:00Z,betrivers,BetRivers,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,-6.5,-6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:50:00Z,betus,BetUS,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,-6.5,-6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:50:00Z,bovada,Bovada,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,-6.5,-6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:50:00Z,draftkings,DraftKings,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,-6.5,-6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:50:00Z,fanduel,FanDuel,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,-6.5,-6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,LSU Tigers,Iowa State Cyclones,2027-01-03T00:50:00Z,lowvig,LowVig.ag,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,-6.5,-6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betmgm,BetMGM,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betonlineag,BetOnline.ag,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betrivers,BetRivers,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,-10.5,-9.5,1.0,1.0,TOWARD_AWAY,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betus,BetUS,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,bovada,Bovada,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,-10.5,-10.5,0.0,0.0,UNCHANGED,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,lowvig,LowVig.ag,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,-10.0,-10.0,0.0,0.0,UNCHANGED,NORMAL,,4,earliest_observed_same_sportsbook,False
 2027,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-6.5,-6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-6.5,-6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Utah Utes,Iowa Hawkeyes,2027-01-16T00:31:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-2.5,-2.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
-2027,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,6.5,6.0,-0.5,0.5,TOWARD_HOME,NORMAL,,2,earliest_observed_same_sportsbook,False
-2027,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,6.5,6.5,0.0,0.0,UNCHANGED,NORMAL,,3,earliest_observed_same_sportsbook,False
+2027,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,betmgm,BetMGM,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,5.5,5.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,betonlineag,BetOnline.ag,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,6.0,6.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,betrivers,BetRivers,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,6.5,6.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,betus,BetUS,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,6.0,6.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,6.5,6.0,-0.5,0.5,TOWARD_HOME,NORMAL,,3,earliest_observed_same_sportsbook,False
+2027,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,6.5,6.5,0.0,0.0,UNCHANGED,NORMAL,,4,earliest_observed_same_sportsbook,False
 2027,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-3.0,-3.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,-3.5,-3.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betmgm,BetMGM,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,3.5,3.0,-0.5,0.5,TOWARD_HOME,NORMAL,,2,earliest_observed_same_sportsbook,False
@@ -50,11 +72,19 @@ season,home_team,away_team,kickoff_utc,sportsbook_key,sportsbook,first_seen_utc,
 2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,3.5,3.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,3.5,3.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
 2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,lowvig,LowVig.ag,2027-01-01T08:27:14Z,2027-01-01T17:29:34Z,3.5,3.0,-0.5,0.5,TOWARD_HOME,NORMAL,,2,earliest_observed_same_sportsbook,False
-2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betmgm,BetMGM,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,2.0,1.5,-0.5,0.5,TOWARD_HOME,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betonlineag,BetOnline.ag,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,2.0,1.0,-1.0,1.0,TOWARD_HOME,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betrivers,BetRivers,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,2.5,1.0,-1.5,1.5,TOWARD_HOME,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betus,BetUS,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,2.0,1.0,-1.0,1.0,TOWARD_HOME,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,bovada,Bovada,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,1.5,1.5,0.0,0.0,UNCHANGED,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,2.5,1.5,-1.0,1.0,TOWARD_HOME,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,2.5,1.5,-1.0,1.0,TOWARD_HOME,NORMAL,,3,earliest_observed_same_sportsbook,False
-2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,lowvig,LowVig.ag,2027-01-01T08:27:14Z,2027-01-02T01:59:52Z,2.0,1.0,-1.0,1.0,TOWARD_HOME,NORMAL,,3,earliest_observed_same_sportsbook,False
+2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T21:00:00Z,betmgm,BetMGM,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,3.0,3.5,0.5,0.5,TOWARD_AWAY,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T21:00:00Z,betonlineag,BetOnline.ag,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,3.0,3.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T21:00:00Z,betrivers,BetRivers,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,3.0,3.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T21:00:00Z,betus,BetUS,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,3.0,3.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T21:00:00Z,bovada,Bovada,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,3.0,3.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T21:00:00Z,draftkings,DraftKings,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,3.5,3.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T21:00:00Z,fanduel,FanDuel,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,3.5,3.5,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T21:00:00Z,lowvig,LowVig.ag,2027-01-02T01:59:52Z,2027-01-02T12:18:28Z,3.0,3.0,0.0,0.0,UNCHANGED,NORMAL,,2,earliest_observed_same_sportsbook,False
+2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betmgm,BetMGM,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,2.0,1.0,-1.0,1.0,TOWARD_HOME,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betonlineag,BetOnline.ag,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,2.0,1.0,-1.0,1.0,TOWARD_HOME,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betrivers,BetRivers,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,2.5,1.0,-1.5,1.5,TOWARD_HOME,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betus,BetUS,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,2.0,1.0,-1.0,1.0,TOWARD_HOME,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,bovada,Bovada,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,1.5,1.5,0.0,0.0,UNCHANGED,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,draftkings,DraftKings,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,2.5,1.5,-1.0,1.0,TOWARD_HOME,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanduel,FanDuel,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,2.5,1.5,-1.0,1.0,TOWARD_HOME,NORMAL,,4,earliest_observed_same_sportsbook,False
+2027,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,lowvig,LowVig.ag,2027-01-01T08:27:14Z,2027-01-02T12:18:28Z,2.0,1.0,-1.0,1.0,TOWARD_HOME,NORMAL,,4,earliest_observed_same_sportsbook,False
